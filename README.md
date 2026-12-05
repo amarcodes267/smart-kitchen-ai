@@ -9,7 +9,6 @@ Smart Kitchen AI helps restaurant owners, head chefs, and kitchen managers predi
 ## Key Capabilities
 
 | Area | Implemented Capabilities |
-| :--- | :--- |
 | **Executive Dashboard** | Live KPI matrix (Inventory Items, Total Sales, Total Waste, Waste Rate, Food Cost Ratio, Kitchen Health Score), Chart.js demand/sales/waste visualizations, multi-branch kitchen switcher, and quick floor modals. |
 | **Menu & Recipe Costing (BOM)** | Menu item CRUD, image upload with magic-byte & size validation, availability toggling (`is_available`), linked Bill of Materials (`Recipe` + `RecipeIngredient`), automatic food cost & profit margin calculation (`/api/menu/<id>/recalculate-cost`), and scaled ingredient requirements. |
 | **Inventory & Stock Ledger** | Ingredient stock tracking with unit conversions (`kg`/`g`, `l`/`ml`), `cost_per_unit`, batch numbers, storage locations, expiry tracking, inventory valuation (`/api/inventory/<id>/valuation`), supplier delivery intake (`/receive`), and auditable `StockTransaction` history (`/transactions`). |
