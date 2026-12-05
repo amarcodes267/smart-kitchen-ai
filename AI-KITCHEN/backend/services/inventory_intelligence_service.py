@@ -39,7 +39,6 @@ class InventoryIntelligence:
             min_stock = float(inv.minimum_stock or 0)
             unit = inv.unit or "kg"
 
-            expected_consumption = self._estimate_consumption(kitchen_id, inv.ingredient_name, days=7)
             expected_consumption = self._estimate_consumption_cached(total_predicted, items_count, days=7)
             shortage = max(0, round(expected_consumption - current_qty, 2))
             excess = max(0, round(current_qty - (expected_consumption * 2), 2)) if expected_consumption > 0 else 0
@@ -123,18 +122,11 @@ class InventoryIntelligence:
         from backend.services.demand_service import DemandAnalyzer
         analyzer = DemandAnalyzer()
         demand = analyzer.analyze_kitchen_demand(kitchen_id, days=30)
-        total_predicted = sum(i["predicted_demand_tomorrow"] for i in demand["items"])
-        total_predicted = sum(i["predicted_demand_tomorrow"] for i in demand.get("items", []))
-        return self._estimate_consumption_cached(total_predicted, len(demand.get("items", [])), days)
-
-        if total_predicted == 0 or not demand["items"]:
-            return 0
-
-        ingredient_share = len(demand["items"]) / max(len(demand["items"]), 1)
-        return round(total_predicted * ingredient_share * (days / 1) * 0.3, 2)
+        items = demand.get("items", [])
+        total_predicted = sum(i.get("predicted_demand_tomorrow", 0) for i in items)
+        return self._estimate_consumption_cached(total_predicted, len(items), days)
 
     def _persist_alerts(self, kitchen_id, alerts):
-        db.session.query(Alert).filter_by(kitchen_id=kitchen_id, is_read=False).delete()
         db.session.query(Alert).filter(
             Alert.kitchen_id == kitchen_id,
             Alert.category.in_(["low_inventory", "excess_inventory"]),

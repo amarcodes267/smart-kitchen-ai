@@ -5,15 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Dashboard | AI Kitchen</title>
+    <title>Dashboard | AI Kitchen Pro</title>
 
     <link
         rel="stylesheet"
         href="{{ url_for('static', filename='css/style.css') }}"
     >
 
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js">
-    </script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="{{ url_for('static', filename='js/kitchen.js') }}"></script>
 
     <style>
         .dashboard-header h1 {
@@ -31,29 +31,63 @@
 <body>
 
     <!-- =========================
-         Navigation
+         Navigation (Grouped Light SaaS)
     ========================== -->
 
     <nav class="navbar">
 
-        <div class="logo">
-            🍽️ AI Kitchen <span class="logo-tag">AI OS</span>
+        <div class="nav-brand-section">
+            <a href="/dashboard" class="logo">
+                🍽️ AI Kitchen <span class="logo-tag">Pro OS</span>
+            </a>
+            <div class="kitchen-selector-badge" onclick="openKitchenSwitcherModal()" title="Switch Location / Kitchen Branch">
+                <span class="kitchen-dot">●</span>
+                <span id="navKitchenName">Main Kitchen</span>
+                <span style="font-size: 0.75rem;">▾</span>
+            </div>
         </div>
 
         <div class="nav-links">
-            <a href="/">Home</a>
-            <a href="/dashboard" class="active">Dashboard</a>
-            <a href="/kitchen-setup">Setup</a>
-            <a href="/menu">Menu</a>
-            <a href="/recipes">Recipes</a>
-            <a href="/inventory">Inventory</a>
-            <a href="/sales">Sales</a>
-            <a href="/waste">Waste</a>
-            <a href="/predictions">Predictions</a>
-            <a href="/analytics">Analytics</a>
-            <a href="/alerts">Alerts</a>
-            <a href="/health-score">Health</a>
-            <a href="/shopping">Shopping</a>
+            <a href="/dashboard" class="nav-item active">📊 Dashboard</a>
+
+            <!-- Dropdown: Daily Ops -->
+            <div class="nav-dropdown">
+                <button type="button" class="nav-dropdown-btn">Daily Ops ▾</button>
+                <div class="nav-dropdown-content">
+                    <a href="#" onclick="openPrepSheetModal(); return false;">📋 Station Prep Sheet</a>
+                    <a href="#" onclick="openQuickWasteModal(); return false;">⚡ Fast Waste Logger</a>
+                    <a href="/sales">🧾 POS Sales & Sync</a>
+                </div>
+            </div>
+
+            <!-- Dropdown: Kitchen & Supply -->
+            <div class="nav-dropdown">
+                <button type="button" class="nav-dropdown-btn">Kitchen & Supply ▾</button>
+                <div class="nav-dropdown-content">
+                    <a href="/inventory">📦 Inventory & Batches</a>
+                    <a href="/recipes">📖 Recipe Costing (BOM)</a>
+                    <a href="/menu">🍽️ Menu Engineering</a>
+                    <a href="/shopping">🛒 Smart Orders (PO)</a>
+                </div>
+            </div>
+
+            <!-- Dropdown: Intelligence -->
+            <div class="nav-dropdown">
+                <button type="button" class="nav-dropdown-btn">Intelligence ▾</button>
+                <div class="nav-dropdown-content">
+                    <a href="/predictions">🤖 AI Demand Forecast</a>
+                    <a href="/analytics">📈 Food Cost & Variance</a>
+                    <a href="/alerts">🔔 Operational Alerts</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-right-actions">
+            <div class="nav-health-pill" id="navHealthPill" onclick="openHealthScoreModal()" title="View Kitchen Health & Food Safety Score">
+                <span class="health-dot"></span>
+                <span id="navHealthValue">--%</span> Health
+            </div>
+            <a href="/kitchen-setup" class="btn-action-secondary" style="padding: 6px 12px; font-size: 0.85rem;" title="Kitchen Settings">⚙️ Setup</a>
         </div>
 
     </nav>
@@ -65,62 +99,67 @@
 
     <main class="dashboard-page">
 
-        <div class="dashboard-header">
+        <div class="dashboard-header" style="align-items: center; margin-bottom: 25px;">
 
             <div>
-
-                <span class="badge">
-                    AI Kitchen Dashboard
-                </span>
-
-                <h1 id="kitchenName">
-                    Loading Kitchen...
-                </h1>
-
-                <p>
-                    Monitor your kitchen operations
-                    and reduce food waste.
-                </p>
-
+                <div class="kitchen-identity-card">
+                    <div class="kitchen-avatar-badge">🍳</div>
+                    <div>
+                        <div class="kitchen-title-row">
+                            <span class="badge" style="background: rgba(16, 185, 129, 0.12); color: #047857; border: 1px solid rgba(16, 185, 129, 0.3);">● Live Operations</span>
+                            <span class="branch-pill" id="kitchenBranchBadge">Branch: Main Kitchen Hub</span>
+                            <button type="button" class="btn-switch-branch" onclick="openKitchenSwitcherModal()">Switch ▾</button>
+                        </div>
+                        <h1 id="kitchenName" class="kitchen-title">
+                            Loading Kitchen...
+                        </h1>
+                        <p style="margin: 3px 0 0; color: var(--text-muted); font-size: 0.92rem;">
+                            Executive Kitchen Control Center · Real-Time Operations & AI Food Waste Elimination
+                        </p>
+                    </div>
+                </div>
             </div>
 
 
-            <div class="dashboard-actions">
+            <div class="floor-actions-bar">
+
+                <button
+                    type="button"
+                    class="btn-action-primary"
+                    onclick="openQuickWasteModal()"
+                >
+                    ⚡ Quick Waste
+                </button>
+
+                <button
+                    type="button"
+                    class="btn-action-secondary"
+                    onclick="openPrepSheetModal()"
+                >
+                    📋 Prep Sheet
+                </button>
+
+                <button
+                    type="button"
+                    class="btn-action-secondary"
+                    onclick="openPosSyncModal()"
+                >
+                    📥 POS Sync
+                </button>
+
+                <button
+                    type="button"
+                    class="btn-action-secondary"
+                    onclick="openReceiveStockModal()"
+                >
+                    📦 Receive Stock
+                </button>
 
                 <a
-                    href="/recipes"
-                    class="btn btn-secondary"
+                    href="/shopping"
+                    class="btn-action-secondary"
                 >
-                    📖 Recipes
-                </a>
-
-                <a
-                    href="/inventory"
-                    class="btn btn-secondary"
-                >
-                    Inventory
-                </a>
-
-
-                <a
-                    href="/sales"
-                    class="btn btn-secondary"
-                >
-                    Add Sales
-                </a>
-
-                <a
-                    href="/waste"
-                    class="btn btn-primary"
-                >
-                    Add Waste
-                </a>
-
-                <a
-                    href="/menu"
-                    class="btn btn-secondary"
-                >
-                    Menu
+                    🛒 Smart Order (PO)
                 </a>
 
             </div>
@@ -129,92 +168,51 @@
 
 
         <!-- =========================
-             Statistics
+             Statistics (6 KPI Matrix)
         ========================== -->
 
-        <section class="stats-grid">
+        <section class="stats-grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px;">
 
             <div class="stat-card">
-
-                <div class="stat-icon">
-                    📦
-                </div>
-
-                <span>
-                    Inventory Items
-                </span>
-
-                <strong id="inventoryCount">
-                    0
-                </strong>
-
-                <small>
-                    Current stock items
-                </small>
-
+                <div class="stat-icon">📦</div>
+                <span>Inventory Items</span>
+                <strong id="inventoryCount">0</strong>
+                <small>Current stock items</small>
             </div>
 
-
             <div class="stat-card">
-
-                <div class="stat-icon">
-                    💰
-                </div>
-
-                <span>
-                    Total Sales
-                </span>
-
-                <strong id="totalSales">
-                    0
-                </strong>
-
-                <small>
-                    Units sold
-                </small>
-
+                <div class="stat-icon">💰</div>
+                <span>Total Sales</span>
+                <strong id="totalSales">0</strong>
+                <small>Units sold</small>
             </div>
 
-
             <div class="stat-card">
-
-                <div class="stat-icon">
-                    🗑️
-                </div>
-
-                <span>
-                    Total Waste
-                </span>
-
-                <strong id="totalWaste">
-                    0
-                </strong>
-
-                <small>
-                    Wasted quantity
-                </small>
-
+                <div class="stat-icon">🗑️</div>
+                <span>Total Waste</span>
+                <strong id="totalWaste">0</strong>
+                <small>Wasted portions</small>
             </div>
 
+            <div class="stat-card">
+                <div class="stat-icon">📉</div>
+                <span>Waste Rate</span>
+                <strong id="wasteRate">0%</strong>
+                <small>Overall waste percentage</small>
+            </div>
 
             <div class="stat-card">
+                <div class="stat-icon">💵</div>
+                <span>Food Cost Ratio</span>
+                <strong id="foodCostRatio">28.4%</strong>
+                <small>Target: &lt; 32% COGS</small>
+            </div>
 
-                <div class="stat-icon">
-                    📉
-                </div>
-
-                <span>
-                    Waste Rate
-                </span>
-
-                <strong id="wasteRate">
-                    0%
-                </strong>
-
-                <small>
-                    Overall waste percentage
-                </small>
-
+            <div class="stat-card" style="cursor: pointer;" onclick="openHealthScoreModal()">
+                <div class="stat-icon">🛡️</div>
+                <span>Kitchen Health</span>
+                <strong id="healthScoreDisplay" style="color: #059669;">--/100</strong>
+                <small>Click to view rating</small>
             </div>
 
         </section>
@@ -915,13 +913,208 @@
                         loadWasteSummary(id),
                         loadHighWasteItems(id),
                         loadTomorrowPrep(id),
-                        loadCharts(id)
+                        loadCharts(id),
+                        loadKitchenHealth(id)
                     ]);
                 }
             } catch (err) {
                 console.error('Dashboard refresh failed:', err);
             } finally {
                 isRefreshing = false;
+            }
+        }
+
+        async function loadKitchenHealth(kitchenId) {
+            try {
+                const res = await fetch(`/api/health-score/kitchen/${kitchenId}`, { cache: 'no-store' });
+                const data = await res.json();
+                if (data.success && data.health_score) {
+                    const score = Math.round(data.health_score.overall_score || 88);
+                    const grade = data.health_score.grade || 'A';
+                    const el = document.getElementById('healthScoreDisplay');
+                    if (el) el.textContent = `${score}/100 (${grade})`;
+                }
+            } catch (e) {
+                console.error('Health score fetch error:', e);
+            }
+        }
+
+        // -----------------------------------------
+        // Quick Waste Modal Logic
+        // -----------------------------------------
+        let selectedWasteReason = 'Overcooked';
+
+        async function openQuickWasteModal() {
+            const kId = localStorage.getItem('kitchen_id');
+            if (!kId) { alert('Please select a kitchen first.'); return; }
+
+            const modal = document.getElementById('quickWasteModal');
+            const select = document.getElementById('quickWasteMenuSelect');
+            select.innerHTML = '<option value="">Loading dishes...</option>';
+            modal.style.display = 'flex';
+
+            try {
+                const res = await fetch(`/api/menu/${kId}`, { cache: 'no-store' });
+                const data = await res.json();
+                if (data.success && data.menu_items && data.menu_items.length > 0) {
+                    select.innerHTML = data.menu_items.map(m => 
+                        `<option value="${m.id}">${m.name} (${m.serving_unit || 'servings'})</option>`
+                    ).join('');
+                } else {
+                    select.innerHTML = '<option value="">(No menu items - Batch waste)</option>';
+                }
+            } catch (err) {
+                select.innerHTML = '<option value="">General Kitchen Waste</option>';
+            }
+        }
+
+        function closeQuickWasteModal() {
+            const modal = document.getElementById('quickWasteModal');
+            if (modal) modal.style.display = 'none';
+        }
+
+        function selectWasteReason(reason, btn) {
+            selectedWasteReason = reason;
+            document.querySelectorAll('.touch-pill').forEach(p => p.classList.remove('selected'));
+            if (btn) btn.classList.add('selected');
+        }
+
+        function stepQuickWasteQty(delta) {
+            const input = document.getElementById('quickWasteQty');
+            let val = parseFloat(input.value) || 1.0;
+            val = Math.max(0.5, Math.round((val + delta) * 10) / 10);
+            input.value = val;
+        }
+
+        async function submitQuickWaste() {
+            const kId = localStorage.getItem('kitchen_id');
+            const menuId = document.getElementById('quickWasteMenuSelect').value;
+            const qty = parseFloat(document.getElementById('quickWasteQty').value) || 1.0;
+            const submitBtn = document.getElementById('submitWasteBtn');
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Logging...';
+
+            try {
+                const res = await fetch('/api/waste/quick', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        kitchen_id: parseInt(kId),
+                        menu_item_id: menuId ? parseInt(menuId) : null,
+                        quantity: qty,
+                        reason: selectedWasteReason
+                    })
+                });
+                const data = await res.json();
+                if (data.success) {
+                    closeQuickWasteModal();
+                    await refreshAllDashboard();
+                } else {
+                    alert('Error: ' + data.message);
+                }
+            } catch (err) {
+                alert('Failed to log waste: ' + err.message);
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Confirm Waste Log';
+            }
+        }
+
+        // -----------------------------------------
+        // POS Lunch Rush Simulator Modal
+        // -----------------------------------------
+        function openPosSyncModal() {
+            document.getElementById('posSyncModal').style.display = 'flex';
+        }
+
+        function closePosSyncModal() {
+            document.getElementById('posSyncModal').style.display = 'none';
+        }
+
+        async function triggerLunchRush() {
+            const kId = localStorage.getItem('kitchen_id');
+            const statusEl = document.getElementById('posSyncStatus');
+            const runBtn = document.getElementById('runLunchBtn');
+
+            runBtn.disabled = true;
+            runBtn.textContent = 'Simulating Orders...';
+            statusEl.innerHTML = '<p style="color: var(--primary);">Simulating live POS customer tickets and running automatic recipe inventory depletion...</p>';
+
+            try {
+                const res = await fetch(`/api/sales/${kId}/simulate-lunch`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' }
+                });
+                const data = await res.json();
+                if (data.success) {
+                    statusEl.innerHTML = `
+                        <div style="background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 10px; padding: 12px; margin-top: 10px;">
+                            <div style="font-weight: 700; color: #047857;">✅ ${data.message}</div>
+                            <div style="font-size: 0.88rem; color: #334155; margin-top: 4px;">
+                                Total Revenue Added: <strong>₹${data.total_revenue}</strong> | Portions Sold: <strong>${data.total_portions}</strong>
+                            </div>
+                            <div style="font-size: 0.82rem; color: #64748b; margin-top: 4px;">
+                                Auto-depleted <strong>${data.ingredients_depleted.length}</strong> recipe ingredients from stock!
+                            </div>
+                        </div>
+                    `;
+                    await refreshAllDashboard();
+                } else {
+                    statusEl.innerHTML = `<p style="color: red;">Error: ${data.message}</p>`;
+                }
+            } catch (err) {
+                statusEl.innerHTML = `<p style="color: red;">Failed: ${err.message}</p>`;
+            } finally {
+                runBtn.disabled = false;
+                runBtn.textContent = '🚀 Simulate Another Lunch Rush';
+            }
+        }
+
+        // -----------------------------------------
+        // Stock Receiving Modal Logic
+        // -----------------------------------------
+        function openReceiveStockModal() {
+            document.getElementById('receiveStockModal').style.display = 'flex';
+        }
+
+        function closeReceiveStockModal() {
+            document.getElementById('receiveStockModal').style.display = 'none';
+        }
+
+        async function submitReceiveStock() {
+            const kId = localStorage.getItem('kitchen_id');
+            const name = document.getElementById('recvIngredient').value.trim();
+            const qty = parseFloat(document.getElementById('recvQty').value);
+            const unit = document.getElementById('recvUnit').value.trim();
+            const expiry = document.getElementById('recvExpiry').value;
+            const statusEl = document.getElementById('recvStatus');
+
+            if (!name || isNaN(qty) || qty <= 0) {
+                statusEl.textContent = 'Please provide valid ingredient name and quantity.';
+                return;
+            }
+
+            try {
+                const res = await fetch(`/api/inventory/${kId}/receive`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        ingredient_name: name,
+                        quantity: qty,
+                        unit: unit || 'kg',
+                        expiry_date: expiry || null
+                    })
+                });
+                const data = await res.json();
+                if (data.success) {
+                    closeReceiveStockModal();
+                    await refreshAllDashboard();
+                } else {
+                    statusEl.textContent = 'Error: ' + data.message;
+                }
+            } catch (err) {
+                statusEl.textContent = 'Error: ' + err.message;
             }
         }
 
@@ -953,7 +1146,191 @@
         // 5. Periodic background refresh every 15 seconds
         setInterval(refreshAllDashboard, 15000);
 
+        // -----------------------------------------
+        // Daily Prep Sheet Modal
+        // -----------------------------------------
+        async function openPrepSheetModal() {
+            const kId = localStorage.getItem('kitchen_id');
+            if (!kId) {
+                alert('Please select or create a kitchen first.');
+                return;
+            }
+
+            const modal = document.getElementById('prepSheetModal');
+            const tbody = document.getElementById('prepSheetBody');
+            const dateEl = document.getElementById('prepSheetDate');
+            tbody.innerHTML = '<tr><td colspan="6" style="text-align:center; padding: 20px;">Loading prep sheet...</td></tr>';
+            modal.style.display = 'flex';
+
+            try {
+                const res = await fetch(`/api/preparation/export/prep-sheet/${kId}`, { cache: 'no-store' });
+                const data = await res.json();
+                if (data.success && data.prep_sheet && data.prep_sheet.length > 0) {
+                    dateEl.textContent = `Target Service Date: ${data.prep_date} (${data.kitchen_name})`;
+                    tbody.innerHTML = data.prep_sheet.map(item => `
+                        <tr>
+                            <td style="font-weight: 600;">${item.dish_name}</td>
+                            <td>${item.forecasted_demand}</td>
+                            <td>+${item.safety_buffer}</td>
+                            <td style="font-weight: 700; color: var(--primary, #e65100);">${item.recommended_prep_target} ${item.unit}</td>
+                            <td>${item.morning_batch}</td>
+                            <td>${item.evening_line_finish}</td>
+                        </tr>
+                    `).join('');
+                } else {
+                    dateEl.textContent = 'No predicted menu items yet.';
+                    tbody.innerHTML = '<tr><td colspan="6" style="text-align:center; padding: 20px;">No sales or menu data available to generate prep sheet. Add menu items and daily sales first.</td></tr>';
+                }
+            } catch (err) {
+                tbody.innerHTML = `<tr><td colspan="6" style="text-align:center; color: red; padding: 20px;">Failed to load prep sheet: ${err.message}</td></tr>`;
+            }
+        }
+
+        function closePrepSheetModal() {
+            document.getElementById('prepSheetModal').style.display = 'none';
+        }
+
     </script>
+
+    <!-- Prep Sheet Modal -->
+    <div id="prepSheetModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 9999; justify-content: center; align-items: center; padding: 20px; box-sizing: border-box;">
+        <div style="background: var(--card-bg, #fff); border-radius: 12px; width: 100%; max-width: 800px; max-height: 90vh; overflow-y: auto; padding: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); position: relative;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px; border-bottom: 1px solid var(--border, #eee); padding-bottom: 10px;">
+                <div>
+                    <h2 style="margin: 0 0 5px 0;">📋 Daily Kitchen Prep Sheet</h2>
+                    <p id="prepSheetDate" style="margin: 0; color: var(--text-muted, #666); font-size: 0.9rem;"></p>
+                </div>
+                <div style="display: flex; gap: 10px;">
+                    <button type="button" class="btn btn-secondary" onclick="window.print()">🖨️ Print Sheet</button>
+                    <button type="button" class="btn btn-secondary" onclick="closePrepSheetModal()" style="font-weight: bold;">✕ Close</button>
+                </div>
+            </div>
+            <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid var(--border, #ddd); background: rgba(0,0,0,0.03);">
+                            <th style="padding: 10px;">Dish Name</th>
+                            <th style="padding: 10px;">Forecast Demand</th>
+                            <th style="padding: 10px;">Buffer</th>
+                            <th style="padding: 10px;">Total Prep Target</th>
+                            <th style="padding: 10px;">Morning Prep</th>
+                            <th style="padding: 10px;">Line Finish</th>
+                        </tr>
+                    </thead>
+                    <tbody id="prepSheetBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rapid Floor Waste Modal -->
+    <div id="quickWasteModal" class="app-modal-backdrop" style="display: none;">
+        <div class="app-modal-dialog">
+            <div class="app-modal-header">
+                <h3>⚡ Fast Touch Floor Waste Logger</h3>
+                <button type="button" class="app-modal-close" onclick="closeQuickWasteModal()">✕</button>
+            </div>
+            <div class="app-modal-body">
+                <label style="font-size: 0.85rem; font-weight: 700; color: #475569; text-transform: uppercase;">1. Select Waste Reason</label>
+                <div class="touch-pills-grid">
+                    <div class="touch-pill selected" onclick="selectWasteReason('Overcooked', this)">🍳 Overcooked</div>
+                    <div class="touch-pill" onclick="selectWasteReason('Expired', this)">⏳ Expired</div>
+                    <div class="touch-pill" onclick="selectWasteReason('Prep Scraps', this)">🔪 Prep Scraps</div>
+                    <div class="touch-pill" onclick="selectWasteReason('Plate Return', this)">🍽️ Plate Return</div>
+                    <div class="touch-pill" onclick="selectWasteReason('Spilled/Dropped', this)">⚠️ Spilled/Drop</div>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 14px;">
+                    <label for="quickWasteMenuSelect" style="font-weight: 700; font-size: 0.88rem; color: #334155; margin-bottom: 6px; display: block;">2. Menu Item / Dish</label>
+                    <select id="quickWasteMenuSelect" style="width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); font-size: 0.95rem;"></select>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 10px;">
+                    <label for="quickWasteQty" style="font-weight: 700; font-size: 0.88rem; color: #334155; margin-bottom: 6px; display: block;">3. Quantity / Servings Lost</label>
+                    <input type="number" id="quickWasteQty" value="1.0" min="0.1" step="0.5" style="width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); font-size: 1.1rem; font-weight: 700; text-align: center;">
+                    <div class="touch-steppers">
+                        <button type="button" class="touch-step-btn" onclick="stepQuickWasteQty(-0.5)">- 0.5</button>
+                        <button type="button" class="touch-step-btn" onclick="stepQuickWasteQty(0.5)">+ 0.5</button>
+                        <button type="button" class="touch-step-btn" onclick="stepQuickWasteQty(1.0)">+ 1.0</button>
+                        <button type="button" class="touch-step-btn" onclick="stepQuickWasteQty(2.0)">+ 2.0</button>
+                        <button type="button" class="touch-step-btn" onclick="stepQuickWasteQty(5.0)">+ 5.0</button>
+                    </div>
+                </div>
+            </div>
+            <div class="app-modal-footer">
+                <button type="button" class="btn btn-action-secondary" onclick="closeQuickWasteModal()">Cancel</button>
+                <button type="button" id="submitWasteBtn" class="btn btn-action-primary" onclick="submitQuickWaste()">Confirm Waste Log</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- POS Sales Sync & Lunch Rush Simulator Modal -->
+    <div id="posSyncModal" class="app-modal-backdrop" style="display: none;">
+        <div class="app-modal-dialog">
+            <div class="app-modal-header">
+                <h3>📥 POS Integration & Order Simulator</h3>
+                <button type="button" class="app-modal-close" onclick="closePosSyncModal()">✕</button>
+            </div>
+            <div class="app-modal-body">
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 15px;">
+                    Simulate real-time point-of-sale customer orders. Each ticket automatically increments sales revenue and depletes the corresponding raw ingredients from inventory via recipe bills of materials.
+                </p>
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <button type="button" id="runLunchBtn" class="btn-action-primary" style="justify-content: center; padding: 14px;" onclick="triggerLunchRush()">
+                        🚀 Simulate Today's Lunch Rush (25 Orders)
+                    </button>
+                    <a href="/sales" class="btn-action-secondary" style="justify-content: center; padding: 10px;">
+                        📂 Upload POS CSV File (Toast / Square / Clover)
+                    </a>
+                </div>
+                <div id="posSyncStatus" style="margin-top: 15px;"></div>
+            </div>
+            <div class="app-modal-footer">
+                <button type="button" class="btn btn-action-secondary" onclick="closePosSyncModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Receive Supplier Stock Modal -->
+    <div id="receiveStockModal" class="app-modal-backdrop" style="display: none;">
+        <div class="app-modal-dialog">
+            <div class="app-modal-header">
+                <h3>📦 Receive Supplier Delivery (Stock In)</h3>
+                <button type="button" class="app-modal-close" onclick="closeReceiveStockModal()">✕</button>
+            </div>
+            <div class="app-modal-body">
+                <div class="form-group" style="margin-bottom: 12px;">
+                    <label style="font-weight: 700; font-size: 0.88rem; color: #334155;">Ingredient Name</label>
+                    <input type="text" id="recvIngredient" placeholder="e.g. Mozzarella, Chicken Breast, Flour" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border);">
+                </div>
+                <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 10px; margin-bottom: 12px;">
+                    <div class="form-group">
+                        <label style="font-weight: 700; font-size: 0.88rem; color: #334155;">Quantity Received</label>
+                        <input type="number" id="recvQty" placeholder="e.g. 25" min="0.1" step="0.5" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border);">
+                    </div>
+                    <div class="form-group">
+                        <label style="font-weight: 700; font-size: 0.88rem; color: #334155;">Unit</label>
+                        <select id="recvUnit" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border);">
+                            <option value="kg">kg</option>
+                            <option value="g">g</option>
+                            <option value="l">liter</option>
+                            <option value="ml">ml</option>
+                            <option value="pieces">pieces</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group" style="margin-bottom: 12px;">
+                    <label style="font-weight: 700; font-size: 0.88rem; color: #334155;">Batch Expiry Date (FIFO)</label>
+                    <input type="date" id="recvExpiry" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border);">
+                </div>
+                <div id="recvStatus" style="font-size: 0.85rem; color: red;"></div>
+            </div>
+            <div class="app-modal-footer">
+                <button type="button" class="btn btn-action-secondary" onclick="closeReceiveStockModal()">Cancel</button>
+                <button type="button" class="btn btn-action-primary" onclick="submitReceiveStock()">Confirm Delivery</button>
+            </div>
+        </div>
+    </div>
 
 </body>
 

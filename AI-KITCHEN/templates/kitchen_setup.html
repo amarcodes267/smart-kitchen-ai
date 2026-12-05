@@ -10,6 +10,7 @@
         rel="stylesheet"
         href="{{ url_for('static', filename='css/style.css') }}"
     >
+    <script src="{{ url_for('static', filename='js/kitchen.js') }}"></script>
 
     <style>
         .setup-container {
@@ -273,8 +274,15 @@
                     );
 
 
-                    const result =
-                        await response.json();
+                    const rawText = await response.text();
+                    let result = {};
+                    try {
+                        result = JSON.parse(rawText);
+                    } catch (parseError) {
+                        throw new Error(
+                            `Server returned an unexpected response (HTTP ${response.status}).`
+                        );
+                    }
 
 
                     if (!response.ok) {

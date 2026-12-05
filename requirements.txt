@@ -1,5 +1,7 @@
 Flask
 Flask-SQLAlchemy
+Werkzeug
+itsdangerous
 psycopg2-binary
 python-dotenv
 

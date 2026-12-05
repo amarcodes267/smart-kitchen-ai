@@ -9,18 +9,21 @@ class Prediction(db.Model):
     kitchen_id = db.Column(
         db.Integer,
         db.ForeignKey("kitchens.id"),
-        nullable=False
+        nullable=False,
+        index=True
     )
 
     menu_item_id = db.Column(
         db.Integer,
         db.ForeignKey("menu_items.id"),
-        nullable=False
+        nullable=False,
+        index=True
     )
 
     prediction_date = db.Column(
         db.Date,
-        nullable=False
+        nullable=False,
+        index=True
     )
 
     predicted_demand = db.Column(

@@ -9,18 +9,21 @@ class Sales(db.Model):
     kitchen_id = db.Column(
         db.Integer,
         db.ForeignKey("kitchens.id"),
-        nullable=False
+        nullable=False,
+        index=True
     )
 
     menu_item_id = db.Column(
         db.Integer,
         db.ForeignKey("menu_items.id"),
-        nullable=False
+        nullable=False,
+        index=True
     )
 
     sale_date = db.Column(
         db.Date,
-        nullable=False
+        nullable=False,
+        index=True
     )
 
     quantity_sold = db.Column(

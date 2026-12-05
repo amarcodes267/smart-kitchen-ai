@@ -1,0 +1,42 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: smart_kitchen_web
+    ports:
+      - "5000:5000"
+    environment:
+      - SECRET_KEY=${SECRET_KEY:-commercial-smart-kitchen-production-secret-key-32b}
+      - DATABASE_URL=postgresql://${POSTGRES_USER:-kitchen_admin}:${POSTGRES_PASSWORD:-kitchen_pass123}@db:5432/${POSTGRES_DB:-smart_kitchen}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - FLASK_DEBUG=False
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - uploads_data:/app/static/uploads
+    restart: unless-stopped
+
+  db:
+    image: postgres:16-alpine
+    container_name: smart_kitchen_db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-kitchen_admin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-kitchen_pass123}
+      POSTGRES_DB: ${POSTGRES_DB:-smart_kitchen}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-kitchen_admin} -d ${POSTGRES_DB:-smart_kitchen}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  uploads_data:
+

@@ -9,7 +9,8 @@ class Inventory(db.Model):
     kitchen_id = db.Column(
         db.Integer,
         db.ForeignKey("kitchens.id"),
-        nullable=False
+        nullable=False,
+        index=True
     )
 
     ingredient_name = db.Column(
@@ -35,6 +36,29 @@ class Inventory(db.Model):
         default=0
     )
 
+    cost_per_unit = db.Column(
+        db.Float,
+        nullable=False,
+        default=0.0
+    )
+
+    batch_number = db.Column(
+        db.String(100),
+        nullable=True
+    )
+
+    supplier_id = db.Column(
+        db.Integer,
+        db.ForeignKey("suppliers.id"),
+        nullable=True
+    )
+
+    storage_location = db.Column(
+        db.String(100),
+        nullable=True,
+        default="Main Cold Storage"
+    )
+
     expiry_date = db.Column(
         db.Date,
         nullable=True
@@ -47,13 +71,20 @@ class Inventory(db.Model):
     )
 
     def to_dict(self):
+        unit_cost = float(self.cost_per_unit or 0.0)
+        qty = float(self.quantity or 0.0)
         return {
             "id": self.id,
             "kitchen_id": self.kitchen_id,
             "ingredient_name": self.ingredient_name,
-            "quantity": self.quantity,
+            "quantity": qty,
             "unit": self.unit,
-            "minimum_stock": self.minimum_stock,
+            "minimum_stock": float(self.minimum_stock or 0.0),
+            "cost_per_unit": round(unit_cost, 2),
+            "total_value": round(qty * unit_cost, 2),
+            "batch_number": self.batch_number,
+            "supplier_id": self.supplier_id,
+            "storage_location": self.storage_location,
             "expiry_date": (
                 self.expiry_date.isoformat()
                 if self.expiry_date else None

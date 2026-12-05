@@ -10,13 +10,15 @@ class Recipe(db.Model):
     kitchen_id = db.Column(
         db.Integer,
         db.ForeignKey("kitchens.id"),
-        nullable=False
+        nullable=False,
+        index=True
     )
 
     menu_item_id = db.Column(
         db.Integer,
         db.ForeignKey("menu_items.id"),
-        nullable=True
+        nullable=True,
+        index=True
     )
 
     food_item_name = db.Column(
@@ -235,13 +237,15 @@ class RecipeIngredient(db.Model):
     recipe_id = db.Column(
         db.Integer,
         db.ForeignKey("recipes.id"),
-        nullable=False
+        nullable=False,
+        index=True
     )
 
     inventory_id = db.Column(
         db.Integer,
         db.ForeignKey("inventory.id"),
-        nullable=True
+        nullable=True,
+        index=True
     )
 
     name = db.Column(

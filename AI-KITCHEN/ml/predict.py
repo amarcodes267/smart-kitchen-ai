@@ -5,7 +5,14 @@ import joblib
 import numpy as np
 import pandas as pd
 
-from .feature_config import get_feature_columns
+try:
+    from .feature_config import get_feature_columns
+except ImportError:
+    try:
+        from feature_config import get_feature_columns
+    except ImportError:
+        def get_feature_columns():
+            return ["day_of_week", "month", "previous_sales", "rolling_7_day_avg"]
 
 
 # =========================================================
@@ -52,23 +59,35 @@ class FallbackDemandModel:
 # LOAD MODEL
 # =========================================================
 
+_CACHED_MODEL = None
+_CACHED_FEATURES = None
+
+
 def load_model():
-    """Load the trained XGBoost model and canonical feature columns."""
+    """Load the trained XGBoost model and canonical feature columns with in-memory caching."""
+    global _CACHED_MODEL, _CACHED_FEATURES
+    if _CACHED_MODEL is not None and _CACHED_FEATURES is not None:
+        return _CACHED_MODEL, _CACHED_FEATURES
+
     if not MODEL_PATH.exists():
-        return FallbackDemandModel(), get_feature_columns()
+        _CACHED_MODEL = FallbackDemandModel()
+        _CACHED_FEATURES = get_feature_columns()
+        return _CACHED_MODEL, _CACHED_FEATURES
 
     try:
         model_data = joblib.load(MODEL_PATH)
         if isinstance(model_data, dict):
-            model = model_data.get("model", FallbackDemandModel())
-            features = model_data.get("features", get_feature_columns())
+            _CACHED_MODEL = model_data.get("model", FallbackDemandModel())
+            _CACHED_FEATURES = model_data.get("features", get_feature_columns())
         else:
-            model = model_data
-            features = get_feature_columns()
-        return model, features
+            _CACHED_MODEL = model_data
+            _CACHED_FEATURES = get_feature_columns()
+        return _CACHED_MODEL, _CACHED_FEATURES
     except Exception as e:
         print(f"[WARN] Failed to load model from {MODEL_PATH}: {e}. Using fallback.")
-        return FallbackDemandModel(), get_feature_columns()
+        _CACHED_MODEL = FallbackDemandModel()
+        _CACHED_FEATURES = get_feature_columns()
+        return _CACHED_MODEL, _CACHED_FEATURES
 
 
 # =========================================================

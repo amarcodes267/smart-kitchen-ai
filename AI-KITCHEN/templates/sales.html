@@ -5,12 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Sales | AI Kitchen</title>
+    <title>POS Sales & Orders | AI Kitchen Pro</title>
 
     <link
         rel="stylesheet"
         href="{{ url_for('static', filename='css/style.css') }}"
     >
+    <script src="{{ url_for('static', filename='js/kitchen.js') }}"></script>
 
     <style>
         /* Specific sales layout adjustments */
@@ -25,24 +26,55 @@
 
     <nav class="navbar">
 
-        <div class="logo">
-            🍽️ AI Kitchen <span class="logo-tag">AI OS</span>
+        <div class="nav-brand-section">
+            <a href="/dashboard" class="logo">
+                🍽️ AI Kitchen <span class="logo-tag">Pro OS</span>
+            </a>
+            <div class="kitchen-selector-badge" onclick="openKitchenSwitcherModal()" title="Switch Location / Kitchen Branch">
+                <span class="kitchen-dot">●</span>
+                <span id="navKitchenName">Main Kitchen</span>
+                <span style="font-size: 0.75rem;">▾</span>
+            </div>
         </div>
 
         <div class="nav-links">
-            <a href="/">Home</a>
-            <a href="/dashboard">Dashboard</a>
-            <a href="/kitchen-setup">Setup</a>
-            <a href="/menu">Menu</a>
-            <a href="/recipes">Recipes</a>
-            <a href="/inventory">Inventory</a>
-            <a href="/sales" class="active">Sales</a>
-            <a href="/waste">Waste</a>
-            <a href="/predictions">Predictions</a>
-            <a href="/analytics">Analytics</a>
-            <a href="/alerts">Alerts</a>
-            <a href="/health-score">Health</a>
-            <a href="/shopping">Shopping</a>
+            <a href="/dashboard" class="nav-item">📊 Dashboard</a>
+
+            <div class="nav-dropdown">
+                <button type="button" class="nav-dropdown-btn active" style="color: #047857; font-weight: 700;">Daily Ops ▾</button>
+                <div class="nav-dropdown-content">
+                    <a href="/dashboard">📋 Station Prep Sheet</a>
+                    <a href="/waste">⚡ Fast Waste Logger</a>
+                    <a href="/sales" style="color: #047857; font-weight: 700;">🧾 POS Sales & Sync</a>
+                </div>
+            </div>
+
+            <div class="nav-dropdown">
+                <button type="button" class="nav-dropdown-btn">Kitchen & Supply ▾</button>
+                <div class="nav-dropdown-content">
+                    <a href="/inventory">📦 Inventory & Batches</a>
+                    <a href="/recipes">📖 Recipe Costing (BOM)</a>
+                    <a href="/menu">🍽️ Menu Engineering</a>
+                    <a href="/shopping">🛒 Smart Orders (PO)</a>
+                </div>
+            </div>
+
+            <div class="nav-dropdown">
+                <button type="button" class="nav-dropdown-btn">Intelligence ▾</button>
+                <div class="nav-dropdown-content">
+                    <a href="/predictions">🤖 AI Demand Forecast</a>
+                    <a href="/analytics">📈 Food Cost & Variance</a>
+                    <a href="/alerts">🔔 Operational Alerts</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-right-actions">
+            <div class="nav-health-pill" id="navHealthPill" onclick="openHealthScoreModal()" title="View Kitchen Health & Food Safety Score">
+                <span class="health-dot"></span>
+                <span id="navHealthValue">--%</span> Health
+            </div>
+            <a href="/kitchen-setup" class="btn-action-secondary" style="padding: 6px 12px; font-size: 0.85rem;" title="Kitchen Settings">⚙️ Setup</a>
         </div>
 
     </nav>
@@ -188,9 +220,16 @@
 
             <div class="sales-card">
 
-                <h2>
-                    📊 Sales History
-                </h2>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; flex-wrap: wrap; gap: 10px;">
+                    <h2 style="margin: 0;">
+                        📊 Sales History
+                    </h2>
+                    <div style="display: flex; gap: 8px;">
+                        <input type="file" id="posCsvFileInput" accept=".csv" style="display: none;" onchange="handlePosCsvUpload(event)">
+                        <button type="button" class="btn btn-secondary" onclick="document.getElementById('posCsvFileInput').click()">📥 Import POS CSV</button>
+                        <button type="button" class="btn btn-secondary" onclick="exportSalesCsv()">📤 Export CSV</button>
+                    </div>
+                </div>
 
                 <div class="table-wrapper">
 
@@ -279,6 +318,53 @@
                 }
             } catch(e) {}
             return null;
+        }
+
+        function exportSalesCsv() {
+            const kId = localStorage.getItem('kitchen_id');
+            if (!kId) {
+                alert('Please select or create a kitchen first.');
+                return;
+            }
+            window.location.href = `/api/analytics/export/sales/${kId}`;
+        }
+
+        async function handlePosCsvUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const kId = await ensureKitchenId();
+            if (!kId) {
+                alert('Please select or create a kitchen first.');
+                return;
+            }
+
+            const formData = new FormData();
+            formData.append('file', file);
+
+            const msg = document.getElementById('message');
+            try {
+                const res = await fetch(`/api/sales/${kId}/import-csv`, {
+                    method: 'POST',
+                    body: formData
+                });
+                const data = await res.json();
+                if (data.success) {
+                    msg.className = 'message success';
+                    msg.textContent = `✅ ${data.message}`;
+                    msg.style.display = 'block';
+                    loadSales(kId);
+                } else {
+                    msg.className = 'message error';
+                    msg.textContent = `❌ ${data.message || 'CSV Import failed.'}`;
+                    msg.style.display = 'block';
+                }
+            } catch (err) {
+                msg.className = 'message error';
+                msg.textContent = `❌ Import error: ${err.message}`;
+                msg.style.display = 'block';
+            }
+            event.target.value = '';
         }
 
 

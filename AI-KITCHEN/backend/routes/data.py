@@ -30,17 +30,21 @@ TRAIN_PATH = (
 # LOAD DATA
 # =========================================================
 
+_CACHED_DATASET = None
+
+
 def load_dataset():
+    global _CACHED_DATASET
+    if _CACHED_DATASET is not None:
+        return _CACHED_DATASET.copy()
 
     if not TRAIN_PATH.exists():
-
         raise FileNotFoundError(
             f"kitchen_data.csv not found at {TRAIN_PATH}"
         )
 
-    return pd.read_csv(
-        TRAIN_PATH
-    )
+    _CACHED_DATASET = pd.read_csv(TRAIN_PATH)
+    return _CACHED_DATASET.copy()
 
 
 # =========================================================

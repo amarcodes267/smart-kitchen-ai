@@ -1,0 +1,2181 @@
+date,kitchen_id,menu_item_id,dish_name,category,base_price,selling_price,day_of_week,month,is_weekend,promotion_active,weather_condition,previous_sales,rolling_7_day_avg,quantity_sold,revenue
+2025-09-13,1,1,Margherita Pizza,Main Course,14.5,14.5,5,9,1,0,Clear,47.0,45.0,54,783.0
+2025-09-14,1,1,Margherita Pizza,Main Course,14.5,14.5,6,9,1,0,Clear,54.0,46.7,52,754.0
+2025-09-15,1,1,Margherita Pizza,Main Course,14.5,14.5,0,9,0,0,Rainy,52.0,46.9,42,609.0
+2025-09-16,1,1,Margherita Pizza,Main Course,14.5,14.5,1,9,0,0,Clear,42.0,46.7,39,565.5
+2025-09-17,1,1,Margherita Pizza,Main Course,14.5,14.5,2,9,0,0,Clear,39.0,46.0,38,551.0
+2025-09-18,1,1,Margherita Pizza,Main Course,14.5,14.5,3,9,0,0,Rainy,38.0,45.1,43,623.5
+2025-09-19,1,1,Margherita Pizza,Main Course,14.5,14.5,4,9,0,0,Rainy,43.0,45.0,46,667.0
+2025-09-20,1,1,Margherita Pizza,Main Course,14.5,14.5,5,9,1,0,Clear,46.0,44.9,53,768.5
+2025-09-21,1,1,Margherita Pizza,Main Course,14.5,14.5,6,9,1,0,Clear,53.0,44.7,50,725.0
+2025-09-22,1,1,Margherita Pizza,Main Course,14.5,14.5,0,9,0,0,Clear,50.0,44.4,41,594.5
+2025-09-23,1,1,Margherita Pizza,Main Course,14.5,14.5,1,9,0,0,Rainy,41.0,44.3,45,652.5
+2025-09-24,1,1,Margherita Pizza,Main Course,14.5,14.5,2,9,0,0,Clear,45.0,45.1,45,652.5
+2025-09-25,1,1,Margherita Pizza,Main Course,14.5,14.5,3,9,0,0,Clear,45.0,46.1,41,594.5
+2025-09-26,1,1,Margherita Pizza,Main Course,14.5,14.5,4,9,0,0,Rainy,41.0,45.9,47,681.5
+2025-09-27,1,1,Margherita Pizza,Main Course,14.5,14.5,5,9,1,0,Clear,47.0,46.0,54,783.0
+2025-09-28,1,1,Margherita Pizza,Main Course,14.5,14.5,6,9,1,0,Rainy,54.0,46.1,52,754.0
+2025-09-29,1,1,Margherita Pizza,Main Course,14.5,14.5,0,9,0,0,Clear,52.0,46.4,42,609.0
+2025-09-30,1,1,Margherita Pizza,Main Course,14.5,14.5,1,9,0,0,Clear,42.0,46.6,47,681.5
+2025-10-01,1,1,Margherita Pizza,Main Course,14.5,14.5,2,10,0,0,Clear,47.0,46.9,40,580.0
+2025-10-02,1,1,Margherita Pizza,Main Course,14.5,14.5,3,10,0,0,Rainy,40.0,46.1,43,623.5
+2025-10-03,1,1,Margherita Pizza,Main Course,14.5,14.5,4,10,0,0,Extreme,43.0,46.4,43,623.5
+2025-10-04,1,1,Margherita Pizza,Main Course,14.5,14.5,5,10,1,0,Clear,43.0,45.9,49,710.5
+2025-10-05,1,1,Margherita Pizza,Main Course,14.5,14.5,6,10,1,0,Clear,49.0,45.1,54,783.0
+2025-10-06,1,1,Margherita Pizza,Main Course,14.5,14.5,0,10,0,0,Clear,54.0,45.4,46,667.0
+2025-10-07,1,1,Margherita Pizza,Main Course,14.5,14.5,1,10,0,0,Clear,46.0,46.0,43,623.5
+2025-10-08,1,1,Margherita Pizza,Main Course,14.5,14.5,2,10,0,0,Clear,43.0,45.4,42,609.0
+2025-10-09,1,1,Margherita Pizza,Main Course,14.5,14.5,3,10,0,0,Rainy,42.0,45.7,48,696.0
+2025-10-10,1,1,Margherita Pizza,Main Course,14.5,14.5,4,10,0,0,Clear,48.0,46.4,40,580.0
+2025-10-11,1,1,Margherita Pizza,Main Course,14.5,14.5,5,10,1,0,Clear,40.0,46.0,46,667.0
+2025-10-12,1,1,Margherita Pizza,Main Course,14.5,14.5,6,10,1,0,Clear,46.0,45.6,52,754.0
+2025-10-13,1,1,Margherita Pizza,Main Course,14.5,14.5,0,10,0,0,Clear,52.0,45.3,45,652.5
+2025-10-14,1,1,Margherita Pizza,Main Course,14.5,14.5,1,10,0,0,Clear,45.0,45.1,47,681.5
+2025-10-15,1,1,Margherita Pizza,Main Course,14.5,14.5,2,10,0,0,Clear,47.0,45.7,42,609.0
+2025-10-16,1,1,Margherita Pizza,Main Course,14.5,14.5,3,10,0,0,Clear,42.0,45.7,44,638.0
+2025-10-17,1,1,Margherita Pizza,Main Course,14.5,14.5,4,10,0,0,Clear,44.0,45.1,46,667.0
+2025-10-18,1,1,Margherita Pizza,Main Course,14.5,14.5,5,10,1,0,Clear,46.0,46.0,49,710.5
+2025-10-19,1,1,Margherita Pizza,Main Course,14.5,14.5,6,10,1,0,Clear,49.0,46.4,51,739.5
+2025-10-20,1,1,Margherita Pizza,Main Course,14.5,14.5,0,10,0,0,Clear,51.0,46.3,46,667.0
+2025-10-21,1,1,Margherita Pizza,Main Course,14.5,14.5,1,10,0,0,Clear,46.0,46.4,38,551.0
+2025-10-22,1,1,Margherita Pizza,Main Course,14.5,14.5,2,10,0,0,Clear,38.0,45.1,42,609.0
+2025-10-23,1,1,Margherita Pizza,Main Course,14.5,14.5,3,10,0,0,Rainy,42.0,45.1,44,638.0
+2025-10-24,1,1,Margherita Pizza,Main Course,14.5,14.5,4,10,0,0,Rainy,44.0,45.1,50,725.0
+2025-10-25,1,1,Margherita Pizza,Main Course,14.5,14.5,5,10,1,0,Clear,50.0,45.7,51,739.5
+2025-10-26,1,1,Margherita Pizza,Main Course,14.5,14.5,6,10,1,0,Clear,51.0,46.0,55,797.5
+2025-10-27,1,1,Margherita Pizza,Main Course,14.5,14.5,0,10,0,0,Clear,55.0,46.6,44,638.0
+2025-10-28,1,1,Margherita Pizza,Main Course,14.5,14.5,1,10,0,0,Extreme,44.0,46.3,36,522.0
+2025-10-29,1,1,Margherita Pizza,Main Course,14.5,14.5,2,10,0,0,Rainy,36.0,46.0,41,594.5
+2025-10-30,1,1,Margherita Pizza,Main Course,14.5,14.5,3,10,0,0,Clear,41.0,45.9,44,638.0
+2025-10-31,1,1,Margherita Pizza,Main Course,14.5,14.5,4,10,0,0,Rainy,44.0,45.9,47,681.5
+2025-11-01,1,1,Margherita Pizza,Main Course,14.5,14.5,5,11,1,0,Clear,47.0,45.4,48,696.0
+2025-11-02,1,1,Margherita Pizza,Main Course,14.5,14.5,6,11,1,0,Rainy,48.0,45.0,57,826.5
+2025-11-03,1,1,Margherita Pizza,Main Course,14.5,14.5,0,11,0,0,Rainy,57.0,45.3,48,696.0
+2025-11-04,1,1,Margherita Pizza,Main Course,14.5,14.5,1,11,0,0,Clear,48.0,45.9,50,725.0
+2025-11-05,1,1,Margherita Pizza,Main Course,14.5,14.5,2,11,0,0,Clear,50.0,47.9,48,696.0
+2025-11-06,1,1,Margherita Pizza,Main Course,14.5,14.5,3,11,0,0,Clear,48.0,48.9,40,580.0
+2025-11-07,1,1,Margherita Pizza,Main Course,14.5,12.32,4,11,0,1,Rainy,40.0,48.3,57,702.24
+2025-11-08,1,1,Margherita Pizza,Main Course,14.5,14.5,5,11,1,0,Cold,57.0,49.7,67,971.5
+2025-11-09,1,1,Margherita Pizza,Main Course,14.5,14.5,6,11,1,0,Clear,67.0,52.4,59,855.5
+2025-11-10,1,1,Margherita Pizza,Main Course,14.5,14.5,0,11,0,0,Clear,59.0,52.7,53,768.5
+2025-11-11,1,1,Margherita Pizza,Main Course,14.5,14.5,1,11,0,0,Clear,53.0,53.4,51,739.5
+2025-11-12,1,1,Margherita Pizza,Main Course,14.5,14.5,2,11,0,0,Rainy,51.0,53.6,51,739.5
+2025-11-13,1,1,Margherita Pizza,Main Course,14.5,14.5,3,11,0,0,Clear,51.0,54.0,46,667.0
+2025-11-14,1,1,Margherita Pizza,Main Course,14.5,14.5,4,11,0,0,Rainy,46.0,54.9,44,638.0
+2025-11-15,1,1,Margherita Pizza,Main Course,14.5,14.5,5,11,1,0,Cold,44.0,53.0,62,899.0
+2025-11-16,1,1,Margherita Pizza,Main Course,14.5,14.5,6,11,1,0,Clear,62.0,52.3,63,913.5
+2025-11-17,1,1,Margherita Pizza,Main Course,14.5,14.5,0,11,0,0,Clear,63.0,52.9,49,710.5
+2025-11-18,1,1,Margherita Pizza,Main Course,14.5,14.5,1,11,0,0,Clear,49.0,52.3,42,609.0
+2025-11-19,1,1,Margherita Pizza,Main Course,14.5,14.5,2,11,0,0,Cold,42.0,51.0,46,667.0
+2025-11-20,1,1,Margherita Pizza,Main Course,14.5,12.32,3,11,0,1,Clear,46.0,50.3,55,677.6
+2025-11-21,1,1,Margherita Pizza,Main Course,14.5,14.5,4,11,0,0,Clear,55.0,51.6,50,725.0
+2025-11-22,1,1,Margherita Pizza,Main Course,14.5,14.5,5,11,1,0,Clear,50.0,52.4,54,783.0
+2025-11-23,1,1,Margherita Pizza,Main Course,14.5,14.5,6,11,1,0,Extreme,54.0,51.3,43,623.5
+2025-11-24,1,1,Margherita Pizza,Main Course,14.5,14.5,0,11,0,0,Clear,43.0,48.4,41,594.5
+2025-11-25,1,1,Margherita Pizza,Main Course,14.5,14.5,1,11,0,0,Clear,41.0,47.3,40,580.0
+2025-11-26,1,1,Margherita Pizza,Main Course,14.5,14.5,2,11,0,0,Rainy,40.0,47.0,41,594.5
+2025-11-27,1,1,Margherita Pizza,Main Course,14.5,14.5,3,11,0,0,Clear,41.0,46.3,42,609.0
+2025-11-28,1,1,Margherita Pizza,Main Course,14.5,14.5,4,11,0,0,Clear,42.0,44.4,57,826.5
+2025-11-29,1,1,Margherita Pizza,Main Course,14.5,14.5,5,11,1,0,Clear,57.0,45.4,60,870.0
+2025-11-30,1,1,Margherita Pizza,Main Course,14.5,14.5,6,11,1,0,Clear,60.0,46.3,55,797.5
+2025-12-01,1,1,Margherita Pizza,Main Course,14.5,14.5,0,12,0,0,Extreme,55.0,48.0,41,594.5
+2025-12-02,1,1,Margherita Pizza,Main Course,14.5,14.5,1,12,0,0,Clear,41.0,48.0,38,551.0
+2025-12-03,1,1,Margherita Pizza,Main Course,14.5,14.5,2,12,0,0,Cold,38.0,47.7,40,580.0
+2025-12-04,1,1,Margherita Pizza,Main Course,14.5,14.5,3,12,0,0,Rainy,40.0,47.6,50,725.0
+2025-12-05,1,1,Margherita Pizza,Main Course,14.5,12.32,4,12,0,1,Rainy,50.0,48.7,57,702.24
+2025-12-06,1,1,Margherita Pizza,Main Course,14.5,14.5,5,12,1,0,Clear,57.0,48.7,60,870.0
+2025-12-07,1,1,Margherita Pizza,Main Course,14.5,14.5,6,12,1,0,Clear,60.0,48.7,57,826.5
+2025-12-08,1,1,Margherita Pizza,Main Course,14.5,14.5,0,12,0,0,Clear,57.0,49.0,45,652.5
+2025-12-09,1,1,Margherita Pizza,Main Course,14.5,14.5,1,12,0,0,Clear,45.0,49.6,45,652.5
+2025-12-10,1,1,Margherita Pizza,Main Course,14.5,14.5,2,12,0,0,Clear,45.0,50.6,47,681.5
+2025-12-11,1,1,Margherita Pizza,Main Course,14.5,14.5,3,12,0,0,Cold,47.0,51.6,46,667.0
+2025-12-12,1,1,Margherita Pizza,Main Course,14.5,12.32,4,12,0,1,Clear,46.0,51.0,63,776.16
+2025-12-13,1,1,Margherita Pizza,Main Course,14.5,14.5,5,12,1,0,Clear,63.0,51.9,67,971.5
+2025-12-14,1,1,Margherita Pizza,Main Course,14.5,14.5,6,12,1,0,Rainy,67.0,52.9,65,942.5
+2025-12-15,1,1,Margherita Pizza,Main Course,14.5,12.32,0,12,0,1,Cold,65.0,54.0,53,652.96
+2025-12-16,1,1,Margherita Pizza,Main Course,14.5,14.5,1,12,0,0,Clear,53.0,55.1,50,725.0
+2025-12-17,1,1,Margherita Pizza,Main Course,14.5,14.5,2,12,0,0,Clear,50.0,55.9,47,681.5
+2025-12-18,1,1,Margherita Pizza,Main Course,14.5,14.5,3,12,0,0,Clear,47.0,55.9,50,725.0
+2025-12-19,1,1,Margherita Pizza,Main Course,14.5,14.5,4,12,0,0,Clear,50.0,56.4,59,855.5
+2025-12-20,1,1,Margherita Pizza,Main Course,14.5,14.5,5,12,1,0,Clear,59.0,55.9,64,928.0
+2025-12-21,1,1,Margherita Pizza,Main Course,14.5,14.5,6,12,1,0,Clear,64.0,55.4,66,957.0
+2025-12-22,1,1,Margherita Pizza,Main Course,14.5,14.5,0,12,0,0,Clear,66.0,55.6,50,725.0
+2025-12-23,1,1,Margherita Pizza,Main Course,14.5,14.5,1,12,0,0,Rainy,50.0,55.1,49,710.5
+2025-12-24,1,1,Margherita Pizza,Main Course,14.5,14.5,2,12,0,0,Clear,49.0,55.0,60,870.0
+2025-12-25,1,1,Margherita Pizza,Main Course,14.5,14.5,3,12,0,0,Clear,60.0,56.9,67,971.5
+2025-12-26,1,1,Margherita Pizza,Main Course,14.5,14.5,4,12,0,0,Clear,67.0,59.3,67,971.5
+2025-12-27,1,1,Margherita Pizza,Main Course,14.5,14.5,5,12,1,0,Clear,67.0,60.4,64,928.0
+2025-12-28,1,1,Margherita Pizza,Main Course,14.5,14.5,6,12,1,0,Clear,64.0,60.4,66,957.0
+2025-12-29,1,1,Margherita Pizza,Main Course,14.5,14.5,0,12,0,0,Clear,66.0,60.4,52,754.0
+2025-12-30,1,1,Margherita Pizza,Main Course,14.5,14.5,1,12,0,0,Clear,52.0,60.7,50,725.0
+2025-09-13,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,9,1,0,Clear,36.0,35.9,32,512.0
+2025-09-14,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,9,1,0,Clear,32.0,34.3,42,672.0
+2025-09-15,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,9,0,0,Clear,42.0,34.3,37,592.0
+2025-09-16,1,2,Pasta Carbonara,Main Course,16.0,13.6,1,9,0,1,Clear,37.0,34.7,37,503.2
+2025-09-17,1,2,Pasta Carbonara,Main Course,16.0,16.0,2,9,0,0,Clear,37.0,36.0,33,528.0
+2025-09-18,1,2,Pasta Carbonara,Main Course,16.0,16.0,3,9,0,0,Clear,33.0,35.6,33,528.0
+2025-09-19,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,9,0,0,Clear,33.0,35.7,36,576.0
+2025-09-20,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,9,1,0,Extreme,36.0,35.7,36,576.0
+2025-09-21,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,9,1,0,Clear,36.0,36.3,39,624.0
+2025-09-22,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,9,0,0,Clear,39.0,35.9,35,560.0
+2025-09-23,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,9,0,0,Clear,35.0,35.6,32,512.0
+2025-09-24,1,2,Pasta Carbonara,Main Course,16.0,16.0,2,9,0,0,Clear,32.0,34.9,34,544.0
+2025-09-25,1,2,Pasta Carbonara,Main Course,16.0,13.6,3,9,0,1,Rainy,34.0,35.0,39,530.4
+2025-09-26,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,9,0,0,Clear,39.0,35.9,43,688.0
+2025-09-27,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,9,1,0,Clear,43.0,36.9,36,576.0
+2025-09-28,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,9,1,0,Extreme,36.0,36.9,32,512.0
+2025-09-29,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,9,0,0,Clear,32.0,35.9,36,576.0
+2025-09-30,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,9,0,0,Cold,36.0,36.0,33,528.0
+2025-10-01,1,2,Pasta Carbonara,Main Course,16.0,16.0,2,10,0,0,Clear,33.0,36.1,30,480.0
+2025-10-02,1,2,Pasta Carbonara,Main Course,16.0,16.0,3,10,0,0,Clear,30.0,35.6,37,592.0
+2025-10-03,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,10,0,0,Clear,37.0,35.3,44,704.0
+2025-10-04,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,10,1,0,Clear,44.0,35.4,46,736.0
+2025-10-05,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,10,1,0,Clear,46.0,36.9,40,640.0
+2025-10-06,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,10,0,0,Rainy,40.0,38.0,39,624.0
+2025-10-07,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,10,0,0,Clear,39.0,38.4,32,512.0
+2025-10-08,1,2,Pasta Carbonara,Main Course,16.0,16.0,2,10,0,0,Rainy,32.0,38.3,32,512.0
+2025-10-09,1,2,Pasta Carbonara,Main Course,16.0,16.0,3,10,0,0,Clear,32.0,38.6,34,544.0
+2025-10-10,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,10,0,0,Clear,34.0,38.1,32,512.0
+2025-10-11,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,10,1,0,Rainy,32.0,36.4,41,656.0
+2025-10-12,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,10,1,0,Clear,41.0,35.7,41,656.0
+2025-10-13,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,10,0,0,Clear,41.0,35.9,31,496.0
+2025-10-14,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,10,0,0,Clear,31.0,34.7,34,544.0
+2025-10-15,1,2,Pasta Carbonara,Main Course,16.0,13.6,2,10,0,1,Clear,34.0,35.0,36,489.6
+2025-10-16,1,2,Pasta Carbonara,Main Course,16.0,16.0,3,10,0,0,Rainy,36.0,35.6,37,592.0
+2025-10-17,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,10,0,0,Rainy,37.0,36.0,43,688.0
+2025-10-18,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,10,1,0,Rainy,43.0,37.6,41,656.0
+2025-10-19,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,10,1,0,Clear,41.0,37.6,43,688.0
+2025-10-20,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,10,0,0,Clear,43.0,37.9,42,672.0
+2025-10-21,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,10,0,0,Clear,42.0,39.4,41,656.0
+2025-10-22,1,2,Pasta Carbonara,Main Course,16.0,13.6,2,10,0,1,Clear,41.0,40.4,40,544.0
+2025-10-23,1,2,Pasta Carbonara,Main Course,16.0,16.0,3,10,0,0,Clear,40.0,41.0,34,544.0
+2025-10-24,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,10,0,0,Clear,34.0,40.6,42,672.0
+2025-10-25,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,10,1,0,Cold,42.0,40.4,49,784.0
+2025-10-26,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,10,1,0,Clear,49.0,41.6,54,864.0
+2025-10-27,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,10,0,0,Clear,54.0,43.1,37,592.0
+2025-10-28,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,10,0,0,Cold,37.0,42.4,34,544.0
+2025-10-29,1,2,Pasta Carbonara,Main Course,16.0,13.6,2,10,0,1,Rainy,34.0,41.4,42,571.2
+2025-10-30,1,2,Pasta Carbonara,Main Course,16.0,16.0,3,10,0,0,Clear,42.0,41.7,36,576.0
+2025-10-31,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,10,0,0,Clear,36.0,42.0,37,592.0
+2025-11-01,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,11,1,0,Clear,37.0,41.3,46,736.0
+2025-11-02,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,11,1,0,Rainy,46.0,40.9,44,704.0
+2025-11-03,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,11,0,0,Clear,44.0,39.4,38,608.0
+2025-11-04,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,11,0,0,Cold,38.0,39.6,38,608.0
+2025-11-05,1,2,Pasta Carbonara,Main Course,16.0,16.0,2,11,0,0,Rainy,38.0,40.1,35,560.0
+2025-11-06,1,2,Pasta Carbonara,Main Course,16.0,16.0,3,11,0,0,Clear,35.0,39.1,35,560.0
+2025-11-07,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,11,0,0,Clear,35.0,39.0,33,528.0
+2025-11-08,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,11,1,0,Clear,33.0,38.4,41,656.0
+2025-11-09,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,11,1,0,Rainy,41.0,37.7,39,624.0
+2025-11-10,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,11,0,0,Clear,39.0,37.0,33,528.0
+2025-11-11,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,11,0,0,Cold,33.0,36.3,36,576.0
+2025-11-12,1,2,Pasta Carbonara,Main Course,16.0,16.0,2,11,0,0,Rainy,36.0,36.0,37,592.0
+2025-11-13,1,2,Pasta Carbonara,Main Course,16.0,16.0,3,11,0,0,Cold,37.0,36.3,36,576.0
+2025-11-14,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,11,0,0,Clear,36.0,36.4,38,608.0
+2025-11-15,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,11,1,0,Clear,38.0,37.1,44,704.0
+2025-11-16,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,11,1,0,Clear,44.0,37.6,44,704.0
+2025-11-17,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,11,0,0,Rainy,44.0,38.3,39,624.0
+2025-11-18,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,11,0,0,Cold,39.0,39.1,35,560.0
+2025-11-19,1,2,Pasta Carbonara,Main Course,16.0,16.0,2,11,0,0,Clear,35.0,39.0,36,576.0
+2025-11-20,1,2,Pasta Carbonara,Main Course,16.0,16.0,3,11,0,0,Clear,36.0,38.9,43,688.0
+2025-11-21,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,11,0,0,Rainy,43.0,39.9,48,768.0
+2025-11-22,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,11,1,0,Rainy,48.0,41.3,44,704.0
+2025-11-23,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,11,1,0,Cold,44.0,41.3,50,800.0
+2025-11-24,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,11,0,0,Clear,50.0,42.1,43,688.0
+2025-11-25,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,11,0,0,Rainy,43.0,42.7,40,640.0
+2025-11-26,1,2,Pasta Carbonara,Main Course,16.0,16.0,2,11,0,0,Clear,40.0,43.4,38,608.0
+2025-11-27,1,2,Pasta Carbonara,Main Course,16.0,16.0,3,11,0,0,Clear,38.0,43.7,39,624.0
+2025-11-28,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,11,0,0,Clear,39.0,43.1,53,848.0
+2025-11-29,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,11,1,0,Clear,53.0,43.9,55,880.0
+2025-11-30,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,11,1,0,Rainy,55.0,45.4,50,800.0
+2025-12-01,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,12,0,0,Clear,50.0,45.4,47,752.0
+2025-12-02,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,12,0,0,Clear,47.0,46.0,46,736.0
+2025-12-03,1,2,Pasta Carbonara,Main Course,16.0,16.0,2,12,0,0,Rainy,46.0,46.9,48,768.0
+2025-12-04,1,2,Pasta Carbonara,Main Course,16.0,16.0,3,12,0,0,Clear,48.0,48.3,44,704.0
+2025-12-05,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,12,0,0,Clear,44.0,49.0,44,704.0
+2025-12-06,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,12,1,0,Cold,44.0,47.7,49,784.0
+2025-12-07,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,12,1,0,Rainy,49.0,46.9,53,848.0
+2025-12-08,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,12,0,0,Clear,53.0,47.3,44,704.0
+2025-12-09,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,12,0,0,Clear,44.0,46.9,45,720.0
+2025-12-10,1,2,Pasta Carbonara,Main Course,16.0,16.0,2,12,0,0,Clear,45.0,46.7,42,672.0
+2025-12-11,1,2,Pasta Carbonara,Main Course,16.0,16.0,3,12,0,0,Clear,42.0,45.9,41,656.0
+2025-12-12,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,12,0,0,Clear,41.0,45.4,45,720.0
+2025-12-13,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,12,1,0,Clear,45.0,45.6,47,752.0
+2025-12-14,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,12,1,0,Rainy,47.0,45.3,53,848.0
+2025-12-15,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,12,0,0,Clear,53.0,45.3,47,752.0
+2025-12-16,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,12,0,0,Clear,47.0,45.7,39,624.0
+2025-12-17,1,2,Pasta Carbonara,Main Course,16.0,16.0,2,12,0,0,Clear,39.0,44.9,43,688.0
+2025-12-18,1,2,Pasta Carbonara,Main Course,16.0,13.6,3,12,0,1,Clear,43.0,45.0,45,612.0
+2025-12-19,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,12,0,0,Clear,45.0,45.6,44,704.0
+2025-12-20,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,12,1,0,Clear,44.0,45.4,51,816.0
+2025-12-21,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,12,1,0,Rainy,51.0,46.0,48,768.0
+2025-12-22,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,12,0,0,Clear,48.0,45.3,41,656.0
+2025-12-23,1,2,Pasta Carbonara,Main Course,16.0,16.0,1,12,0,0,Clear,41.0,44.4,38,608.0
+2025-12-24,1,2,Pasta Carbonara,Main Course,16.0,16.0,2,12,0,0,Clear,38.0,44.3,47,752.0
+2025-12-25,1,2,Pasta Carbonara,Main Course,16.0,13.6,3,12,0,1,Clear,47.0,44.9,60,816.0
+2025-12-26,1,2,Pasta Carbonara,Main Course,16.0,16.0,4,12,0,0,Clear,60.0,47.0,50,800.0
+2025-12-27,1,2,Pasta Carbonara,Main Course,16.0,16.0,5,12,1,0,Clear,50.0,47.9,53,848.0
+2025-12-28,1,2,Pasta Carbonara,Main Course,16.0,16.0,6,12,1,0,Clear,53.0,48.1,52,832.0
+2025-12-29,1,2,Pasta Carbonara,Main Course,16.0,16.0,0,12,0,0,Rainy,52.0,48.7,46,736.0
+2025-12-30,1,2,Pasta Carbonara,Main Course,16.0,13.6,1,12,0,1,Rainy,46.0,49.4,47,639.2
+2025-09-13,1,3,Lasagna Classica,Main Course,17.5,17.5,5,9,1,0,Extreme,28.0,29.1,29,507.5
+2025-09-14,1,3,Lasagna Classica,Main Course,17.5,17.5,6,9,1,0,Clear,29.0,28.9,32,560.0
+2025-09-15,1,3,Lasagna Classica,Main Course,17.5,17.5,0,9,0,0,Clear,32.0,28.6,25,437.5
+2025-09-16,1,3,Lasagna Classica,Main Course,17.5,17.5,1,9,0,0,Rainy,25.0,28.1,24,420.0
+2025-09-17,1,3,Lasagna Classica,Main Course,17.5,14.88,2,9,0,1,Rainy,24.0,28.3,27,401.76
+2025-09-18,1,3,Lasagna Classica,Main Course,17.5,17.5,3,9,0,0,Clear,27.0,28.1,26,455.0
+2025-09-19,1,3,Lasagna Classica,Main Course,17.5,17.5,4,9,0,0,Clear,26.0,27.3,30,525.0
+2025-09-20,1,3,Lasagna Classica,Main Course,17.5,17.5,5,9,1,0,Rainy,30.0,27.6,43,752.5
+2025-09-21,1,3,Lasagna Classica,Main Course,17.5,17.5,6,9,1,0,Extreme,43.0,29.6,28,490.0
+2025-09-22,1,3,Lasagna Classica,Main Course,17.5,17.5,0,9,0,0,Clear,28.0,29.0,26,455.0
+2025-09-23,1,3,Lasagna Classica,Main Course,17.5,17.5,1,9,0,0,Clear,26.0,29.1,26,455.0
+2025-09-24,1,3,Lasagna Classica,Main Course,17.5,14.88,2,9,0,1,Cold,26.0,29.4,34,505.92
+2025-09-25,1,3,Lasagna Classica,Main Course,17.5,17.5,3,9,0,0,Cold,34.0,30.4,33,577.5
+2025-09-26,1,3,Lasagna Classica,Main Course,17.5,17.5,4,9,0,0,Clear,33.0,31.4,30,525.0
+2025-09-27,1,3,Lasagna Classica,Main Course,17.5,17.5,5,9,1,0,Clear,30.0,31.4,29,507.5
+2025-09-28,1,3,Lasagna Classica,Main Course,17.5,17.5,6,9,1,0,Clear,29.0,29.4,33,577.5
+2025-09-29,1,3,Lasagna Classica,Main Course,17.5,17.5,0,9,0,0,Clear,33.0,30.1,29,507.5
+2025-09-30,1,3,Lasagna Classica,Main Course,17.5,17.5,1,9,0,0,Clear,29.0,30.6,29,507.5
+2025-10-01,1,3,Lasagna Classica,Main Course,17.5,17.5,2,10,0,0,Clear,29.0,31.0,31,542.5
+2025-10-02,1,3,Lasagna Classica,Main Course,17.5,14.88,3,10,0,1,Cold,31.0,30.6,29,431.52
+2025-10-03,1,3,Lasagna Classica,Main Course,17.5,17.5,4,10,0,0,Clear,29.0,30.0,33,577.5
+2025-10-04,1,3,Lasagna Classica,Main Course,17.5,17.5,5,10,1,0,Clear,33.0,30.4,34,595.0
+2025-10-05,1,3,Lasagna Classica,Main Course,17.5,17.5,6,10,1,0,Clear,34.0,31.1,35,612.5
+2025-10-06,1,3,Lasagna Classica,Main Course,17.5,17.5,0,10,0,0,Rainy,35.0,31.4,30,525.0
+2025-10-07,1,3,Lasagna Classica,Main Course,17.5,17.5,1,10,0,0,Rainy,30.0,31.6,29,507.5
+2025-10-08,1,3,Lasagna Classica,Main Course,17.5,17.5,2,10,0,0,Rainy,29.0,31.6,29,507.5
+2025-10-09,1,3,Lasagna Classica,Main Course,17.5,17.5,3,10,0,0,Cold,29.0,31.3,26,455.0
+2025-10-10,1,3,Lasagna Classica,Main Course,17.5,17.5,4,10,0,0,Clear,26.0,30.9,31,542.5
+2025-10-11,1,3,Lasagna Classica,Main Course,17.5,17.5,5,10,1,0,Clear,31.0,30.6,32,560.0
+2025-10-12,1,3,Lasagna Classica,Main Course,17.5,17.5,6,10,1,0,Cold,32.0,30.3,39,682.5
+2025-10-13,1,3,Lasagna Classica,Main Course,17.5,14.88,0,10,0,1,Rainy,39.0,30.9,35,520.8
+2025-10-14,1,3,Lasagna Classica,Main Course,17.5,17.5,1,10,0,0,Clear,35.0,31.6,29,507.5
+2025-10-15,1,3,Lasagna Classica,Main Course,17.5,17.5,2,10,0,0,Clear,29.0,31.6,28,490.0
+2025-10-16,1,3,Lasagna Classica,Main Course,17.5,14.88,3,10,0,1,Clear,28.0,31.4,34,505.92
+2025-10-17,1,3,Lasagna Classica,Main Course,17.5,17.5,4,10,0,0,Rainy,34.0,32.6,34,595.0
+2025-10-18,1,3,Lasagna Classica,Main Course,17.5,17.5,5,10,1,0,Clear,34.0,33.0,35,612.5
+2025-10-19,1,3,Lasagna Classica,Main Course,17.5,17.5,6,10,1,0,Clear,35.0,33.4,34,595.0
+2025-10-20,1,3,Lasagna Classica,Main Course,17.5,17.5,0,10,0,0,Clear,34.0,32.7,27,472.5
+2025-10-21,1,3,Lasagna Classica,Main Course,17.5,14.88,1,10,0,1,Cold,27.0,31.6,36,535.68
+2025-10-22,1,3,Lasagna Classica,Main Course,17.5,17.5,2,10,0,0,Clear,36.0,32.6,31,542.5
+2025-10-23,1,3,Lasagna Classica,Main Course,17.5,17.5,3,10,0,0,Clear,31.0,33.0,31,542.5
+2025-10-24,1,3,Lasagna Classica,Main Course,17.5,17.5,4,10,0,0,Clear,31.0,32.6,32,560.0
+2025-10-25,1,3,Lasagna Classica,Main Course,17.5,17.5,5,10,1,0,Clear,32.0,32.3,35,612.5
+2025-10-26,1,3,Lasagna Classica,Main Course,17.5,17.5,6,10,1,0,Cold,35.0,32.3,41,717.5
+2025-10-27,1,3,Lasagna Classica,Main Course,17.5,17.5,0,10,0,0,Clear,41.0,33.3,31,542.5
+2025-10-28,1,3,Lasagna Classica,Main Course,17.5,17.5,1,10,0,0,Rainy,31.0,33.9,30,525.0
+2025-10-29,1,3,Lasagna Classica,Main Course,17.5,17.5,2,10,0,0,Clear,30.0,33.0,30,525.0
+2025-10-30,1,3,Lasagna Classica,Main Course,17.5,17.5,3,10,0,0,Clear,30.0,32.9,30,525.0
+2025-10-31,1,3,Lasagna Classica,Main Course,17.5,14.88,4,10,0,1,Clear,30.0,32.7,41,610.08
+2025-11-01,1,3,Lasagna Classica,Main Course,17.5,17.5,5,11,1,0,Rainy,41.0,34.0,48,840.0
+2025-11-02,1,3,Lasagna Classica,Main Course,17.5,17.5,6,11,1,0,Rainy,48.0,35.9,45,787.5
+2025-11-03,1,3,Lasagna Classica,Main Course,17.5,17.5,0,11,0,0,Clear,45.0,36.4,36,630.0
+2025-11-04,1,3,Lasagna Classica,Main Course,17.5,17.5,1,11,0,0,Clear,36.0,37.1,34,595.0
+2025-11-05,1,3,Lasagna Classica,Main Course,17.5,17.5,2,11,0,0,Rainy,34.0,37.7,33,577.5
+2025-11-06,1,3,Lasagna Classica,Main Course,17.5,17.5,3,11,0,0,Clear,33.0,38.1,39,682.5
+2025-11-07,1,3,Lasagna Classica,Main Course,17.5,17.5,4,11,0,0,Clear,39.0,39.4,32,560.0
+2025-11-08,1,3,Lasagna Classica,Main Course,17.5,17.5,5,11,1,0,Rainy,32.0,38.1,45,787.5
+2025-11-09,1,3,Lasagna Classica,Main Course,17.5,17.5,6,11,1,0,Rainy,45.0,37.7,43,752.5
+2025-11-10,1,3,Lasagna Classica,Main Course,17.5,17.5,0,11,0,0,Cold,43.0,37.4,32,560.0
+2025-11-11,1,3,Lasagna Classica,Main Course,17.5,17.5,1,11,0,0,Rainy,32.0,36.9,30,525.0
+2025-11-12,1,3,Lasagna Classica,Main Course,17.5,14.88,2,11,0,1,Clear,30.0,36.3,27,401.76
+2025-11-13,1,3,Lasagna Classica,Main Course,17.5,17.5,3,11,0,0,Cold,27.0,35.4,32,560.0
+2025-11-14,1,3,Lasagna Classica,Main Course,17.5,17.5,4,11,0,0,Cold,32.0,34.4,36,630.0
+2025-11-15,1,3,Lasagna Classica,Main Course,17.5,17.5,5,11,1,0,Clear,36.0,35.0,43,752.5
+2025-11-16,1,3,Lasagna Classica,Main Course,17.5,17.5,6,11,1,0,Clear,43.0,34.7,35,612.5
+2025-11-17,1,3,Lasagna Classica,Main Course,17.5,17.5,0,11,0,0,Rainy,35.0,33.6,29,507.5
+2025-11-18,1,3,Lasagna Classica,Main Course,17.5,14.88,1,11,0,1,Clear,29.0,33.1,28,416.64
+2025-11-19,1,3,Lasagna Classica,Main Course,17.5,17.5,2,11,0,0,Clear,28.0,32.9,32,560.0
+2025-11-20,1,3,Lasagna Classica,Main Course,17.5,17.5,3,11,0,0,Clear,32.0,33.6,30,525.0
+2025-11-21,1,3,Lasagna Classica,Main Course,17.5,17.5,4,11,0,0,Clear,30.0,33.3,33,577.5
+2025-11-22,1,3,Lasagna Classica,Main Course,17.5,17.5,5,11,1,0,Clear,33.0,32.9,37,647.5
+2025-11-23,1,3,Lasagna Classica,Main Course,17.5,17.5,6,11,1,0,Clear,37.0,32.0,37,647.5
+2025-11-24,1,3,Lasagna Classica,Main Course,17.5,17.5,0,11,0,0,Clear,37.0,32.3,38,665.0
+2025-11-25,1,3,Lasagna Classica,Main Course,17.5,17.5,1,11,0,0,Clear,38.0,33.6,30,525.0
+2025-11-26,1,3,Lasagna Classica,Main Course,17.5,17.5,2,11,0,0,Clear,30.0,33.9,33,577.5
+2025-11-27,1,3,Lasagna Classica,Main Course,17.5,17.5,3,11,0,0,Clear,33.0,34.0,31,542.5
+2025-11-28,1,3,Lasagna Classica,Main Course,17.5,17.5,4,11,0,0,Clear,31.0,34.1,35,612.5
+2025-11-29,1,3,Lasagna Classica,Main Course,17.5,17.5,5,11,1,0,Rainy,35.0,34.4,37,647.5
+2025-11-30,1,3,Lasagna Classica,Main Course,17.5,17.5,6,11,1,0,Cold,37.0,34.4,41,717.5
+2025-12-01,1,3,Lasagna Classica,Main Course,17.5,14.88,0,12,0,1,Rainy,41.0,35.0,38,565.44
+2025-12-02,1,3,Lasagna Classica,Main Course,17.5,17.5,1,12,0,0,Rainy,38.0,35.0,31,542.5
+2025-12-03,1,3,Lasagna Classica,Main Course,17.5,17.5,2,12,0,0,Cold,31.0,35.1,32,560.0
+2025-12-04,1,3,Lasagna Classica,Main Course,17.5,17.5,3,12,0,0,Rainy,32.0,35.0,35,612.5
+2025-12-05,1,3,Lasagna Classica,Main Course,17.5,17.5,4,12,0,0,Cold,35.0,35.6,40,700.0
+2025-12-06,1,3,Lasagna Classica,Main Course,17.5,17.5,5,12,1,0,Clear,40.0,36.3,45,787.5
+2025-12-07,1,3,Lasagna Classica,Main Course,17.5,17.5,6,12,1,0,Clear,45.0,37.4,44,770.0
+2025-12-08,1,3,Lasagna Classica,Main Course,17.5,17.5,0,12,0,0,Clear,44.0,37.9,35,612.5
+2025-12-09,1,3,Lasagna Classica,Main Course,17.5,17.5,1,12,0,0,Clear,35.0,37.4,32,560.0
+2025-12-10,1,3,Lasagna Classica,Main Course,17.5,17.5,2,12,0,0,Clear,32.0,37.6,35,612.5
+2025-12-11,1,3,Lasagna Classica,Main Course,17.5,17.5,3,12,0,0,Clear,35.0,38.0,40,700.0
+2025-12-12,1,3,Lasagna Classica,Main Course,17.5,17.5,4,12,0,0,Clear,40.0,38.7,42,735.0
+2025-12-13,1,3,Lasagna Classica,Main Course,17.5,17.5,5,12,1,0,Clear,42.0,39.0,48,840.0
+2025-12-14,1,3,Lasagna Classica,Main Course,17.5,17.5,6,12,1,0,Clear,48.0,39.4,51,892.5
+2025-12-15,1,3,Lasagna Classica,Main Course,17.5,17.5,0,12,0,0,Clear,51.0,40.4,38,665.0
+2025-12-16,1,3,Lasagna Classica,Main Course,17.5,17.5,1,12,0,0,Clear,38.0,40.9,37,647.5
+2025-12-17,1,3,Lasagna Classica,Main Course,17.5,14.88,2,12,0,1,Rainy,37.0,41.6,42,624.96
+2025-12-18,1,3,Lasagna Classica,Main Course,17.5,17.5,3,12,0,0,Clear,42.0,42.6,38,665.0
+2025-12-19,1,3,Lasagna Classica,Main Course,17.5,17.5,4,12,0,0,Cold,38.0,42.3,42,735.0
+2025-12-20,1,3,Lasagna Classica,Main Course,17.5,17.5,5,12,1,0,Clear,42.0,42.3,45,787.5
+2025-12-21,1,3,Lasagna Classica,Main Course,17.5,17.5,6,12,1,0,Cold,45.0,41.9,48,840.0
+2025-12-22,1,3,Lasagna Classica,Main Course,17.5,17.5,0,12,0,0,Clear,48.0,41.4,40,700.0
+2025-12-23,1,3,Lasagna Classica,Main Course,17.5,17.5,1,12,0,0,Clear,40.0,41.7,39,682.5
+2025-12-24,1,3,Lasagna Classica,Main Course,17.5,17.5,2,12,0,0,Cold,39.0,42.0,52,910.0
+2025-12-25,1,3,Lasagna Classica,Main Course,17.5,17.5,3,12,0,0,Clear,52.0,43.4,47,822.5
+2025-12-26,1,3,Lasagna Classica,Main Course,17.5,17.5,4,12,0,0,Clear,47.0,44.7,36,630.0
+2025-12-27,1,3,Lasagna Classica,Main Course,17.5,17.5,5,12,1,0,Clear,36.0,43.9,42,735.0
+2025-12-28,1,3,Lasagna Classica,Main Course,17.5,17.5,6,12,1,0,Clear,42.0,43.4,38,665.0
+2025-12-29,1,3,Lasagna Classica,Main Course,17.5,17.5,0,12,0,0,Clear,38.0,42.0,37,647.5
+2025-12-30,1,3,Lasagna Classica,Main Course,17.5,17.5,1,12,0,0,Clear,37.0,41.6,39,682.5
+2025-09-13,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,9,1,0,Clear,33.0,31.6,36,306.0
+2025-09-14,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,9,1,0,Cold,36.0,31.1,31,263.5
+2025-09-15,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,0,9,0,0,Extreme,31.0,30.7,28,238.0
+2025-09-16,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,9,0,0,Rainy,28.0,31.1,26,221.0
+2025-09-17,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,9,0,0,Clear,26.0,30.7,25,212.5
+2025-09-18,1,4,Bruschetta Pomodoro,Starter,8.5,7.22,3,9,0,1,Clear,25.0,30.4,27,194.94
+2025-09-19,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,9,0,0,Clear,27.0,29.4,28,238.0
+2025-09-20,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,9,1,0,Clear,28.0,28.7,27,229.5
+2025-09-21,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,9,1,0,Clear,27.0,27.4,27,229.5
+2025-09-22,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,0,9,0,0,Rainy,27.0,26.9,27,229.5
+2025-09-23,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,9,0,0,Cold,27.0,26.7,28,238.0
+2025-09-24,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,9,0,0,Clear,28.0,27.0,31,263.5
+2025-09-25,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,9,0,0,Rainy,31.0,27.9,29,246.5
+2025-09-26,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,9,0,0,Cold,29.0,28.1,28,238.0
+2025-09-27,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,9,1,0,Clear,28.0,28.1,30,255.0
+2025-09-28,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,9,1,0,Clear,30.0,28.6,32,272.0
+2025-09-29,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,0,9,0,0,Clear,32.0,29.3,26,221.0
+2025-09-30,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,9,0,0,Cold,26.0,29.1,27,229.5
+2025-10-01,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,10,0,0,Clear,27.0,29.0,26,221.0
+2025-10-02,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,10,0,0,Clear,26.0,28.3,27,229.5
+2025-10-03,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,10,0,0,Rainy,27.0,28.0,32,272.0
+2025-10-04,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,10,1,0,Clear,32.0,28.6,39,331.5
+2025-10-05,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,10,1,0,Clear,39.0,29.9,35,297.5
+2025-10-06,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,0,10,0,0,Clear,35.0,30.3,31,263.5
+2025-10-07,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,10,0,0,Clear,31.0,31.0,28,238.0
+2025-10-08,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,10,0,0,Clear,28.0,31.1,28,238.0
+2025-10-09,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,10,0,0,Clear,28.0,31.4,27,229.5
+2025-10-10,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,10,0,0,Rainy,27.0,31.4,30,255.0
+2025-10-11,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,10,1,0,Rainy,30.0,31.1,33,280.5
+2025-10-12,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,10,1,0,Clear,33.0,30.3,36,306.0
+2025-10-13,1,4,Bruschetta Pomodoro,Starter,8.5,7.22,0,10,0,1,Rainy,36.0,30.4,36,259.92
+2025-10-14,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,10,0,0,Clear,36.0,31.1,29,246.5
+2025-10-15,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,10,0,0,Clear,29.0,31.3,26,221.0
+2025-10-16,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,10,0,0,Clear,26.0,31.0,25,212.5
+2025-10-17,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,10,0,0,Clear,25.0,30.7,32,272.0
+2025-10-18,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,10,1,0,Clear,32.0,31.0,36,306.0
+2025-10-19,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,10,1,0,Rainy,36.0,31.4,35,297.5
+2025-10-20,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,0,10,0,0,Rainy,35.0,31.3,33,280.5
+2025-10-21,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,10,0,0,Clear,33.0,30.9,30,255.0
+2025-10-22,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,10,0,0,Clear,30.0,31.0,34,289.0
+2025-10-23,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,10,0,0,Cold,34.0,32.1,33,280.5
+2025-10-24,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,10,0,0,Rainy,33.0,33.3,34,289.0
+2025-10-25,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,10,1,0,Rainy,34.0,33.6,31,263.5
+2025-10-26,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,10,1,0,Rainy,31.0,32.9,37,314.5
+2025-10-27,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,0,10,0,0,Clear,37.0,33.1,28,238.0
+2025-10-28,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,10,0,0,Clear,28.0,32.4,25,212.5
+2025-10-29,1,4,Bruschetta Pomodoro,Starter,8.5,7.22,2,10,0,1,Clear,25.0,31.7,32,231.04
+2025-10-30,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,10,0,0,Rainy,32.0,31.4,34,289.0
+2025-10-31,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,10,0,0,Clear,34.0,31.6,35,297.5
+2025-11-01,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,11,1,0,Clear,35.0,31.7,34,289.0
+2025-11-02,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,11,1,0,Clear,34.0,32.1,36,306.0
+2025-11-03,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,0,11,0,0,Clear,36.0,32.0,34,289.0
+2025-11-04,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,11,0,0,Clear,34.0,32.9,29,246.5
+2025-11-05,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,11,0,0,Clear,29.0,33.4,28,238.0
+2025-11-06,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,11,0,0,Clear,28.0,32.9,25,212.5
+2025-11-07,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,11,0,0,Rainy,25.0,31.6,33,280.5
+2025-11-08,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,11,1,0,Clear,33.0,31.3,36,306.0
+2025-11-09,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,11,1,0,Clear,36.0,31.6,34,289.0
+2025-11-10,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,0,11,0,0,Clear,34.0,31.3,30,255.0
+2025-11-11,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,11,0,0,Rainy,30.0,30.7,30,255.0
+2025-11-12,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,11,0,0,Clear,30.0,30.9,31,263.5
+2025-11-13,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,11,0,0,Clear,31.0,31.3,30,255.0
+2025-11-14,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,11,0,0,Clear,30.0,32.0,27,229.5
+2025-11-15,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,11,1,0,Rainy,27.0,31.1,32,272.0
+2025-11-16,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,11,1,0,Clear,32.0,30.6,35,297.5
+2025-11-17,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,0,11,0,0,Clear,35.0,30.7,28,238.0
+2025-11-18,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,11,0,0,Rainy,28.0,30.4,32,272.0
+2025-11-19,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,11,0,0,Clear,32.0,30.7,25,212.5
+2025-11-20,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,11,0,0,Clear,25.0,29.9,30,255.0
+2025-11-21,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,11,0,0,Cold,30.0,29.9,36,306.0
+2025-11-22,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,11,1,0,Cold,36.0,31.1,30,255.0
+2025-11-23,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,11,1,0,Clear,30.0,30.9,33,280.5
+2025-11-24,1,4,Bruschetta Pomodoro,Starter,8.5,7.22,0,11,0,1,Clear,33.0,30.6,30,216.6
+2025-11-25,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,11,0,0,Clear,30.0,30.9,24,204.0
+2025-11-26,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,11,0,0,Clear,24.0,29.7,28,238.0
+2025-11-27,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,11,0,0,Clear,28.0,30.1,28,238.0
+2025-11-28,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,11,0,0,Clear,28.0,29.9,32,272.0
+2025-11-29,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,11,1,0,Rainy,32.0,29.3,33,280.5
+2025-11-30,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,11,1,0,Clear,33.0,29.7,33,280.5
+2025-12-01,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,0,12,0,0,Clear,33.0,29.7,30,255.0
+2025-12-02,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,12,0,0,Clear,30.0,29.7,31,263.5
+2025-12-03,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,12,0,0,Cold,31.0,30.7,31,263.5
+2025-12-04,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,12,0,0,Clear,31.0,31.1,30,255.0
+2025-12-05,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,12,0,0,Rainy,30.0,31.4,32,272.0
+2025-12-06,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,12,1,0,Clear,32.0,31.4,40,340.0
+2025-12-07,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,12,1,0,Rainy,40.0,32.4,38,323.0
+2025-12-08,1,4,Bruschetta Pomodoro,Starter,8.5,7.22,0,12,0,1,Clear,38.0,33.1,31,223.82
+2025-12-09,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,12,0,0,Extreme,31.0,33.3,25,212.5
+2025-12-10,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,12,0,0,Clear,25.0,32.4,26,221.0
+2025-12-11,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,12,0,0,Clear,26.0,31.7,28,238.0
+2025-12-12,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,12,0,0,Clear,28.0,31.4,35,297.5
+2025-12-13,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,12,1,0,Clear,35.0,31.9,38,323.0
+2025-12-14,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,12,1,0,Rainy,38.0,31.6,44,374.0
+2025-12-15,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,0,12,0,0,Cold,44.0,32.4,27,229.5
+2025-12-16,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,12,0,0,Clear,27.0,31.9,29,246.5
+2025-12-17,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,12,0,0,Cold,29.0,32.4,28,238.0
+2025-12-18,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,12,0,0,Clear,28.0,32.7,30,255.0
+2025-12-19,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,12,0,0,Clear,30.0,33.0,35,297.5
+2025-12-20,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,12,1,0,Clear,35.0,33.0,41,348.5
+2025-12-21,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,12,1,0,Clear,41.0,33.4,37,314.5
+2025-12-22,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,0,12,0,0,Clear,37.0,32.4,32,272.0
+2025-12-23,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,12,0,0,Clear,32.0,33.1,24,204.0
+2025-12-24,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,2,12,0,0,Cold,24.0,32.4,31,263.5
+2025-12-25,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,3,12,0,0,Clear,31.0,32.9,39,331.5
+2025-12-26,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,4,12,0,0,Clear,39.0,34.1,38,323.0
+2025-12-27,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,5,12,1,0,Clear,38.0,34.6,37,314.5
+2025-12-28,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,6,12,1,0,Clear,37.0,34.0,36,306.0
+2025-12-29,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,0,12,0,0,Clear,36.0,33.9,29,246.5
+2025-12-30,1,4,Bruschetta Pomodoro,Starter,8.5,8.5,1,12,0,0,Clear,29.0,33.4,31,263.5
+2025-09-13,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,9,1,0,Rainy,25.0,27.4,27,202.5
+2025-09-14,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,9,1,0,Rainy,27.0,27.3,28,210.0
+2025-09-15,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,9,0,0,Clear,28.0,26.7,24,180.0
+2025-09-16,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,9,0,0,Clear,24.0,26.3,23,172.5
+2025-09-17,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,9,0,0,Rainy,23.0,26.0,22,165.0
+2025-09-18,1,5,Tiramisu della Casa,Dessert,7.5,7.5,3,9,0,0,Clear,22.0,25.4,25,187.5
+2025-09-19,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,9,0,0,Clear,25.0,24.9,27,202.5
+2025-09-20,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,9,1,0,Cold,27.0,25.1,31,232.5
+2025-09-21,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,9,1,0,Clear,31.0,25.7,32,240.0
+2025-09-22,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,9,0,0,Rainy,32.0,26.3,27,202.5
+2025-09-23,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,9,0,0,Clear,27.0,26.7,24,180.0
+2025-09-24,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,9,0,0,Rainy,24.0,26.9,21,157.5
+2025-09-25,1,5,Tiramisu della Casa,Dessert,7.5,7.5,3,9,0,0,Clear,21.0,26.7,23,172.5
+2025-09-26,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,9,0,0,Clear,23.0,26.4,28,210.0
+2025-09-27,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,9,1,0,Clear,28.0,26.6,28,210.0
+2025-09-28,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,9,1,0,Clear,28.0,26.1,28,210.0
+2025-09-29,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,9,0,0,Clear,28.0,25.6,25,187.5
+2025-09-30,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,9,0,0,Clear,25.0,25.3,23,172.5
+2025-10-01,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,10,0,0,Cold,23.0,25.1,22,165.0
+2025-10-02,1,5,Tiramisu della Casa,Dessert,7.5,7.5,3,10,0,0,Clear,22.0,25.3,23,172.5
+2025-10-03,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,10,0,0,Clear,23.0,25.3,29,217.5
+2025-10-04,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,10,1,0,Cold,29.0,25.4,30,225.0
+2025-10-05,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,10,1,0,Clear,30.0,25.7,30,225.0
+2025-10-06,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,10,0,0,Clear,30.0,26.0,20,150.0
+2025-10-07,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,10,0,0,Extreme,20.0,25.3,19,142.5
+2025-10-08,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,10,0,0,Clear,19.0,24.7,21,157.5
+2025-10-09,1,5,Tiramisu della Casa,Dessert,7.5,7.5,3,10,0,0,Clear,21.0,24.6,22,165.0
+2025-10-10,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,10,0,0,Clear,22.0,24.4,27,202.5
+2025-10-11,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,10,1,0,Clear,27.0,24.1,25,187.5
+2025-10-12,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,10,1,0,Cold,25.0,23.4,23,172.5
+2025-10-13,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,10,0,0,Rainy,23.0,22.4,20,150.0
+2025-10-14,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,10,0,0,Clear,20.0,22.4,20,150.0
+2025-10-15,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,10,0,0,Clear,20.0,22.6,24,180.0
+2025-10-16,1,5,Tiramisu della Casa,Dessert,7.5,6.38,3,10,0,1,Clear,24.0,23.0,24,153.12
+2025-10-17,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,10,0,0,Clear,24.0,23.3,25,187.5
+2025-10-18,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,10,1,0,Clear,25.0,23.0,30,225.0
+2025-10-19,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,10,1,0,Clear,30.0,23.7,25,187.5
+2025-10-20,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,10,0,0,Clear,25.0,24.0,20,150.0
+2025-10-21,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,10,0,0,Cold,20.0,24.0,21,157.5
+2025-10-22,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,10,0,0,Clear,21.0,24.1,24,180.0
+2025-10-23,1,5,Tiramisu della Casa,Dessert,7.5,7.5,3,10,0,0,Clear,24.0,24.1,21,157.5
+2025-10-24,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,10,0,0,Rainy,21.0,23.7,23,172.5
+2025-10-25,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,10,1,0,Clear,23.0,23.4,25,187.5
+2025-10-26,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,10,1,0,Cold,25.0,22.7,26,195.0
+2025-10-27,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,10,0,0,Clear,26.0,22.9,21,157.5
+2025-10-28,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,10,0,0,Clear,21.0,23.0,24,180.0
+2025-10-29,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,10,0,0,Rainy,24.0,23.4,20,150.0
+2025-10-30,1,5,Tiramisu della Casa,Dessert,7.5,7.5,3,10,0,0,Clear,20.0,22.9,21,157.5
+2025-10-31,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,10,0,0,Clear,21.0,22.9,22,165.0
+2025-11-01,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,11,1,0,Clear,22.0,22.7,33,247.5
+2025-11-02,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,11,1,0,Clear,33.0,23.9,30,225.0
+2025-11-03,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,11,0,0,Clear,30.0,24.4,23,172.5
+2025-11-04,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,11,0,0,Clear,23.0,24.7,24,180.0
+2025-11-05,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,11,0,0,Clear,24.0,24.7,27,202.5
+2025-11-06,1,5,Tiramisu della Casa,Dessert,7.5,7.5,3,11,0,0,Rainy,27.0,25.7,28,210.0
+2025-11-07,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,11,0,0,Clear,28.0,26.7,27,202.5
+2025-11-08,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,11,1,0,Clear,27.0,27.4,31,232.5
+2025-11-09,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,11,1,0,Clear,31.0,27.1,33,247.5
+2025-11-10,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,11,0,0,Rainy,33.0,27.6,27,202.5
+2025-11-11,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,11,0,0,Clear,27.0,28.1,26,195.0
+2025-11-12,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,11,0,0,Cold,26.0,28.4,25,187.5
+2025-11-13,1,5,Tiramisu della Casa,Dessert,7.5,7.5,3,11,0,0,Clear,25.0,28.1,22,165.0
+2025-11-14,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,11,0,0,Clear,22.0,27.3,27,202.5
+2025-11-15,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,11,1,0,Clear,27.0,27.3,28,210.0
+2025-11-16,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,11,1,0,Extreme,28.0,26.9,25,187.5
+2025-11-17,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,11,0,0,Clear,25.0,25.7,24,180.0
+2025-11-18,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,11,0,0,Clear,24.0,25.3,25,187.5
+2025-11-19,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,11,0,0,Rainy,25.0,25.1,25,187.5
+2025-11-20,1,5,Tiramisu della Casa,Dessert,7.5,7.5,3,11,0,0,Rainy,25.0,25.1,25,187.5
+2025-11-21,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,11,0,0,Clear,25.0,25.6,29,217.5
+2025-11-22,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,11,1,0,Clear,29.0,25.9,30,225.0
+2025-11-23,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,11,1,0,Clear,30.0,26.1,29,217.5
+2025-11-24,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,11,0,0,Clear,29.0,26.7,23,172.5
+2025-11-25,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,11,0,0,Extreme,23.0,26.6,20,150.0
+2025-11-26,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,11,0,0,Clear,20.0,25.9,22,165.0
+2025-11-27,1,5,Tiramisu della Casa,Dessert,7.5,7.5,3,11,0,0,Clear,22.0,25.4,22,165.0
+2025-11-28,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,11,0,0,Cold,22.0,25.0,31,232.5
+2025-11-29,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,11,1,0,Clear,31.0,25.3,30,225.0
+2025-11-30,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,11,1,0,Clear,30.0,25.3,32,240.0
+2025-12-01,1,5,Tiramisu della Casa,Dessert,7.5,6.38,0,12,0,1,Clear,32.0,25.7,32,204.16
+2025-12-02,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,12,0,0,Rainy,32.0,27.0,27,202.5
+2025-12-03,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,12,0,0,Clear,27.0,28.0,30,225.0
+2025-12-04,1,5,Tiramisu della Casa,Dessert,7.5,7.5,3,12,0,0,Clear,30.0,29.1,30,225.0
+2025-12-05,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,12,0,0,Clear,30.0,30.3,32,240.0
+2025-12-06,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,12,1,0,Extreme,32.0,30.4,32,240.0
+2025-12-07,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,12,1,0,Cold,32.0,30.7,33,247.5
+2025-12-08,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,12,0,0,Cold,33.0,30.9,27,202.5
+2025-12-09,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,12,0,0,Clear,27.0,30.1,22,165.0
+2025-12-10,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,12,0,0,Rainy,22.0,29.4,26,195.0
+2025-12-11,1,5,Tiramisu della Casa,Dessert,7.5,6.38,3,12,0,1,Cold,26.0,28.9,27,172.26
+2025-12-12,1,5,Tiramisu della Casa,Dessert,7.5,6.38,4,12,0,1,Clear,27.0,28.4,33,210.54
+2025-12-13,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,12,1,0,Clear,33.0,28.6,34,255.0
+2025-12-14,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,12,1,0,Clear,34.0,28.9,34,255.0
+2025-12-15,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,12,0,0,Rainy,34.0,29.0,27,202.5
+2025-12-16,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,12,0,0,Clear,27.0,29.0,29,217.5
+2025-12-17,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,12,0,0,Clear,29.0,30.0,27,202.5
+2025-12-18,1,5,Tiramisu della Casa,Dessert,7.5,7.5,3,12,0,0,Clear,27.0,30.1,29,217.5
+2025-12-19,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,12,0,0,Clear,29.0,30.4,30,225.0
+2025-12-20,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,12,1,0,Clear,30.0,30.0,34,255.0
+2025-12-21,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,12,1,0,Clear,34.0,30.0,32,240.0
+2025-12-22,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,12,0,0,Clear,32.0,29.7,29,217.5
+2025-12-23,1,5,Tiramisu della Casa,Dessert,7.5,7.5,1,12,0,0,Clear,29.0,30.0,30,225.0
+2025-12-24,1,5,Tiramisu della Casa,Dessert,7.5,7.5,2,12,0,0,Rainy,30.0,30.1,34,255.0
+2025-12-25,1,5,Tiramisu della Casa,Dessert,7.5,6.38,3,12,0,1,Clear,34.0,31.1,39,248.82
+2025-12-26,1,5,Tiramisu della Casa,Dessert,7.5,7.5,4,12,0,0,Clear,39.0,32.6,37,277.5
+2025-12-27,1,5,Tiramisu della Casa,Dessert,7.5,7.5,5,12,1,0,Cold,37.0,33.6,37,277.5
+2025-12-28,1,5,Tiramisu della Casa,Dessert,7.5,7.5,6,12,1,0,Rainy,37.0,34.0,34,255.0
+2025-12-29,1,5,Tiramisu della Casa,Dessert,7.5,7.5,0,12,0,0,Clear,34.0,34.3,32,240.0
+2025-12-30,1,5,Tiramisu della Casa,Dessert,7.5,6.38,1,12,0,1,Clear,32.0,34.7,31,197.78
+2025-09-13,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,9,1,0,Extreme,53.0,48.9,54,891.0
+2025-09-14,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,9,1,0,Rainy,54.0,48.3,59,973.5
+2025-09-15,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,0,9,0,0,Rainy,59.0,48.9,45,742.5
+2025-09-16,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,9,0,0,Rainy,45.0,48.4,40,660.0
+2025-09-17,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,2,9,0,0,Clear,40.0,47.9,47,775.5
+2025-09-18,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,9,0,0,Clear,47.0,48.7,44,726.0
+2025-09-19,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,9,0,0,Cold,44.0,48.9,49,808.5
+2025-09-20,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,9,1,0,Clear,49.0,48.3,57,940.5
+2025-09-21,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,9,1,0,Clear,57.0,48.7,54,891.0
+2025-09-22,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,0,9,0,0,Rainy,54.0,48.0,48,792.0
+2025-09-23,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,9,0,0,Clear,48.0,48.4,49,808.5
+2025-09-24,2,6,Chicken Dum Biryani,Main Course,16.5,14.03,2,9,0,1,Clear,49.0,49.7,50,701.5
+2025-09-25,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,9,0,0,Rainy,50.0,50.1,59,973.5
+2025-09-26,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,9,0,0,Clear,59.0,52.3,58,957.0
+2025-09-27,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,9,1,0,Rainy,58.0,53.6,62,1023.0
+2025-09-28,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,9,1,0,Clear,62.0,54.3,56,924.0
+2025-09-29,2,6,Chicken Dum Biryani,Main Course,16.5,14.03,0,9,0,1,Cold,56.0,54.6,52,729.56
+2025-09-30,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,9,0,0,Extreme,52.0,55.1,43,709.5
+2025-10-01,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,2,10,0,0,Clear,43.0,54.3,50,825.0
+2025-10-02,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,10,0,0,Clear,50.0,54.3,55,907.5
+2025-10-03,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,10,0,0,Cold,55.0,53.7,57,940.5
+2025-10-04,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,10,1,0,Clear,57.0,53.6,57,940.5
+2025-10-05,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,10,1,0,Clear,57.0,52.9,51,841.5
+2025-10-06,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,0,10,0,0,Clear,51.0,52.1,45,742.5
+2025-10-07,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,10,0,0,Clear,45.0,51.1,46,759.0
+2025-10-08,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,2,10,0,0,Clear,46.0,51.6,43,709.5
+2025-10-09,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,10,0,0,Clear,43.0,50.6,53,874.5
+2025-10-10,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,10,0,0,Clear,53.0,50.3,60,990.0
+2025-10-11,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,10,1,0,Clear,60.0,50.7,61,1006.5
+2025-10-12,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,10,1,0,Rainy,61.0,51.3,47,775.5
+2025-10-13,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,0,10,0,0,Rainy,47.0,50.7,53,874.5
+2025-10-14,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,10,0,0,Extreme,53.0,51.9,42,693.0
+2025-10-15,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,2,10,0,0,Clear,42.0,51.3,48,792.0
+2025-10-16,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,10,0,0,Clear,48.0,52.0,50,825.0
+2025-10-17,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,10,0,0,Clear,50.0,51.6,50,825.0
+2025-10-18,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,10,1,0,Clear,50.0,50.1,60,990.0
+2025-10-19,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,10,1,0,Extreme,60.0,50.0,50,825.0
+2025-10-20,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,0,10,0,0,Clear,50.0,50.4,43,709.5
+2025-10-21,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,10,0,0,Clear,43.0,49.0,48,792.0
+2025-10-22,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,2,10,0,0,Cold,48.0,49.9,52,858.0
+2025-10-23,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,10,0,0,Clear,52.0,50.4,50,825.0
+2025-10-24,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,10,0,0,Clear,50.0,50.4,56,924.0
+2025-10-25,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,10,1,0,Clear,56.0,51.3,61,1006.5
+2025-10-26,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,10,1,0,Clear,61.0,51.4,56,924.0
+2025-10-27,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,0,10,0,0,Clear,56.0,52.3,53,874.5
+2025-10-28,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,10,0,0,Rainy,53.0,53.7,52,858.0
+2025-10-29,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,2,10,0,0,Clear,52.0,54.3,55,907.5
+2025-10-30,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,10,0,0,Clear,55.0,54.7,50,825.0
+2025-10-31,2,6,Chicken Dum Biryani,Main Course,16.5,14.03,4,10,0,1,Extreme,50.0,54.7,51,715.53
+2025-11-01,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,11,1,0,Clear,51.0,54.0,53,874.5
+2025-11-02,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,11,1,0,Clear,53.0,52.9,64,1056.0
+2025-11-03,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,0,11,0,0,Clear,64.0,54.0,48,792.0
+2025-11-04,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,11,0,0,Clear,48.0,53.3,52,858.0
+2025-11-05,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,2,11,0,0,Clear,52.0,53.3,46,759.0
+2025-11-06,2,6,Chicken Dum Biryani,Main Course,16.5,14.03,3,11,0,1,Clear,46.0,52.0,58,813.74
+2025-11-07,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,11,0,0,Clear,58.0,53.1,64,1056.0
+2025-11-08,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,11,1,0,Clear,64.0,55.0,59,973.5
+2025-11-09,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,11,1,0,Clear,59.0,55.9,55,907.5
+2025-11-10,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,0,11,0,0,Clear,55.0,54.6,54,891.0
+2025-11-11,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,11,0,0,Clear,54.0,55.4,46,759.0
+2025-11-12,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,2,11,0,0,Rainy,46.0,54.6,49,808.5
+2025-11-13,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,11,0,0,Cold,49.0,55.0,52,858.0
+2025-11-14,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,11,0,0,Clear,52.0,54.1,57,940.5
+2025-11-15,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,11,1,0,Clear,57.0,53.1,59,973.5
+2025-11-16,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,11,1,0,Rainy,59.0,53.1,57,940.5
+2025-11-17,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,0,11,0,0,Clear,57.0,53.4,54,891.0
+2025-11-18,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,11,0,0,Clear,54.0,53.4,43,709.5
+2025-11-19,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,2,11,0,0,Clear,43.0,53.0,46,759.0
+2025-11-20,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,11,0,0,Clear,46.0,52.6,52,858.0
+2025-11-21,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,11,0,0,Clear,52.0,52.6,60,990.0
+2025-11-22,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,11,1,0,Clear,60.0,53.0,55,907.5
+2025-11-23,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,11,1,0,Clear,55.0,52.4,61,1006.5
+2025-11-24,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,0,11,0,0,Rainy,61.0,53.0,51,841.5
+2025-11-25,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,11,0,0,Clear,51.0,52.6,52,858.0
+2025-11-26,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,2,11,0,0,Rainy,52.0,53.9,55,907.5
+2025-11-27,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,11,0,0,Clear,55.0,55.1,56,924.0
+2025-11-28,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,11,0,0,Clear,56.0,55.7,65,1072.5
+2025-11-29,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,11,1,0,Clear,65.0,56.4,65,1072.5
+2025-11-30,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,11,1,0,Rainy,65.0,57.9,57,940.5
+2025-12-01,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,0,12,0,0,Clear,57.0,57.3,65,1072.5
+2025-12-02,2,6,Chicken Dum Biryani,Main Course,16.5,14.03,1,12,0,1,Clear,65.0,59.3,69,968.07
+2025-12-03,2,6,Chicken Dum Biryani,Main Course,16.5,14.03,2,12,0,1,Clear,69.0,61.7,67,940.01
+2025-12-04,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,12,0,0,Clear,67.0,63.4,59,973.5
+2025-12-05,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,12,0,0,Cold,59.0,63.9,67,1105.5
+2025-12-06,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,12,1,0,Clear,67.0,64.1,72,1188.0
+2025-12-07,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,12,1,0,Rainy,72.0,65.1,72,1188.0
+2025-12-08,2,6,Chicken Dum Biryani,Main Course,16.5,14.03,0,12,0,1,Rainy,72.0,67.3,73,1024.19
+2025-12-09,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,12,0,0,Clear,73.0,68.4,69,1138.5
+2025-12-10,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,2,12,0,0,Rainy,69.0,68.4,64,1056.0
+2025-12-11,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,12,0,0,Clear,64.0,68.0,68,1122.0
+2025-12-12,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,12,0,0,Clear,68.0,69.3,67,1105.5
+2025-12-13,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,12,1,0,Rainy,67.0,69.3,73,1204.5
+2025-12-14,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,12,1,0,Clear,73.0,69.4,76,1254.0
+2025-12-15,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,0,12,0,0,Clear,76.0,70.0,61,1006.5
+2025-12-16,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,12,0,0,Clear,61.0,68.3,56,924.0
+2025-12-17,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,2,12,0,0,Rainy,56.0,66.4,61,1006.5
+2025-12-18,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,12,0,0,Clear,61.0,66.0,64,1056.0
+2025-12-19,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,12,0,0,Clear,64.0,65.4,62,1023.0
+2025-12-20,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,12,1,0,Rainy,62.0,64.7,77,1270.5
+2025-12-21,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,12,1,0,Clear,77.0,65.3,77,1270.5
+2025-12-22,2,6,Chicken Dum Biryani,Main Course,16.5,14.03,0,12,0,1,Rainy,77.0,65.4,73,1024.19
+2025-12-23,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,12,0,0,Clear,73.0,67.1,65,1072.5
+2025-12-24,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,2,12,0,0,Clear,65.0,68.4,64,1056.0
+2025-12-25,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,3,12,0,0,Clear,64.0,68.9,69,1138.5
+2025-12-26,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,4,12,0,0,Clear,69.0,69.6,67,1105.5
+2025-12-27,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,5,12,1,0,Clear,67.0,70.3,68,1122.0
+2025-12-28,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,6,12,1,0,Rainy,68.0,69.0,84,1386.0
+2025-12-29,2,6,Chicken Dum Biryani,Main Course,16.5,14.03,0,12,0,1,Clear,84.0,70.0,77,1080.31
+2025-12-30,2,6,Chicken Dum Biryani,Main Course,16.5,16.5,1,12,0,0,Extreme,77.0,70.6,69,1138.5
+2025-09-13,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,9,1,0,Clear,42.0,39.1,46,644.0
+2025-09-14,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,9,1,0,Clear,46.0,38.9,46,644.0
+2025-09-15,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,9,0,0,Clear,46.0,39.3,39,546.0
+2025-09-16,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,9,0,0,Clear,39.0,40.1,33,462.0
+2025-09-17,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,9,0,0,Rainy,33.0,40.4,35,490.0
+2025-09-18,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,9,0,0,Clear,35.0,40.1,33,462.0
+2025-09-19,2,7,Paneer Butter Masala,Main Course,14.0,11.9,4,9,0,1,Clear,33.0,39.1,45,535.5
+2025-09-20,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,9,1,0,Clear,45.0,39.6,40,560.0
+2025-09-21,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,9,1,0,Clear,40.0,38.7,37,518.0
+2025-09-22,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,9,0,0,Clear,37.0,37.4,37,518.0
+2025-09-23,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,9,0,0,Clear,37.0,37.1,35,490.0
+2025-09-24,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,9,0,0,Clear,35.0,37.4,35,490.0
+2025-09-25,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,9,0,0,Clear,35.0,37.4,37,518.0
+2025-09-26,2,7,Paneer Butter Masala,Main Course,14.0,11.9,4,9,0,1,Clear,37.0,38.0,41,487.9
+2025-09-27,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,9,1,0,Clear,41.0,37.4,41,574.0
+2025-09-28,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,9,1,0,Clear,41.0,37.6,45,630.0
+2025-09-29,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,9,0,0,Clear,45.0,38.7,38,532.0
+2025-09-30,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,9,0,0,Clear,38.0,38.9,32,448.0
+2025-10-01,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,10,0,0,Rainy,32.0,38.4,30,420.0
+2025-10-02,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,10,0,0,Clear,30.0,37.7,37,518.0
+2025-10-03,2,7,Paneer Butter Masala,Main Course,14.0,14.0,4,10,0,0,Clear,37.0,37.7,41,574.0
+2025-10-04,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,10,1,0,Rainy,41.0,37.7,39,546.0
+2025-10-05,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,10,1,0,Extreme,39.0,37.4,42,588.0
+2025-10-06,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,10,0,0,Rainy,42.0,37.0,34,476.0
+2025-10-07,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,10,0,0,Clear,34.0,36.4,37,518.0
+2025-10-08,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,10,0,0,Clear,37.0,37.1,38,532.0
+2025-10-09,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,10,0,0,Clear,38.0,38.3,33,462.0
+2025-10-10,2,7,Paneer Butter Masala,Main Course,14.0,14.0,4,10,0,0,Clear,33.0,37.7,37,518.0
+2025-10-11,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,10,1,0,Clear,37.0,37.1,46,644.0
+2025-10-12,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,10,1,0,Clear,46.0,38.1,42,588.0
+2025-10-13,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,10,0,0,Clear,42.0,38.1,42,588.0
+2025-10-14,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,10,0,0,Clear,42.0,39.3,39,546.0
+2025-10-15,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,10,0,0,Cold,39.0,39.6,40,560.0
+2025-10-16,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,10,0,0,Rainy,40.0,39.9,44,616.0
+2025-10-17,2,7,Paneer Butter Masala,Main Course,14.0,14.0,4,10,0,0,Clear,44.0,41.4,47,658.0
+2025-10-18,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,10,1,0,Clear,47.0,42.9,50,700.0
+2025-10-19,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,10,1,0,Clear,50.0,43.4,45,630.0
+2025-10-20,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,10,0,0,Clear,45.0,43.9,37,518.0
+2025-10-21,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,10,0,0,Clear,37.0,43.1,39,546.0
+2025-10-22,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,10,0,0,Clear,39.0,43.1,37,518.0
+2025-10-23,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,10,0,0,Clear,37.0,42.7,40,560.0
+2025-10-24,2,7,Paneer Butter Masala,Main Course,14.0,14.0,4,10,0,0,Clear,40.0,42.1,47,658.0
+2025-10-25,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,10,1,0,Clear,47.0,42.1,46,644.0
+2025-10-26,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,10,1,0,Clear,46.0,41.6,46,644.0
+2025-10-27,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,10,0,0,Extreme,46.0,41.7,38,532.0
+2025-10-28,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,10,0,0,Clear,38.0,41.9,32,448.0
+2025-10-29,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,10,0,0,Clear,32.0,40.9,33,462.0
+2025-10-30,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,10,0,0,Clear,33.0,40.3,38,532.0
+2025-10-31,2,7,Paneer Butter Masala,Main Course,14.0,14.0,4,10,0,0,Clear,38.0,40.0,40,560.0
+2025-11-01,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,11,1,0,Clear,40.0,39.0,43,602.0
+2025-11-02,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,11,1,0,Clear,43.0,38.6,40,560.0
+2025-11-03,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,11,0,0,Clear,40.0,37.7,36,504.0
+2025-11-04,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,11,0,0,Clear,36.0,37.4,39,546.0
+2025-11-05,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,11,0,0,Rainy,39.0,38.4,42,588.0
+2025-11-06,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,11,0,0,Rainy,42.0,39.7,41,574.0
+2025-11-07,2,7,Paneer Butter Masala,Main Course,14.0,14.0,4,11,0,0,Clear,41.0,40.1,44,616.0
+2025-11-08,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,11,1,0,Clear,44.0,40.7,52,728.0
+2025-11-09,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,11,1,0,Clear,52.0,42.0,52,728.0
+2025-11-10,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,11,0,0,Clear,52.0,43.7,47,658.0
+2025-11-11,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,11,0,0,Clear,47.0,45.3,37,518.0
+2025-11-12,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,11,0,0,Clear,37.0,45.0,44,616.0
+2025-11-13,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,11,0,0,Clear,44.0,45.3,43,602.0
+2025-11-14,2,7,Paneer Butter Masala,Main Course,14.0,14.0,4,11,0,0,Clear,43.0,45.6,51,714.0
+2025-11-15,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,11,1,0,Extreme,51.0,46.6,43,602.0
+2025-11-16,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,11,1,0,Clear,43.0,45.3,47,658.0
+2025-11-17,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,11,0,0,Clear,47.0,44.6,40,560.0
+2025-11-18,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,11,0,0,Clear,40.0,43.6,40,560.0
+2025-11-19,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,11,0,0,Rainy,40.0,44.0,41,574.0
+2025-11-20,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,11,0,0,Cold,41.0,43.6,48,672.0
+2025-11-21,2,7,Paneer Butter Masala,Main Course,14.0,14.0,4,11,0,0,Clear,48.0,44.3,43,602.0
+2025-11-22,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,11,1,0,Cold,43.0,43.1,48,672.0
+2025-11-23,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,11,1,0,Clear,48.0,43.9,51,714.0
+2025-11-24,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,11,0,0,Clear,51.0,44.4,44,616.0
+2025-11-25,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,11,0,0,Clear,44.0,45.0,44,616.0
+2025-11-26,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,11,0,0,Clear,44.0,45.6,43,602.0
+2025-11-27,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,11,0,0,Clear,43.0,45.9,42,588.0
+2025-11-28,2,7,Paneer Butter Masala,Main Course,14.0,14.0,4,11,0,0,Clear,42.0,45.0,51,714.0
+2025-11-29,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,11,1,0,Clear,51.0,46.1,49,686.0
+2025-11-30,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,11,1,0,Clear,49.0,46.3,50,700.0
+2025-12-01,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,12,0,0,Clear,50.0,46.1,50,700.0
+2025-12-02,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,12,0,0,Clear,50.0,47.0,43,602.0
+2025-12-03,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,12,0,0,Clear,43.0,46.9,44,616.0
+2025-12-04,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,12,0,0,Clear,44.0,47.0,39,546.0
+2025-12-05,2,7,Paneer Butter Masala,Main Course,14.0,11.9,4,12,0,1,Clear,39.0,46.6,43,511.7
+2025-12-06,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,12,1,0,Clear,43.0,45.4,55,770.0
+2025-12-07,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,12,1,0,Clear,55.0,46.3,59,826.0
+2025-12-08,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,12,0,0,Clear,59.0,47.6,49,686.0
+2025-12-09,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,12,0,0,Clear,49.0,47.4,51,714.0
+2025-12-10,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,12,0,0,Clear,51.0,48.6,47,658.0
+2025-12-11,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,12,0,0,Clear,47.0,49.0,43,602.0
+2025-12-12,2,7,Paneer Butter Masala,Main Course,14.0,14.0,4,12,0,0,Clear,43.0,49.6,49,686.0
+2025-12-13,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,12,1,0,Rainy,49.0,50.4,61,854.0
+2025-12-14,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,12,1,0,Clear,61.0,51.3,55,770.0
+2025-12-15,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,12,0,0,Rainy,55.0,50.7,50,700.0
+2025-12-16,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,12,0,0,Cold,50.0,50.9,48,672.0
+2025-12-17,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,12,0,0,Clear,48.0,50.4,48,672.0
+2025-12-18,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,12,0,0,Rainy,48.0,50.6,48,672.0
+2025-12-19,2,7,Paneer Butter Masala,Main Course,14.0,11.9,4,12,0,1,Clear,48.0,51.3,53,630.7
+2025-12-20,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,12,1,0,Rainy,53.0,51.9,60,840.0
+2025-12-21,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,12,1,0,Clear,60.0,51.7,61,854.0
+2025-12-22,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,12,0,0,Rainy,61.0,52.6,52,728.0
+2025-12-23,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,12,0,0,Clear,52.0,52.9,42,588.0
+2025-12-24,2,7,Paneer Butter Masala,Main Course,14.0,14.0,2,12,0,0,Clear,42.0,52.0,59,826.0
+2025-12-25,2,7,Paneer Butter Masala,Main Course,14.0,14.0,3,12,0,0,Clear,59.0,53.6,59,826.0
+2025-12-26,2,7,Paneer Butter Masala,Main Course,14.0,14.0,4,12,0,0,Clear,59.0,55.1,59,826.0
+2025-12-27,2,7,Paneer Butter Masala,Main Course,14.0,14.0,5,12,1,0,Clear,59.0,56.0,63,882.0
+2025-12-28,2,7,Paneer Butter Masala,Main Course,14.0,14.0,6,12,1,0,Clear,63.0,56.4,51,714.0
+2025-12-29,2,7,Paneer Butter Masala,Main Course,14.0,14.0,0,12,0,0,Rainy,51.0,55.0,46,644.0
+2025-12-30,2,7,Paneer Butter Masala,Main Course,14.0,14.0,1,12,0,0,Rainy,46.0,54.1,49,686.0
+2025-09-13,2,8,Dal Makhani,Main Course,12.5,12.5,5,9,1,0,Clear,35.0,36.0,37,462.5
+2025-09-14,2,8,Dal Makhani,Main Course,12.5,12.5,6,9,1,0,Extreme,37.0,36.0,36,450.0
+2025-09-15,2,8,Dal Makhani,Main Course,12.5,12.5,0,9,0,0,Extreme,36.0,35.4,32,400.0
+2025-09-16,2,8,Dal Makhani,Main Course,12.5,12.5,1,9,0,0,Clear,32.0,35.1,30,375.0
+2025-09-17,2,8,Dal Makhani,Main Course,12.5,12.5,2,9,0,0,Clear,30.0,34.1,31,387.5
+2025-09-18,2,8,Dal Makhani,Main Course,12.5,12.5,3,9,0,0,Cold,31.0,33.3,33,412.5
+2025-09-19,2,8,Dal Makhani,Main Course,12.5,12.5,4,9,0,0,Rainy,33.0,33.4,32,400.0
+2025-09-20,2,8,Dal Makhani,Main Course,12.5,12.5,5,9,1,0,Clear,32.0,33.0,40,500.0
+2025-09-21,2,8,Dal Makhani,Main Course,12.5,12.5,6,9,1,0,Clear,40.0,33.4,39,487.5
+2025-09-22,2,8,Dal Makhani,Main Course,12.5,12.5,0,9,0,0,Cold,39.0,33.9,29,362.5
+2025-09-23,2,8,Dal Makhani,Main Course,12.5,12.5,1,9,0,0,Clear,29.0,33.4,30,375.0
+2025-09-24,2,8,Dal Makhani,Main Course,12.5,12.5,2,9,0,0,Clear,30.0,33.4,32,400.0
+2025-09-25,2,8,Dal Makhani,Main Course,12.5,12.5,3,9,0,0,Clear,32.0,33.6,30,375.0
+2025-09-26,2,8,Dal Makhani,Main Course,12.5,12.5,4,9,0,0,Clear,30.0,33.1,32,400.0
+2025-09-27,2,8,Dal Makhani,Main Course,12.5,12.5,5,9,1,0,Clear,32.0,33.1,39,487.5
+2025-09-28,2,8,Dal Makhani,Main Course,12.5,12.5,6,9,1,0,Clear,39.0,33.0,33,412.5
+2025-09-29,2,8,Dal Makhani,Main Course,12.5,12.5,0,9,0,0,Cold,33.0,32.1,30,375.0
+2025-09-30,2,8,Dal Makhani,Main Course,12.5,12.5,1,9,0,0,Clear,30.0,32.3,32,400.0
+2025-10-01,2,8,Dal Makhani,Main Course,12.5,12.5,2,10,0,0,Clear,32.0,32.6,33,412.5
+2025-10-02,2,8,Dal Makhani,Main Course,12.5,12.5,3,10,0,0,Rainy,33.0,32.7,36,450.0
+2025-10-03,2,8,Dal Makhani,Main Course,12.5,12.5,4,10,0,0,Clear,36.0,33.6,34,425.0
+2025-10-04,2,8,Dal Makhani,Main Course,12.5,12.5,5,10,1,0,Rainy,34.0,33.9,35,437.5
+2025-10-05,2,8,Dal Makhani,Main Course,12.5,12.5,6,10,1,0,Clear,35.0,33.3,37,462.5
+2025-10-06,2,8,Dal Makhani,Main Course,12.5,12.5,0,10,0,0,Cold,37.0,33.9,34,425.0
+2025-10-07,2,8,Dal Makhani,Main Course,12.5,12.5,1,10,0,0,Clear,34.0,34.4,33,412.5
+2025-10-08,2,8,Dal Makhani,Main Course,12.5,12.5,2,10,0,0,Rainy,33.0,34.6,34,425.0
+2025-10-09,2,8,Dal Makhani,Main Course,12.5,12.5,3,10,0,0,Clear,34.0,34.7,31,387.5
+2025-10-10,2,8,Dal Makhani,Main Course,12.5,12.5,4,10,0,0,Rainy,31.0,34.0,40,500.0
+2025-10-11,2,8,Dal Makhani,Main Course,12.5,12.5,5,10,1,0,Clear,40.0,34.9,41,512.5
+2025-10-12,2,8,Dal Makhani,Main Course,12.5,12.5,6,10,1,0,Clear,41.0,35.7,42,525.0
+2025-10-13,2,8,Dal Makhani,Main Course,12.5,10.62,0,10,0,1,Clear,42.0,36.4,37,392.94
+2025-10-14,2,8,Dal Makhani,Main Course,12.5,10.62,1,10,0,1,Clear,37.0,36.9,34,361.08
+2025-10-15,2,8,Dal Makhani,Main Course,12.5,12.5,2,10,0,0,Clear,34.0,37.0,32,400.0
+2025-10-16,2,8,Dal Makhani,Main Course,12.5,12.5,3,10,0,0,Cold,32.0,36.7,37,462.5
+2025-10-17,2,8,Dal Makhani,Main Course,12.5,12.5,4,10,0,0,Clear,37.0,37.6,38,475.0
+2025-10-18,2,8,Dal Makhani,Main Course,12.5,12.5,5,10,1,0,Rainy,38.0,37.3,43,537.5
+2025-10-19,2,8,Dal Makhani,Main Course,12.5,12.5,6,10,1,0,Cold,43.0,37.6,46,575.0
+2025-10-20,2,8,Dal Makhani,Main Course,12.5,12.5,0,10,0,0,Clear,46.0,38.1,39,487.5
+2025-10-21,2,8,Dal Makhani,Main Course,12.5,12.5,1,10,0,0,Clear,39.0,38.4,35,437.5
+2025-10-22,2,8,Dal Makhani,Main Course,12.5,12.5,2,10,0,0,Cold,35.0,38.6,36,450.0
+2025-10-23,2,8,Dal Makhani,Main Course,12.5,12.5,3,10,0,0,Clear,36.0,39.1,38,475.0
+2025-10-24,2,8,Dal Makhani,Main Course,12.5,12.5,4,10,0,0,Rainy,38.0,39.3,39,487.5
+2025-10-25,2,8,Dal Makhani,Main Course,12.5,12.5,5,10,1,0,Clear,39.0,39.4,38,475.0
+2025-10-26,2,8,Dal Makhani,Main Course,12.5,12.5,6,10,1,0,Clear,38.0,38.7,38,475.0
+2025-10-27,2,8,Dal Makhani,Main Course,12.5,12.5,0,10,0,0,Clear,38.0,37.6,29,362.5
+2025-10-28,2,8,Dal Makhani,Main Course,12.5,12.5,1,10,0,0,Clear,29.0,36.1,29,362.5
+2025-10-29,2,8,Dal Makhani,Main Course,12.5,12.5,2,10,0,0,Clear,29.0,35.3,33,412.5
+2025-10-30,2,8,Dal Makhani,Main Course,12.5,12.5,3,10,0,0,Clear,33.0,34.9,32,400.0
+2025-10-31,2,8,Dal Makhani,Main Course,12.5,12.5,4,10,0,0,Cold,32.0,34.0,38,475.0
+2025-11-01,2,8,Dal Makhani,Main Course,12.5,12.5,5,11,1,0,Clear,38.0,33.9,39,487.5
+2025-11-02,2,8,Dal Makhani,Main Course,12.5,12.5,6,11,1,0,Clear,39.0,34.0,39,487.5
+2025-11-03,2,8,Dal Makhani,Main Course,12.5,12.5,0,11,0,0,Clear,39.0,34.1,35,437.5
+2025-11-04,2,8,Dal Makhani,Main Course,12.5,12.5,1,11,0,0,Clear,35.0,35.0,35,437.5
+2025-11-05,2,8,Dal Makhani,Main Course,12.5,10.62,2,11,0,1,Cold,35.0,35.9,37,392.94
+2025-11-06,2,8,Dal Makhani,Main Course,12.5,12.5,3,11,0,0,Clear,37.0,36.4,30,375.0
+2025-11-07,2,8,Dal Makhani,Main Course,12.5,12.5,4,11,0,0,Clear,30.0,36.1,39,487.5
+2025-11-08,2,8,Dal Makhani,Main Course,12.5,12.5,5,11,1,0,Clear,39.0,36.3,48,600.0
+2025-11-09,2,8,Dal Makhani,Main Course,12.5,12.5,6,11,1,0,Clear,48.0,37.6,44,550.0
+2025-11-10,2,8,Dal Makhani,Main Course,12.5,12.5,0,11,0,0,Clear,44.0,38.3,39,487.5
+2025-11-11,2,8,Dal Makhani,Main Course,12.5,12.5,1,11,0,0,Rainy,39.0,38.9,31,387.5
+2025-11-12,2,8,Dal Makhani,Main Course,12.5,12.5,2,11,0,0,Clear,31.0,38.3,33,412.5
+2025-11-13,2,8,Dal Makhani,Main Course,12.5,12.5,3,11,0,0,Extreme,33.0,37.7,31,387.5
+2025-11-14,2,8,Dal Makhani,Main Course,12.5,12.5,4,11,0,0,Clear,31.0,37.9,42,525.0
+2025-11-15,2,8,Dal Makhani,Main Course,12.5,12.5,5,11,1,0,Clear,42.0,38.3,40,500.0
+2025-11-16,2,8,Dal Makhani,Main Course,12.5,12.5,6,11,1,0,Clear,40.0,37.1,41,512.5
+2025-11-17,2,8,Dal Makhani,Main Course,12.5,12.5,0,11,0,0,Clear,41.0,36.7,35,437.5
+2025-11-18,2,8,Dal Makhani,Main Course,12.5,12.5,1,11,0,0,Clear,35.0,36.1,38,475.0
+2025-11-19,2,8,Dal Makhani,Main Course,12.5,12.5,2,11,0,0,Clear,38.0,37.1,41,512.5
+2025-11-20,2,8,Dal Makhani,Main Course,12.5,12.5,3,11,0,0,Clear,41.0,38.3,37,462.5
+2025-11-21,2,8,Dal Makhani,Main Course,12.5,12.5,4,11,0,0,Rainy,37.0,39.1,40,500.0
+2025-11-22,2,8,Dal Makhani,Main Course,12.5,12.5,5,11,1,0,Clear,40.0,38.9,41,512.5
+2025-11-23,2,8,Dal Makhani,Main Course,12.5,12.5,6,11,1,0,Clear,41.0,39.0,43,537.5
+2025-11-24,2,8,Dal Makhani,Main Course,12.5,12.5,0,11,0,0,Clear,43.0,39.3,36,450.0
+2025-11-25,2,8,Dal Makhani,Main Course,12.5,12.5,1,11,0,0,Clear,36.0,39.4,35,437.5
+2025-11-26,2,8,Dal Makhani,Main Course,12.5,12.5,2,11,0,0,Clear,35.0,39.0,36,450.0
+2025-11-27,2,8,Dal Makhani,Main Course,12.5,12.5,3,11,0,0,Clear,36.0,38.3,38,475.0
+2025-11-28,2,8,Dal Makhani,Main Course,12.5,12.5,4,11,0,0,Clear,38.0,38.4,44,550.0
+2025-11-29,2,8,Dal Makhani,Main Course,12.5,12.5,5,11,1,0,Clear,44.0,39.0,40,500.0
+2025-11-30,2,8,Dal Makhani,Main Course,12.5,12.5,6,11,1,0,Clear,40.0,38.9,40,500.0
+2025-12-01,2,8,Dal Makhani,Main Course,12.5,12.5,0,12,0,0,Clear,40.0,38.4,32,400.0
+2025-12-02,2,8,Dal Makhani,Main Course,12.5,12.5,1,12,0,0,Clear,32.0,37.9,34,425.0
+2025-12-03,2,8,Dal Makhani,Main Course,12.5,12.5,2,12,0,0,Clear,34.0,37.7,40,500.0
+2025-12-04,2,8,Dal Makhani,Main Course,12.5,10.62,3,12,0,1,Clear,40.0,38.3,45,477.9
+2025-12-05,2,8,Dal Makhani,Main Course,12.5,12.5,4,12,0,0,Rainy,45.0,39.3,44,550.0
+2025-12-06,2,8,Dal Makhani,Main Course,12.5,12.5,5,12,1,0,Clear,44.0,39.3,43,537.5
+2025-12-07,2,8,Dal Makhani,Main Course,12.5,12.5,6,12,1,0,Rainy,43.0,39.7,43,537.5
+2025-12-08,2,8,Dal Makhani,Main Course,12.5,10.62,0,12,0,1,Clear,43.0,40.1,40,424.8
+2025-12-09,2,8,Dal Makhani,Main Course,12.5,12.5,1,12,0,0,Cold,40.0,41.3,37,462.5
+2025-12-10,2,8,Dal Makhani,Main Course,12.5,12.5,2,12,0,0,Clear,37.0,41.7,35,437.5
+2025-12-11,2,8,Dal Makhani,Main Course,12.5,12.5,3,12,0,0,Clear,35.0,41.0,36,450.0
+2025-12-12,2,8,Dal Makhani,Main Course,12.5,12.5,4,12,0,0,Rainy,36.0,39.7,48,600.0
+2025-12-13,2,8,Dal Makhani,Main Course,12.5,12.5,5,12,1,0,Clear,48.0,40.3,51,637.5
+2025-12-14,2,8,Dal Makhani,Main Course,12.5,12.5,6,12,1,0,Clear,51.0,41.4,52,650.0
+2025-12-15,2,8,Dal Makhani,Main Course,12.5,12.5,0,12,0,0,Clear,52.0,42.7,38,475.0
+2025-12-16,2,8,Dal Makhani,Main Course,12.5,12.5,1,12,0,0,Clear,38.0,42.4,37,462.5
+2025-12-17,2,8,Dal Makhani,Main Course,12.5,12.5,2,12,0,0,Clear,37.0,42.4,42,525.0
+2025-12-18,2,8,Dal Makhani,Main Course,12.5,12.5,3,12,0,0,Clear,42.0,43.4,37,462.5
+2025-12-19,2,8,Dal Makhani,Main Course,12.5,10.62,4,12,0,1,Clear,37.0,43.6,46,488.52
+2025-12-20,2,8,Dal Makhani,Main Course,12.5,12.5,5,12,1,0,Cold,46.0,43.3,54,675.0
+2025-12-21,2,8,Dal Makhani,Main Course,12.5,12.5,6,12,1,0,Clear,54.0,43.7,52,650.0
+2025-12-22,2,8,Dal Makhani,Main Course,12.5,10.62,0,12,0,1,Cold,52.0,43.7,53,562.86
+2025-12-23,2,8,Dal Makhani,Main Course,12.5,12.5,1,12,0,0,Rainy,53.0,45.9,45,562.5
+2025-12-24,2,8,Dal Makhani,Main Course,12.5,12.5,2,12,0,0,Clear,45.0,47.0,43,537.5
+2025-12-25,2,8,Dal Makhani,Main Course,12.5,12.5,3,12,0,0,Clear,43.0,47.1,41,512.5
+2025-12-26,2,8,Dal Makhani,Main Course,12.5,10.62,4,12,0,1,Clear,41.0,47.7,45,477.9
+2025-12-27,2,8,Dal Makhani,Main Course,12.5,12.5,5,12,1,0,Extreme,45.0,47.6,44,550.0
+2025-12-28,2,8,Dal Makhani,Main Course,12.5,12.5,6,12,1,0,Clear,44.0,46.1,47,587.5
+2025-12-29,2,8,Dal Makhani,Main Course,12.5,12.5,0,12,0,0,Clear,47.0,45.4,44,550.0
+2025-12-30,2,8,Dal Makhani,Main Course,12.5,12.5,1,12,0,0,Cold,44.0,44.1,43,537.5
+2025-09-13,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,9,1,0,Clear,72.0,70.1,67,301.5
+2025-09-14,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,9,1,0,Clear,67.0,67.6,72,324.0
+2025-09-15,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,9,0,0,Clear,72.0,67.1,63,283.5
+2025-09-16,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,1,9,0,0,Clear,63.0,67.0,69,310.5
+2025-09-17,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,2,9,0,0,Rainy,69.0,66.9,58,261.0
+2025-09-18,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,3,9,0,0,Extreme,58.0,66.3,55,247.5
+2025-09-19,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,9,0,0,Clear,55.0,65.1,58,261.0
+2025-09-20,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,9,1,0,Clear,58.0,63.1,71,319.5
+2025-09-21,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,9,1,0,Clear,71.0,63.7,72,324.0
+2025-09-22,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,9,0,0,Clear,72.0,63.7,70,315.0
+2025-09-23,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,1,9,0,1,Extreme,70.0,64.7,62,236.84
+2025-09-24,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,2,9,0,1,Clear,62.0,63.7,61,233.02
+2025-09-25,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,3,9,0,0,Clear,61.0,64.1,62,279.0
+2025-09-26,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,9,0,0,Clear,62.0,65.1,67,301.5
+2025-09-27,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,9,1,0,Cold,67.0,66.4,75,337.5
+2025-09-28,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,9,1,0,Clear,75.0,67.0,74,333.0
+2025-09-29,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,9,0,0,Clear,74.0,67.3,62,279.0
+2025-09-30,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,1,9,0,0,Clear,62.0,66.1,58,261.0
+2025-10-01,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,2,10,0,0,Clear,58.0,65.6,58,261.0
+2025-10-02,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,3,10,0,1,Clear,58.0,65.1,67,255.94
+2025-10-03,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,10,0,0,Clear,67.0,65.9,68,306.0
+2025-10-04,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,10,1,0,Clear,68.0,66.0,70,315.0
+2025-10-05,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,10,1,0,Rainy,70.0,65.3,73,328.5
+2025-10-06,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,0,10,0,1,Rainy,73.0,65.1,65,248.3
+2025-10-07,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,1,10,0,0,Rainy,65.0,65.6,58,261.0
+2025-10-08,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,2,10,0,1,Clear,58.0,65.6,69,263.58
+2025-10-09,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,3,10,0,1,Clear,69.0,67.1,74,282.68
+2025-10-10,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,10,0,0,Clear,74.0,68.1,77,346.5
+2025-10-11,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,10,1,0,Clear,77.0,69.4,81,364.5
+2025-10-12,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,10,1,0,Clear,81.0,71.0,83,373.5
+2025-10-13,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,10,0,0,Rainy,83.0,72.4,62,279.0
+2025-10-14,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,1,10,0,0,Clear,62.0,72.0,56,252.0
+2025-10-15,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,2,10,0,0,Clear,56.0,71.7,59,265.5
+2025-10-16,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,3,10,0,1,Clear,59.0,70.3,70,267.4
+2025-10-17,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,10,0,0,Rainy,70.0,69.7,73,328.5
+2025-10-18,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,10,1,0,Clear,73.0,69.1,71,319.5
+2025-10-19,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,10,1,0,Rainy,71.0,67.7,62,279.0
+2025-10-20,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,10,0,0,Clear,62.0,64.7,61,274.5
+2025-10-21,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,1,10,0,0,Cold,61.0,64.6,56,252.0
+2025-10-22,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,2,10,0,0,Clear,56.0,64.6,59,265.5
+2025-10-23,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,3,10,0,1,Clear,59.0,64.6,59,225.38
+2025-10-24,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,10,0,0,Clear,59.0,63.0,67,301.5
+2025-10-25,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,10,1,0,Clear,67.0,62.1,72,324.0
+2025-10-26,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,10,1,0,Cold,72.0,62.3,77,346.5
+2025-10-27,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,10,0,0,Clear,77.0,64.4,59,265.5
+2025-10-28,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,1,10,0,0,Extreme,59.0,64.1,47,211.5
+2025-10-29,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,2,10,0,0,Clear,47.0,62.9,55,247.5
+2025-10-30,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,3,10,0,1,Clear,55.0,62.3,74,282.68
+2025-10-31,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,10,0,0,Clear,74.0,64.4,77,346.5
+2025-11-01,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,11,1,0,Clear,77.0,65.9,85,382.5
+2025-11-02,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,11,1,0,Clear,85.0,67.7,81,364.5
+2025-11-03,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,11,0,0,Rainy,81.0,68.3,64,288.0
+2025-11-04,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,1,11,0,0,Cold,64.0,69.0,57,256.5
+2025-11-05,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,2,11,0,0,Clear,57.0,70.4,58,261.0
+2025-11-06,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,3,11,0,0,Clear,58.0,70.9,66,297.0
+2025-11-07,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,11,0,0,Clear,66.0,69.7,78,351.0
+2025-11-08,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,11,1,0,Rainy,78.0,69.9,78,351.0
+2025-11-09,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,11,1,0,Clear,78.0,68.9,83,373.5
+2025-11-10,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,11,0,0,Extreme,83.0,69.1,63,283.5
+2025-11-11,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,1,11,0,0,Clear,63.0,69.0,58,261.0
+2025-11-12,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,2,11,0,0,Rainy,58.0,69.1,57,256.5
+2025-11-13,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,3,11,0,0,Clear,57.0,69.0,63,283.5
+2025-11-14,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,11,0,0,Clear,63.0,68.6,68,306.0
+2025-11-15,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,11,1,0,Extreme,68.0,67.1,71,319.5
+2025-11-16,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,11,1,0,Clear,71.0,66.1,74,333.0
+2025-11-17,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,11,0,0,Clear,74.0,64.9,74,333.0
+2025-11-18,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,1,11,0,1,Clear,74.0,66.4,69,263.58
+2025-11-19,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,2,11,0,0,Clear,69.0,68.0,67,301.5
+2025-11-20,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,3,11,0,0,Clear,67.0,69.4,59,265.5
+2025-11-21,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,11,0,0,Clear,59.0,68.9,69,310.5
+2025-11-22,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,11,1,0,Clear,69.0,69.0,83,373.5
+2025-11-23,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,11,1,0,Cold,83.0,70.7,72,324.0
+2025-11-24,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,11,0,0,Rainy,72.0,70.4,60,270.0
+2025-11-25,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,1,11,0,0,Clear,60.0,68.4,51,229.5
+2025-11-26,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,2,11,0,0,Clear,51.0,65.9,61,274.5
+2025-11-27,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,3,11,0,0,Clear,61.0,65.0,69,310.5
+2025-11-28,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,11,0,0,Clear,69.0,66.4,84,378.0
+2025-11-29,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,11,1,0,Clear,84.0,68.6,94,423.0
+2025-11-30,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,11,1,0,Clear,94.0,70.1,88,396.0
+2025-12-01,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,12,0,0,Clear,88.0,72.4,76,342.0
+2025-12-02,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,1,12,0,0,Clear,76.0,74.7,66,297.0
+2025-12-03,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,2,12,0,0,Clear,66.0,76.9,60,270.0
+2025-12-04,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,3,12,0,1,Rainy,60.0,76.7,72,275.04
+2025-12-05,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,12,0,0,Rainy,72.0,77.1,75,337.5
+2025-12-06,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,12,1,0,Clear,75.0,75.9,86,387.0
+2025-12-07,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,12,1,0,Rainy,86.0,74.7,95,427.5
+2025-12-08,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,12,0,0,Clear,95.0,75.7,77,346.5
+2025-12-09,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,1,12,0,0,Clear,77.0,75.9,73,328.5
+2025-12-10,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,2,12,0,0,Cold,73.0,76.9,72,324.0
+2025-12-11,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,3,12,0,0,Cold,72.0,78.6,75,337.5
+2025-12-12,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,12,0,0,Clear,75.0,79.0,85,382.5
+2025-12-13,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,12,1,0,Clear,85.0,80.4,90,405.0
+2025-12-14,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,12,1,0,Rainy,90.0,81.0,79,355.5
+2025-12-15,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,12,0,0,Clear,79.0,78.7,74,333.0
+2025-12-16,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,1,12,0,0,Clear,74.0,78.3,67,301.5
+2025-12-17,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,2,12,0,0,Clear,67.0,77.4,57,256.5
+2025-12-18,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,3,12,0,0,Clear,57.0,75.3,65,292.5
+2025-12-19,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,12,0,0,Clear,65.0,73.9,69,310.5
+2025-12-20,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,12,1,0,Clear,69.0,71.6,77,346.5
+2025-12-21,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,12,1,0,Rainy,77.0,69.7,67,301.5
+2025-12-22,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,0,12,0,1,Cold,67.0,68.0,66,252.12
+2025-12-23,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,1,12,0,0,Rainy,66.0,66.9,65,292.5
+2025-12-24,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,2,12,0,0,Clear,65.0,66.6,80,360.0
+2025-12-25,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,3,12,0,1,Clear,80.0,69.9,94,359.08
+2025-12-26,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,4,12,0,0,Clear,94.0,74.0,79,355.5
+2025-12-27,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,5,12,1,0,Rainy,79.0,75.4,86,387.0
+2025-12-28,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,6,12,1,0,Clear,86.0,76.7,96,432.0
+2025-12-29,2,9,Tandoori Garlic Naan,Bread,4.5,4.5,0,12,0,0,Clear,96.0,80.9,74,333.0
+2025-12-30,2,9,Tandoori Garlic Naan,Bread,4.5,3.82,1,12,0,1,Clear,74.0,82.0,86,328.52
+2025-09-13,2,10,Vegetable Samosa,Starter,6.5,6.5,5,9,1,0,Clear,34.0,43.9,47,305.5
+2025-09-14,2,10,Vegetable Samosa,Starter,6.5,6.5,6,9,1,0,Clear,47.0,43.3,47,305.5
+2025-09-15,2,10,Vegetable Samosa,Starter,6.5,6.5,0,9,0,0,Clear,47.0,43.0,36,234.0
+2025-09-16,2,10,Vegetable Samosa,Starter,6.5,6.5,1,9,0,0,Clear,36.0,42.6,40,260.0
+2025-09-17,2,10,Vegetable Samosa,Starter,6.5,5.52,2,9,0,1,Cold,40.0,41.9,40,220.8
+2025-09-18,2,10,Vegetable Samosa,Starter,6.5,6.5,3,9,0,0,Clear,40.0,41.1,34,221.0
+2025-09-19,2,10,Vegetable Samosa,Starter,6.5,6.5,4,9,0,0,Clear,34.0,39.7,46,299.0
+2025-09-20,2,10,Vegetable Samosa,Starter,6.5,6.5,5,9,1,0,Clear,46.0,41.4,48,312.0
+2025-09-21,2,10,Vegetable Samosa,Starter,6.5,6.5,6,9,1,0,Clear,48.0,41.6,47,305.5
+2025-09-22,2,10,Vegetable Samosa,Starter,6.5,6.5,0,9,0,0,Clear,47.0,41.6,41,266.5
+2025-09-23,2,10,Vegetable Samosa,Starter,6.5,6.5,1,9,0,0,Clear,41.0,42.3,41,266.5
+2025-09-24,2,10,Vegetable Samosa,Starter,6.5,6.5,2,9,0,0,Cold,41.0,42.4,39,253.5
+2025-09-25,2,10,Vegetable Samosa,Starter,6.5,6.5,3,9,0,0,Extreme,39.0,42.3,36,234.0
+2025-09-26,2,10,Vegetable Samosa,Starter,6.5,6.5,4,9,0,0,Rainy,36.0,42.6,39,253.5
+2025-09-27,2,10,Vegetable Samosa,Starter,6.5,6.5,5,9,1,0,Clear,39.0,41.6,44,286.0
+2025-09-28,2,10,Vegetable Samosa,Starter,6.5,6.5,6,9,1,0,Clear,44.0,41.0,39,253.5
+2025-09-29,2,10,Vegetable Samosa,Starter,6.5,6.5,0,9,0,0,Extreme,39.0,39.9,30,195.0
+2025-09-30,2,10,Vegetable Samosa,Starter,6.5,6.5,1,9,0,0,Clear,30.0,38.3,37,240.5
+2025-10-01,2,10,Vegetable Samosa,Starter,6.5,6.5,2,10,0,0,Extreme,37.0,37.7,30,195.0
+2025-10-02,2,10,Vegetable Samosa,Starter,6.5,6.5,3,10,0,0,Clear,30.0,36.4,36,234.0
+2025-10-03,2,10,Vegetable Samosa,Starter,6.5,6.5,4,10,0,0,Extreme,36.0,36.4,31,201.5
+2025-10-04,2,10,Vegetable Samosa,Starter,6.5,6.5,5,10,1,0,Cold,31.0,35.3,37,240.5
+2025-10-05,2,10,Vegetable Samosa,Starter,6.5,6.5,6,10,1,0,Clear,37.0,34.3,37,240.5
+2025-10-06,2,10,Vegetable Samosa,Starter,6.5,6.5,0,10,0,0,Clear,37.0,34.0,34,221.0
+2025-10-07,2,10,Vegetable Samosa,Starter,6.5,5.52,1,10,0,1,Clear,34.0,34.6,42,231.84
+2025-10-08,2,10,Vegetable Samosa,Starter,6.5,6.5,2,10,0,0,Clear,42.0,35.3,37,240.5
+2025-10-09,2,10,Vegetable Samosa,Starter,6.5,6.5,3,10,0,0,Clear,37.0,36.3,39,253.5
+2025-10-10,2,10,Vegetable Samosa,Starter,6.5,5.52,4,10,0,1,Clear,39.0,36.7,54,298.08
+2025-10-11,2,10,Vegetable Samosa,Starter,6.5,6.5,5,10,1,0,Clear,54.0,40.0,51,331.5
+2025-10-12,2,10,Vegetable Samosa,Starter,6.5,6.5,6,10,1,0,Clear,51.0,42.0,41,266.5
+2025-10-13,2,10,Vegetable Samosa,Starter,6.5,6.5,0,10,0,0,Clear,41.0,42.6,39,253.5
+2025-10-14,2,10,Vegetable Samosa,Starter,6.5,6.5,1,10,0,0,Clear,39.0,43.3,39,253.5
+2025-10-15,2,10,Vegetable Samosa,Starter,6.5,6.5,2,10,0,0,Rainy,39.0,42.9,42,273.0
+2025-10-16,2,10,Vegetable Samosa,Starter,6.5,6.5,3,10,0,0,Clear,42.0,43.6,38,247.0
+2025-10-17,2,10,Vegetable Samosa,Starter,6.5,6.5,4,10,0,0,Clear,38.0,43.4,44,286.0
+2025-10-18,2,10,Vegetable Samosa,Starter,6.5,6.5,5,10,1,0,Clear,44.0,42.0,53,344.5
+2025-10-19,2,10,Vegetable Samosa,Starter,6.5,6.5,6,10,1,0,Rainy,53.0,42.3,50,325.0
+2025-10-20,2,10,Vegetable Samosa,Starter,6.5,5.52,0,10,0,1,Clear,50.0,43.6,49,270.48
+2025-10-21,2,10,Vegetable Samosa,Starter,6.5,6.5,1,10,0,0,Rainy,49.0,45.0,39,253.5
+2025-10-22,2,10,Vegetable Samosa,Starter,6.5,6.5,2,10,0,0,Clear,39.0,45.0,36,234.0
+2025-10-23,2,10,Vegetable Samosa,Starter,6.5,6.5,3,10,0,0,Clear,36.0,44.1,39,253.5
+2025-10-24,2,10,Vegetable Samosa,Starter,6.5,6.5,4,10,0,0,Cold,39.0,44.3,42,273.0
+2025-10-25,2,10,Vegetable Samosa,Starter,6.5,6.5,5,10,1,0,Clear,42.0,44.0,49,318.5
+2025-10-26,2,10,Vegetable Samosa,Starter,6.5,6.5,6,10,1,0,Clear,49.0,43.4,48,312.0
+2025-10-27,2,10,Vegetable Samosa,Starter,6.5,6.5,0,10,0,0,Extreme,48.0,43.1,36,234.0
+2025-10-28,2,10,Vegetable Samosa,Starter,6.5,6.5,1,10,0,0,Rainy,36.0,41.3,32,208.0
+2025-10-29,2,10,Vegetable Samosa,Starter,6.5,6.5,2,10,0,0,Cold,32.0,40.3,34,221.0
+2025-10-30,2,10,Vegetable Samosa,Starter,6.5,6.5,3,10,0,0,Clear,34.0,40.0,41,266.5
+2025-10-31,2,10,Vegetable Samosa,Starter,6.5,6.5,4,10,0,0,Clear,41.0,40.3,43,279.5
+2025-11-01,2,10,Vegetable Samosa,Starter,6.5,6.5,5,11,1,0,Rainy,43.0,40.4,48,312.0
+2025-11-02,2,10,Vegetable Samosa,Starter,6.5,6.5,6,11,1,0,Rainy,48.0,40.3,49,318.5
+2025-11-03,2,10,Vegetable Samosa,Starter,6.5,6.5,0,11,0,0,Clear,49.0,40.4,36,234.0
+2025-11-04,2,10,Vegetable Samosa,Starter,6.5,6.5,1,11,0,0,Clear,36.0,40.4,37,240.5
+2025-11-05,2,10,Vegetable Samosa,Starter,6.5,6.5,2,11,0,0,Clear,37.0,41.1,30,195.0
+2025-11-06,2,10,Vegetable Samosa,Starter,6.5,6.5,3,11,0,0,Clear,30.0,40.6,38,247.0
+2025-11-07,2,10,Vegetable Samosa,Starter,6.5,5.52,4,11,0,1,Rainy,38.0,40.1,42,231.84
+2025-11-08,2,10,Vegetable Samosa,Starter,6.5,6.5,5,11,1,0,Clear,42.0,40.0,51,331.5
+2025-11-09,2,10,Vegetable Samosa,Starter,6.5,6.5,6,11,1,0,Clear,51.0,40.4,49,318.5
+2025-11-10,2,10,Vegetable Samosa,Starter,6.5,6.5,0,11,0,0,Clear,49.0,40.4,40,260.0
+2025-11-11,2,10,Vegetable Samosa,Starter,6.5,6.5,1,11,0,0,Clear,40.0,41.0,38,247.0
+2025-11-12,2,10,Vegetable Samosa,Starter,6.5,6.5,2,11,0,0,Rainy,38.0,41.1,46,299.0
+2025-11-13,2,10,Vegetable Samosa,Starter,6.5,6.5,3,11,0,0,Cold,46.0,43.4,40,260.0
+2025-11-14,2,10,Vegetable Samosa,Starter,6.5,6.5,4,11,0,0,Cold,40.0,43.7,45,292.5
+2025-11-15,2,10,Vegetable Samosa,Starter,6.5,6.5,5,11,1,0,Cold,45.0,44.1,48,312.0
+2025-11-16,2,10,Vegetable Samosa,Starter,6.5,6.5,6,11,1,0,Clear,48.0,43.7,49,318.5
+2025-11-17,2,10,Vegetable Samosa,Starter,6.5,6.5,0,11,0,0,Clear,49.0,43.7,40,260.0
+2025-11-18,2,10,Vegetable Samosa,Starter,6.5,5.52,1,11,0,1,Clear,40.0,43.7,44,242.88
+2025-11-19,2,10,Vegetable Samosa,Starter,6.5,6.5,2,11,0,0,Clear,44.0,44.6,43,279.5
+2025-11-20,2,10,Vegetable Samosa,Starter,6.5,6.5,3,11,0,0,Clear,43.0,44.1,41,266.5
+2025-11-21,2,10,Vegetable Samosa,Starter,6.5,5.52,4,11,0,1,Clear,41.0,44.3,44,242.88
+2025-11-22,2,10,Vegetable Samosa,Starter,6.5,6.5,5,11,1,0,Cold,44.0,44.1,40,260.0
+2025-11-23,2,10,Vegetable Samosa,Starter,6.5,6.5,6,11,1,0,Clear,40.0,43.0,48,312.0
+2025-11-24,2,10,Vegetable Samosa,Starter,6.5,6.5,0,11,0,0,Cold,48.0,42.9,42,273.0
+2025-11-25,2,10,Vegetable Samosa,Starter,6.5,6.5,1,11,0,0,Clear,42.0,43.1,34,221.0
+2025-11-26,2,10,Vegetable Samosa,Starter,6.5,6.5,2,11,0,0,Clear,34.0,41.7,38,247.0
+2025-11-27,2,10,Vegetable Samosa,Starter,6.5,6.5,3,11,0,0,Clear,38.0,41.0,40,260.0
+2025-11-28,2,10,Vegetable Samosa,Starter,6.5,6.5,4,11,0,0,Rainy,40.0,40.9,57,370.5
+2025-11-29,2,10,Vegetable Samosa,Starter,6.5,6.5,5,11,1,0,Cold,57.0,42.7,50,325.0
+2025-11-30,2,10,Vegetable Samosa,Starter,6.5,6.5,6,11,1,0,Clear,50.0,44.1,49,318.5
+2025-12-01,2,10,Vegetable Samosa,Starter,6.5,6.5,0,12,0,0,Clear,49.0,44.3,46,299.0
+2025-12-02,2,10,Vegetable Samosa,Starter,6.5,6.5,1,12,0,0,Rainy,46.0,44.9,41,266.5
+2025-12-03,2,10,Vegetable Samosa,Starter,6.5,6.5,2,12,0,0,Rainy,41.0,45.9,42,273.0
+2025-12-04,2,10,Vegetable Samosa,Starter,6.5,6.5,3,12,0,0,Clear,42.0,46.4,41,266.5
+2025-12-05,2,10,Vegetable Samosa,Starter,6.5,6.5,4,12,0,0,Clear,41.0,46.6,44,286.0
+2025-12-06,2,10,Vegetable Samosa,Starter,6.5,6.5,5,12,1,0,Clear,44.0,44.7,58,377.0
+2025-12-07,2,10,Vegetable Samosa,Starter,6.5,6.5,6,12,1,0,Clear,58.0,45.9,58,377.0
+2025-12-08,2,10,Vegetable Samosa,Starter,6.5,6.5,0,12,0,0,Clear,58.0,47.1,51,331.5
+2025-12-09,2,10,Vegetable Samosa,Starter,6.5,6.5,1,12,0,0,Clear,51.0,47.9,46,299.0
+2025-12-10,2,10,Vegetable Samosa,Starter,6.5,6.5,2,12,0,0,Clear,46.0,48.6,41,266.5
+2025-12-11,2,10,Vegetable Samosa,Starter,6.5,6.5,3,12,0,0,Clear,41.0,48.4,46,299.0
+2025-12-12,2,10,Vegetable Samosa,Starter,6.5,6.5,4,12,0,0,Clear,46.0,49.1,48,312.0
+2025-12-13,2,10,Vegetable Samosa,Starter,6.5,6.5,5,12,1,0,Rainy,48.0,49.7,53,344.5
+2025-12-14,2,10,Vegetable Samosa,Starter,6.5,6.5,6,12,1,0,Clear,53.0,49.0,48,312.0
+2025-12-15,2,10,Vegetable Samosa,Starter,6.5,6.5,0,12,0,0,Clear,48.0,47.6,40,260.0
+2025-12-16,2,10,Vegetable Samosa,Starter,6.5,6.5,1,12,0,0,Clear,40.0,46.0,42,273.0
+2025-12-17,2,10,Vegetable Samosa,Starter,6.5,6.5,2,12,0,0,Clear,42.0,45.4,49,318.5
+2025-12-18,2,10,Vegetable Samosa,Starter,6.5,6.5,3,12,0,0,Clear,49.0,46.6,47,305.5
+2025-12-19,2,10,Vegetable Samosa,Starter,6.5,6.5,4,12,0,0,Clear,47.0,46.7,54,351.0
+2025-12-20,2,10,Vegetable Samosa,Starter,6.5,6.5,5,12,1,0,Clear,54.0,47.6,59,383.5
+2025-12-21,2,10,Vegetable Samosa,Starter,6.5,6.5,6,12,1,0,Cold,59.0,48.4,57,370.5
+2025-12-22,2,10,Vegetable Samosa,Starter,6.5,6.5,0,12,0,0,Rainy,57.0,49.7,54,351.0
+2025-12-23,2,10,Vegetable Samosa,Starter,6.5,5.52,1,12,0,1,Clear,54.0,51.7,49,270.48
+2025-12-24,2,10,Vegetable Samosa,Starter,6.5,6.5,2,12,0,0,Clear,49.0,52.7,54,351.0
+2025-12-25,2,10,Vegetable Samosa,Starter,6.5,6.5,3,12,0,0,Clear,54.0,53.4,56,364.0
+2025-12-26,2,10,Vegetable Samosa,Starter,6.5,5.52,4,12,0,1,Cold,56.0,54.7,63,347.76
+2025-12-27,2,10,Vegetable Samosa,Starter,6.5,6.5,5,12,1,0,Rainy,63.0,56.0,58,377.0
+2025-12-28,2,10,Vegetable Samosa,Starter,6.5,6.5,6,12,1,0,Clear,58.0,55.9,53,344.5
+2025-12-29,2,10,Vegetable Samosa,Starter,6.5,6.5,0,12,0,0,Rainy,53.0,55.3,45,292.5
+2025-12-30,2,10,Vegetable Samosa,Starter,6.5,6.5,1,12,0,0,Clear,45.0,54.0,46,299.0
+2025-09-13,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,9,1,0,Extreme,49.0,46.7,41,615.0
+2025-09-14,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,9,1,0,Rainy,41.0,44.9,48,720.0
+2025-09-15,3,11,Signature Smash Burger,Main Course,15.0,15.0,0,9,0,0,Clear,48.0,44.7,47,705.0
+2025-09-16,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,9,0,0,Clear,47.0,46.1,42,630.0
+2025-09-17,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,9,0,0,Clear,42.0,45.6,44,660.0
+2025-09-18,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,9,0,0,Clear,44.0,45.1,43,645.0
+2025-09-19,3,11,Signature Smash Burger,Main Course,15.0,15.0,4,9,0,0,Extreme,43.0,44.9,39,585.0
+2025-09-20,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,9,1,0,Clear,39.0,43.4,53,795.0
+2025-09-21,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,9,1,0,Clear,53.0,45.1,52,780.0
+2025-09-22,3,11,Signature Smash Burger,Main Course,15.0,15.0,0,9,0,0,Clear,52.0,45.7,41,615.0
+2025-09-23,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,9,0,0,Rainy,41.0,44.9,44,660.0
+2025-09-24,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,9,0,0,Clear,44.0,45.1,40,600.0
+2025-09-25,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,9,0,0,Clear,40.0,44.6,44,660.0
+2025-09-26,3,11,Signature Smash Burger,Main Course,15.0,15.0,4,9,0,0,Extreme,44.0,44.7,46,690.0
+2025-09-27,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,9,1,0,Extreme,46.0,45.7,55,825.0
+2025-09-28,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,9,1,0,Clear,55.0,46.0,53,795.0
+2025-09-29,3,11,Signature Smash Burger,Main Course,15.0,12.75,0,9,0,1,Clear,53.0,46.1,47,599.25
+2025-09-30,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,9,0,0,Clear,47.0,47.0,45,675.0
+2025-10-01,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,10,0,0,Clear,45.0,47.1,45,675.0
+2025-10-02,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,10,0,0,Clear,45.0,47.9,45,675.0
+2025-10-03,3,11,Signature Smash Burger,Main Course,15.0,15.0,4,10,0,0,Clear,45.0,48.0,57,855.0
+2025-10-04,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,10,1,0,Clear,57.0,49.6,51,765.0
+2025-10-05,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,10,1,0,Extreme,51.0,49.0,40,600.0
+2025-10-06,3,11,Signature Smash Burger,Main Course,15.0,15.0,0,10,0,0,Rainy,40.0,47.1,44,660.0
+2025-10-07,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,10,0,0,Clear,44.0,46.7,44,660.0
+2025-10-08,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,10,0,0,Rainy,44.0,46.6,44,660.0
+2025-10-09,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,10,0,0,Clear,44.0,46.4,41,615.0
+2025-10-10,3,11,Signature Smash Burger,Main Course,15.0,15.0,4,10,0,0,Clear,41.0,45.9,49,735.0
+2025-10-11,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,10,1,0,Rainy,49.0,44.7,59,885.0
+2025-10-12,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,10,1,0,Clear,59.0,45.9,56,840.0
+2025-10-13,3,11,Signature Smash Burger,Main Course,15.0,15.0,0,10,0,0,Clear,56.0,48.1,46,690.0
+2025-10-14,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,10,0,0,Clear,46.0,48.4,41,615.0
+2025-10-15,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,10,0,0,Clear,41.0,48.0,40,600.0
+2025-10-16,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,10,0,0,Clear,40.0,47.4,46,690.0
+2025-10-17,3,11,Signature Smash Burger,Main Course,15.0,15.0,4,10,0,0,Clear,46.0,48.1,52,780.0
+2025-10-18,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,10,1,0,Clear,52.0,48.6,51,765.0
+2025-10-19,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,10,1,0,Extreme,51.0,47.4,44,660.0
+2025-10-20,3,11,Signature Smash Burger,Main Course,15.0,15.0,0,10,0,0,Rainy,44.0,45.7,48,720.0
+2025-10-21,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,10,0,0,Clear,48.0,46.0,43,645.0
+2025-10-22,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,10,0,0,Cold,43.0,46.3,49,735.0
+2025-10-23,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,10,0,0,Clear,49.0,47.6,50,750.0
+2025-10-24,3,11,Signature Smash Burger,Main Course,15.0,15.0,4,10,0,0,Clear,50.0,48.1,57,855.0
+2025-10-25,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,10,1,0,Clear,57.0,48.9,55,825.0
+2025-10-26,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,10,1,0,Clear,55.0,49.4,60,900.0
+2025-10-27,3,11,Signature Smash Burger,Main Course,15.0,15.0,0,10,0,0,Clear,60.0,51.7,48,720.0
+2025-10-28,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,10,0,0,Clear,48.0,51.7,49,735.0
+2025-10-29,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,10,0,0,Clear,49.0,52.6,48,720.0
+2025-10-30,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,10,0,0,Clear,48.0,52.4,47,705.0
+2025-10-31,3,11,Signature Smash Burger,Main Course,15.0,15.0,4,10,0,0,Clear,47.0,52.0,44,660.0
+2025-11-01,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,11,1,0,Clear,44.0,50.1,50,750.0
+2025-11-02,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,11,1,0,Clear,50.0,49.4,55,825.0
+2025-11-03,3,11,Signature Smash Burger,Main Course,15.0,12.75,0,11,0,1,Clear,55.0,48.7,46,586.5
+2025-11-04,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,11,0,0,Clear,46.0,48.4,39,585.0
+2025-11-05,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,11,0,0,Clear,39.0,47.0,49,735.0
+2025-11-06,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,11,0,0,Clear,49.0,47.1,42,630.0
+2025-11-07,3,11,Signature Smash Burger,Main Course,15.0,15.0,4,11,0,0,Clear,42.0,46.4,49,735.0
+2025-11-08,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,11,1,0,Clear,49.0,47.1,54,810.0
+2025-11-09,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,11,1,0,Clear,54.0,47.7,54,810.0
+2025-11-10,3,11,Signature Smash Burger,Main Course,15.0,15.0,0,11,0,0,Extreme,54.0,47.6,41,615.0
+2025-11-11,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,11,0,0,Clear,41.0,46.9,44,660.0
+2025-11-12,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,11,0,0,Rainy,44.0,47.6,47,705.0
+2025-11-13,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,11,0,0,Cold,47.0,47.3,52,780.0
+2025-11-14,3,11,Signature Smash Burger,Main Course,15.0,15.0,4,11,0,0,Clear,52.0,48.7,54,810.0
+2025-11-15,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,11,1,0,Clear,54.0,49.4,57,855.0
+2025-11-16,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,11,1,0,Rainy,57.0,49.9,60,900.0
+2025-11-17,3,11,Signature Smash Burger,Main Course,15.0,15.0,0,11,0,0,Clear,60.0,50.7,49,735.0
+2025-11-18,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,11,0,0,Clear,49.0,51.9,47,705.0
+2025-11-19,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,11,0,0,Rainy,47.0,52.3,48,720.0
+2025-11-20,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,11,0,0,Clear,48.0,52.4,49,735.0
+2025-11-21,3,11,Signature Smash Burger,Main Course,15.0,15.0,4,11,0,0,Clear,49.0,52.0,61,915.0
+2025-11-22,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,11,1,0,Clear,61.0,53.0,60,900.0
+2025-11-23,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,11,1,0,Clear,60.0,53.4,63,945.0
+2025-11-24,3,11,Signature Smash Burger,Main Course,15.0,15.0,0,11,0,0,Clear,63.0,53.9,50,750.0
+2025-11-25,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,11,0,0,Clear,50.0,54.0,54,810.0
+2025-11-26,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,11,0,0,Rainy,54.0,55.0,55,825.0
+2025-11-27,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,11,0,0,Clear,55.0,56.0,51,765.0
+2025-11-28,3,11,Signature Smash Burger,Main Course,15.0,15.0,4,11,0,0,Clear,51.0,56.3,58,870.0
+2025-11-29,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,11,1,0,Clear,58.0,55.9,50,750.0
+2025-11-30,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,11,1,0,Clear,50.0,54.4,62,930.0
+2025-12-01,3,11,Signature Smash Burger,Main Course,15.0,12.75,0,12,0,1,Clear,62.0,54.3,63,803.25
+2025-12-02,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,12,0,0,Clear,63.0,56.1,57,855.0
+2025-12-03,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,12,0,0,Rainy,57.0,56.6,56,840.0
+2025-12-04,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,12,0,0,Clear,56.0,56.7,50,750.0
+2025-12-05,3,11,Signature Smash Burger,Main Course,15.0,12.75,4,12,0,1,Rainy,50.0,56.6,57,726.75
+2025-12-06,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,12,1,0,Rainy,57.0,56.4,64,960.0
+2025-12-07,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,12,1,0,Clear,64.0,58.4,62,930.0
+2025-12-08,3,11,Signature Smash Burger,Main Course,15.0,15.0,0,12,0,0,Clear,62.0,58.4,53,795.0
+2025-12-09,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,12,0,0,Extreme,53.0,57.0,45,675.0
+2025-12-10,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,12,0,0,Clear,45.0,55.3,48,720.0
+2025-12-11,3,11,Signature Smash Burger,Main Course,15.0,12.75,3,12,0,1,Rainy,48.0,54.1,57,726.75
+2025-12-12,3,11,Signature Smash Burger,Main Course,15.0,15.0,4,12,0,0,Clear,57.0,55.1,60,900.0
+2025-12-13,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,12,1,0,Clear,60.0,55.6,58,870.0
+2025-12-14,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,12,1,0,Cold,58.0,54.7,60,900.0
+2025-12-15,3,11,Signature Smash Burger,Main Course,15.0,15.0,0,12,0,0,Clear,60.0,54.4,55,825.0
+2025-12-16,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,12,0,0,Clear,55.0,54.7,48,720.0
+2025-12-17,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,12,0,0,Rainy,48.0,55.1,59,885.0
+2025-12-18,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,12,0,0,Clear,59.0,56.7,58,870.0
+2025-12-19,3,11,Signature Smash Burger,Main Course,15.0,12.75,4,12,0,1,Rainy,58.0,56.9,63,803.25
+2025-12-20,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,12,1,0,Clear,63.0,57.3,71,1065.0
+2025-12-21,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,12,1,0,Rainy,71.0,59.1,76,1140.0
+2025-12-22,3,11,Signature Smash Burger,Main Course,15.0,15.0,0,12,0,0,Cold,76.0,61.4,65,975.0
+2025-12-23,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,12,0,0,Clear,65.0,62.9,64,960.0
+2025-12-24,3,11,Signature Smash Burger,Main Course,15.0,15.0,2,12,0,0,Cold,64.0,65.1,79,1185.0
+2025-12-25,3,11,Signature Smash Burger,Main Course,15.0,15.0,3,12,0,0,Clear,79.0,68.0,72,1080.0
+2025-12-26,3,11,Signature Smash Burger,Main Course,15.0,15.0,4,12,0,0,Clear,72.0,70.0,77,1155.0
+2025-12-27,3,11,Signature Smash Burger,Main Course,15.0,15.0,5,12,1,0,Clear,77.0,72.0,78,1170.0
+2025-12-28,3,11,Signature Smash Burger,Main Course,15.0,15.0,6,12,1,0,Rainy,78.0,73.0,70,1050.0
+2025-12-29,3,11,Signature Smash Burger,Main Course,15.0,12.75,0,12,0,1,Clear,70.0,72.1,61,777.75
+2025-12-30,3,11,Signature Smash Burger,Main Course,15.0,15.0,1,12,0,0,Clear,61.0,71.6,63,945.0
+2025-09-13,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,9,1,0,Clear,35.0,33.6,38,513.0
+2025-09-14,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,9,1,0,Clear,38.0,33.0,39,526.5
+2025-09-15,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,9,0,0,Cold,39.0,33.1,35,472.5
+2025-09-16,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,9,0,0,Rainy,35.0,33.7,29,391.5
+2025-09-17,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,9,0,0,Clear,29.0,34.0,32,432.0
+2025-09-18,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,9,0,0,Clear,32.0,34.4,31,418.5
+2025-09-19,3,12,Crispy Chicken Sandwich,Main Course,13.5,11.47,4,9,0,1,Clear,31.0,34.1,42,481.74
+2025-09-20,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,9,1,0,Clear,42.0,35.1,45,607.5
+2025-09-21,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,9,1,0,Clear,45.0,36.1,41,553.5
+2025-09-22,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,9,0,0,Clear,41.0,36.4,34,459.0
+2025-09-23,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,9,0,0,Rainy,34.0,36.3,36,486.0
+2025-09-24,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,9,0,0,Clear,36.0,37.3,38,513.0
+2025-09-25,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,9,0,0,Clear,38.0,38.1,40,540.0
+2025-09-26,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,9,0,0,Clear,40.0,39.4,40,540.0
+2025-09-27,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,9,1,0,Clear,40.0,39.1,41,553.5
+2025-09-28,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,9,1,0,Clear,41.0,38.6,41,553.5
+2025-09-29,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,9,0,0,Clear,41.0,38.6,36,486.0
+2025-09-30,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,9,0,0,Clear,36.0,38.9,30,405.0
+2025-10-01,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,10,0,0,Rainy,30.0,38.0,39,526.5
+2025-10-02,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,10,0,0,Clear,39.0,38.1,39,526.5
+2025-10-03,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,10,0,0,Rainy,39.0,38.0,37,499.5
+2025-10-04,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,10,1,0,Clear,37.0,37.6,40,540.0
+2025-10-05,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,10,1,0,Rainy,40.0,37.4,43,580.5
+2025-10-06,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,10,0,0,Clear,43.0,37.7,38,513.0
+2025-10-07,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,10,0,0,Clear,38.0,38.0,33,445.5
+2025-10-08,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,10,0,0,Clear,33.0,38.4,35,472.5
+2025-10-09,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,10,0,0,Clear,35.0,37.9,35,472.5
+2025-10-10,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,10,0,0,Clear,35.0,37.3,41,553.5
+2025-10-11,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,10,1,0,Clear,41.0,37.9,43,580.5
+2025-10-12,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,10,1,0,Cold,43.0,38.3,41,553.5
+2025-10-13,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,10,0,0,Rainy,41.0,38.0,38,513.0
+2025-10-14,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,10,0,0,Clear,38.0,38.0,41,553.5
+2025-10-15,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,10,0,0,Cold,41.0,39.1,44,594.0
+2025-10-16,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,10,0,0,Clear,44.0,40.4,29,391.5
+2025-10-17,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,10,0,0,Clear,29.0,39.6,41,553.5
+2025-10-18,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,10,1,0,Clear,41.0,39.6,42,567.0
+2025-10-19,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,10,1,0,Clear,42.0,39.4,40,540.0
+2025-10-20,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,10,0,0,Extreme,40.0,39.3,34,459.0
+2025-10-21,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,10,0,0,Extreme,34.0,38.7,31,418.5
+2025-10-22,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,10,0,0,Clear,31.0,37.3,30,405.0
+2025-10-23,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,10,0,0,Clear,30.0,35.3,35,472.5
+2025-10-24,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,10,0,0,Clear,35.0,36.1,38,513.0
+2025-10-25,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,10,1,0,Clear,38.0,35.7,45,607.5
+2025-10-26,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,10,1,0,Clear,45.0,36.1,50,675.0
+2025-10-27,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,10,0,0,Clear,50.0,37.6,34,459.0
+2025-10-28,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,10,0,0,Clear,34.0,37.6,36,486.0
+2025-10-29,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,10,0,0,Rainy,36.0,38.3,35,472.5
+2025-10-30,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,10,0,0,Extreme,35.0,39.0,32,432.0
+2025-10-31,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,10,0,0,Clear,32.0,38.6,33,445.5
+2025-11-01,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,11,1,0,Clear,33.0,37.9,41,553.5
+2025-11-02,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,11,1,0,Clear,41.0,37.3,47,634.5
+2025-11-03,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,11,0,0,Clear,47.0,36.9,41,553.5
+2025-11-04,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,11,0,0,Clear,41.0,37.9,32,432.0
+2025-11-05,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,11,0,0,Clear,32.0,37.3,38,513.0
+2025-11-06,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,11,0,0,Clear,38.0,37.7,37,499.5
+2025-11-07,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,11,0,0,Clear,37.0,38.4,47,634.5
+2025-11-08,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,11,1,0,Rainy,47.0,40.4,44,594.0
+2025-11-09,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,11,1,0,Clear,44.0,40.9,45,607.5
+2025-11-10,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,11,0,0,Rainy,45.0,40.6,42,567.0
+2025-11-11,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,11,0,0,Clear,42.0,40.7,35,472.5
+2025-11-12,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,11,0,0,Clear,35.0,41.1,36,486.0
+2025-11-13,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,11,0,0,Clear,36.0,40.9,33,445.5
+2025-11-14,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,11,0,0,Clear,33.0,40.3,43,580.5
+2025-11-15,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,11,1,0,Clear,43.0,39.7,46,621.0
+2025-11-16,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,11,1,0,Clear,46.0,40.0,47,634.5
+2025-11-17,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,11,0,0,Rainy,47.0,40.3,46,621.0
+2025-11-18,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,11,0,0,Clear,46.0,40.9,40,540.0
+2025-11-19,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,11,0,0,Clear,40.0,41.6,45,607.5
+2025-11-20,3,12,Crispy Chicken Sandwich,Main Course,13.5,11.47,3,11,0,1,Clear,45.0,42.9,43,493.21
+2025-11-21,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,11,0,0,Clear,43.0,44.3,43,580.5
+2025-11-22,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,11,1,0,Rainy,43.0,44.3,46,621.0
+2025-11-23,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,11,1,0,Clear,46.0,44.3,41,553.5
+2025-11-24,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,11,0,0,Cold,41.0,43.4,47,634.5
+2025-11-25,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,11,0,0,Clear,47.0,43.6,46,621.0
+2025-11-26,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,11,0,0,Clear,46.0,44.4,39,526.5
+2025-11-27,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,11,0,0,Clear,39.0,43.6,46,621.0
+2025-11-28,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,11,0,0,Clear,46.0,44.0,54,729.0
+2025-11-29,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,11,1,0,Clear,54.0,45.6,49,661.5
+2025-11-30,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,11,1,0,Clear,49.0,46.0,47,634.5
+2025-12-01,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,12,0,0,Clear,47.0,46.9,42,567.0
+2025-12-02,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,12,0,0,Clear,42.0,46.1,43,580.5
+2025-12-03,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,12,0,0,Clear,43.0,45.7,43,580.5
+2025-12-04,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,12,0,0,Clear,43.0,46.3,37,499.5
+2025-12-05,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,12,0,0,Rainy,37.0,45.0,47,634.5
+2025-12-06,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,12,1,0,Clear,47.0,44.0,47,634.5
+2025-12-07,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,12,1,0,Clear,47.0,43.7,47,634.5
+2025-12-08,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,12,0,0,Extreme,47.0,43.7,42,567.0
+2025-12-09,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,12,0,0,Clear,42.0,43.7,47,634.5
+2025-12-10,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,12,0,0,Clear,47.0,44.3,46,621.0
+2025-12-11,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,12,0,0,Clear,46.0,44.7,44,594.0
+2025-12-12,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,12,0,0,Clear,44.0,45.7,49,661.5
+2025-12-13,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,12,1,0,Rainy,49.0,46.0,57,769.5
+2025-12-14,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,12,1,0,Rainy,57.0,47.4,59,796.5
+2025-12-15,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,12,0,0,Clear,59.0,49.1,40,540.0
+2025-12-16,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,12,0,0,Clear,40.0,48.9,45,607.5
+2025-12-17,3,12,Crispy Chicken Sandwich,Main Course,13.5,11.47,2,12,0,1,Clear,45.0,48.6,49,562.03
+2025-12-18,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,12,0,0,Clear,49.0,49.0,42,567.0
+2025-12-19,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,12,0,0,Rainy,42.0,48.7,46,621.0
+2025-12-20,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,12,1,0,Clear,46.0,48.3,53,715.5
+2025-12-21,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,12,1,0,Clear,53.0,47.7,55,742.5
+2025-12-22,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,12,0,0,Clear,55.0,47.1,44,594.0
+2025-12-23,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,12,0,0,Clear,44.0,47.7,39,526.5
+2025-12-24,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,2,12,0,0,Clear,39.0,46.9,58,783.0
+2025-12-25,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,3,12,0,0,Clear,58.0,48.1,58,783.0
+2025-12-26,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,4,12,0,0,Clear,58.0,50.4,57,769.5
+2025-12-27,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,5,12,1,0,Clear,57.0,52.0,58,783.0
+2025-12-28,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,6,12,1,0,Rainy,58.0,52.7,55,742.5
+2025-12-29,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,0,12,0,0,Clear,55.0,52.7,46,621.0
+2025-12-30,3,12,Crispy Chicken Sandwich,Main Course,13.5,13.5,1,12,0,0,Rainy,46.0,53.0,43,580.5
+2025-09-13,3,13,Truffle Fries,Starter,7.0,7.0,5,9,1,0,Clear,52.0,48.4,61,427.0
+2025-09-14,3,13,Truffle Fries,Starter,7.0,7.0,6,9,1,0,Clear,61.0,49.7,56,392.0
+2025-09-15,3,13,Truffle Fries,Starter,7.0,7.0,0,9,0,0,Clear,56.0,50.1,43,301.0
+2025-09-16,3,13,Truffle Fries,Starter,7.0,7.0,1,9,0,0,Clear,43.0,50.0,38,266.0
+2025-09-17,3,13,Truffle Fries,Starter,7.0,7.0,2,9,0,0,Clear,38.0,48.7,40,280.0
+2025-09-18,3,13,Truffle Fries,Starter,7.0,5.95,3,9,0,1,Cold,40.0,47.7,46,273.7
+2025-09-19,3,13,Truffle Fries,Starter,7.0,7.0,4,9,0,0,Clear,46.0,48.0,50,350.0
+2025-09-20,3,13,Truffle Fries,Starter,7.0,7.0,5,9,1,0,Clear,50.0,47.7,56,392.0
+2025-09-21,3,13,Truffle Fries,Starter,7.0,7.0,6,9,1,0,Clear,56.0,47.0,46,322.0
+2025-09-22,3,13,Truffle Fries,Starter,7.0,7.0,0,9,0,0,Clear,46.0,45.6,42,294.0
+2025-09-23,3,13,Truffle Fries,Starter,7.0,7.0,1,9,0,0,Clear,42.0,45.4,42,294.0
+2025-09-24,3,13,Truffle Fries,Starter,7.0,5.95,2,9,0,1,Rainy,42.0,46.0,47,279.65
+2025-09-25,3,13,Truffle Fries,Starter,7.0,7.0,3,9,0,0,Clear,47.0,47.0,47,329.0
+2025-09-26,3,13,Truffle Fries,Starter,7.0,7.0,4,9,0,0,Cold,47.0,47.1,43,301.0
+2025-09-27,3,13,Truffle Fries,Starter,7.0,7.0,5,9,1,0,Clear,43.0,46.1,44,308.0
+2025-09-28,3,13,Truffle Fries,Starter,7.0,7.0,6,9,1,0,Rainy,44.0,44.4,51,357.0
+2025-09-29,3,13,Truffle Fries,Starter,7.0,7.0,0,9,0,0,Rainy,51.0,45.1,43,301.0
+2025-09-30,3,13,Truffle Fries,Starter,7.0,7.0,1,9,0,0,Rainy,43.0,45.3,43,301.0
+2025-10-01,3,13,Truffle Fries,Starter,7.0,7.0,2,10,0,0,Clear,43.0,45.4,39,273.0
+2025-10-02,3,13,Truffle Fries,Starter,7.0,5.95,3,10,0,1,Extreme,39.0,44.3,36,214.2
+2025-10-03,3,13,Truffle Fries,Starter,7.0,7.0,4,10,0,0,Clear,36.0,42.7,46,322.0
+2025-10-04,3,13,Truffle Fries,Starter,7.0,7.0,5,10,1,0,Clear,46.0,43.1,45,315.0
+2025-10-05,3,13,Truffle Fries,Starter,7.0,7.0,6,10,1,0,Clear,45.0,43.3,51,357.0
+2025-10-06,3,13,Truffle Fries,Starter,7.0,7.0,0,10,0,0,Rainy,51.0,43.3,42,294.0
+2025-10-07,3,13,Truffle Fries,Starter,7.0,7.0,1,10,0,0,Clear,42.0,43.1,42,294.0
+2025-10-08,3,13,Truffle Fries,Starter,7.0,5.95,2,10,0,1,Clear,42.0,43.0,45,267.75
+2025-10-09,3,13,Truffle Fries,Starter,7.0,7.0,3,10,0,0,Rainy,45.0,43.9,51,357.0
+2025-10-10,3,13,Truffle Fries,Starter,7.0,7.0,4,10,0,0,Rainy,51.0,46.0,54,378.0
+2025-10-11,3,13,Truffle Fries,Starter,7.0,7.0,5,10,1,0,Clear,54.0,47.1,48,336.0
+2025-10-12,3,13,Truffle Fries,Starter,7.0,7.0,6,10,1,0,Clear,48.0,47.6,53,371.0
+2025-10-13,3,13,Truffle Fries,Starter,7.0,7.0,0,10,0,0,Clear,53.0,47.9,46,322.0
+2025-10-14,3,13,Truffle Fries,Starter,7.0,7.0,1,10,0,0,Rainy,46.0,48.4,44,308.0
+2025-10-15,3,13,Truffle Fries,Starter,7.0,7.0,2,10,0,0,Clear,44.0,48.7,43,301.0
+2025-10-16,3,13,Truffle Fries,Starter,7.0,7.0,3,10,0,0,Clear,43.0,48.4,41,287.0
+2025-10-17,3,13,Truffle Fries,Starter,7.0,5.95,4,10,0,1,Cold,41.0,47.0,48,285.6
+2025-10-18,3,13,Truffle Fries,Starter,7.0,7.0,5,10,1,0,Rainy,48.0,46.1,48,336.0
+2025-10-19,3,13,Truffle Fries,Starter,7.0,7.0,6,10,1,0,Clear,48.0,46.1,48,336.0
+2025-10-20,3,13,Truffle Fries,Starter,7.0,7.0,0,10,0,0,Clear,48.0,45.4,38,266.0
+2025-10-21,3,13,Truffle Fries,Starter,7.0,7.0,1,10,0,0,Clear,38.0,44.3,36,252.0
+2025-10-22,3,13,Truffle Fries,Starter,7.0,7.0,2,10,0,0,Clear,36.0,43.1,39,273.0
+2025-10-23,3,13,Truffle Fries,Starter,7.0,7.0,3,10,0,0,Clear,39.0,42.6,43,301.0
+2025-10-24,3,13,Truffle Fries,Starter,7.0,5.95,4,10,0,1,Clear,43.0,42.9,45,267.75
+2025-10-25,3,13,Truffle Fries,Starter,7.0,7.0,5,10,1,0,Clear,45.0,42.4,53,371.0
+2025-10-26,3,13,Truffle Fries,Starter,7.0,7.0,6,10,1,0,Clear,53.0,43.1,54,378.0
+2025-10-27,3,13,Truffle Fries,Starter,7.0,5.95,0,10,0,1,Clear,54.0,44.0,46,273.7
+2025-10-28,3,13,Truffle Fries,Starter,7.0,7.0,1,10,0,0,Rainy,46.0,45.1,46,322.0
+2025-10-29,3,13,Truffle Fries,Starter,7.0,7.0,2,10,0,0,Clear,46.0,46.6,41,287.0
+2025-10-30,3,13,Truffle Fries,Starter,7.0,5.95,3,10,0,1,Rainy,41.0,46.9,48,285.6
+2025-10-31,3,13,Truffle Fries,Starter,7.0,7.0,4,10,0,0,Cold,48.0,47.6,42,294.0
+2025-11-01,3,13,Truffle Fries,Starter,7.0,7.0,5,11,1,0,Clear,42.0,47.1,55,385.0
+2025-11-02,3,13,Truffle Fries,Starter,7.0,7.0,6,11,1,0,Rainy,55.0,47.4,63,441.0
+2025-11-03,3,13,Truffle Fries,Starter,7.0,7.0,0,11,0,0,Clear,63.0,48.7,53,371.0
+2025-11-04,3,13,Truffle Fries,Starter,7.0,7.0,1,11,0,0,Clear,53.0,49.7,50,350.0
+2025-11-05,3,13,Truffle Fries,Starter,7.0,7.0,2,11,0,0,Clear,50.0,50.3,49,343.0
+2025-11-06,3,13,Truffle Fries,Starter,7.0,7.0,3,11,0,0,Clear,49.0,51.4,44,308.0
+2025-11-07,3,13,Truffle Fries,Starter,7.0,7.0,4,11,0,0,Clear,44.0,50.9,61,427.0
+2025-11-08,3,13,Truffle Fries,Starter,7.0,7.0,5,11,1,0,Cold,61.0,53.6,59,413.0
+2025-11-09,3,13,Truffle Fries,Starter,7.0,7.0,6,11,1,0,Cold,59.0,54.1,53,371.0
+2025-11-10,3,13,Truffle Fries,Starter,7.0,7.0,0,11,0,0,Rainy,53.0,52.7,52,364.0
+2025-11-11,3,13,Truffle Fries,Starter,7.0,7.0,1,11,0,0,Clear,52.0,52.6,45,315.0
+2025-11-12,3,13,Truffle Fries,Starter,7.0,7.0,2,11,0,0,Rainy,45.0,51.9,48,336.0
+2025-11-13,3,13,Truffle Fries,Starter,7.0,7.0,3,11,0,0,Cold,48.0,51.7,42,294.0
+2025-11-14,3,13,Truffle Fries,Starter,7.0,7.0,4,11,0,0,Clear,42.0,51.4,50,350.0
+2025-11-15,3,13,Truffle Fries,Starter,7.0,7.0,5,11,1,0,Clear,50.0,49.9,54,378.0
+2025-11-16,3,13,Truffle Fries,Starter,7.0,7.0,6,11,1,0,Clear,54.0,49.1,61,427.0
+2025-11-17,3,13,Truffle Fries,Starter,7.0,7.0,0,11,0,0,Clear,61.0,50.3,47,329.0
+2025-11-18,3,13,Truffle Fries,Starter,7.0,5.95,1,11,0,1,Clear,47.0,49.6,45,267.75
+2025-11-19,3,13,Truffle Fries,Starter,7.0,7.0,2,11,0,0,Clear,45.0,49.6,41,287.0
+2025-11-20,3,13,Truffle Fries,Starter,7.0,7.0,3,11,0,0,Clear,41.0,48.6,48,336.0
+2025-11-21,3,13,Truffle Fries,Starter,7.0,7.0,4,11,0,0,Clear,48.0,49.4,55,385.0
+2025-11-22,3,13,Truffle Fries,Starter,7.0,7.0,5,11,1,0,Clear,55.0,50.1,61,427.0
+2025-11-23,3,13,Truffle Fries,Starter,7.0,7.0,6,11,1,0,Clear,61.0,51.1,58,406.0
+2025-11-24,3,13,Truffle Fries,Starter,7.0,7.0,0,11,0,0,Clear,58.0,50.7,49,343.0
+2025-11-25,3,13,Truffle Fries,Starter,7.0,7.0,1,11,0,0,Clear,49.0,51.0,46,322.0
+2025-11-26,3,13,Truffle Fries,Starter,7.0,7.0,2,11,0,0,Rainy,46.0,51.1,44,308.0
+2025-11-27,3,13,Truffle Fries,Starter,7.0,7.0,3,11,0,0,Clear,44.0,51.6,50,350.0
+2025-11-28,3,13,Truffle Fries,Starter,7.0,7.0,4,11,0,0,Clear,50.0,51.9,64,448.0
+2025-11-29,3,13,Truffle Fries,Starter,7.0,7.0,5,11,1,0,Clear,64.0,53.1,59,413.0
+2025-11-30,3,13,Truffle Fries,Starter,7.0,7.0,6,11,1,0,Clear,59.0,52.9,62,434.0
+2025-12-01,3,13,Truffle Fries,Starter,7.0,7.0,0,12,0,0,Cold,62.0,53.4,53,371.0
+2025-12-02,3,13,Truffle Fries,Starter,7.0,7.0,1,12,0,0,Clear,53.0,54.0,47,329.0
+2025-12-03,3,13,Truffle Fries,Starter,7.0,7.0,2,12,0,0,Clear,47.0,54.1,54,378.0
+2025-12-04,3,13,Truffle Fries,Starter,7.0,5.95,3,12,0,1,Clear,54.0,55.6,59,351.05
+2025-12-05,3,13,Truffle Fries,Starter,7.0,7.0,4,12,0,0,Rainy,59.0,56.9,69,483.0
+2025-12-06,3,13,Truffle Fries,Starter,7.0,7.0,5,12,1,0,Clear,69.0,57.6,71,497.0
+2025-12-07,3,13,Truffle Fries,Starter,7.0,7.0,6,12,1,0,Rainy,71.0,59.3,68,476.0
+2025-12-08,3,13,Truffle Fries,Starter,7.0,7.0,0,12,0,0,Rainy,68.0,60.1,58,406.0
+2025-12-09,3,13,Truffle Fries,Starter,7.0,7.0,1,12,0,0,Clear,58.0,60.9,53,371.0
+2025-12-10,3,13,Truffle Fries,Starter,7.0,7.0,2,12,0,0,Clear,53.0,61.7,44,308.0
+2025-12-11,3,13,Truffle Fries,Starter,7.0,7.0,3,12,0,0,Clear,44.0,60.3,48,336.0
+2025-12-12,3,13,Truffle Fries,Starter,7.0,7.0,4,12,0,0,Clear,48.0,58.7,60,420.0
+2025-12-13,3,13,Truffle Fries,Starter,7.0,7.0,5,12,1,0,Rainy,60.0,57.4,53,371.0
+2025-12-14,3,13,Truffle Fries,Starter,7.0,7.0,6,12,1,0,Clear,53.0,54.9,59,413.0
+2025-12-15,3,13,Truffle Fries,Starter,7.0,7.0,0,12,0,0,Clear,59.0,53.6,53,371.0
+2025-12-16,3,13,Truffle Fries,Starter,7.0,7.0,1,12,0,0,Clear,53.0,52.9,45,315.0
+2025-12-17,3,13,Truffle Fries,Starter,7.0,7.0,2,12,0,0,Rainy,45.0,51.7,48,336.0
+2025-12-18,3,13,Truffle Fries,Starter,7.0,7.0,3,12,0,0,Clear,48.0,52.3,50,350.0
+2025-12-19,3,13,Truffle Fries,Starter,7.0,7.0,4,12,0,0,Clear,50.0,52.6,54,378.0
+2025-12-20,3,13,Truffle Fries,Starter,7.0,7.0,5,12,1,0,Rainy,54.0,51.7,60,420.0
+2025-12-21,3,13,Truffle Fries,Starter,7.0,7.0,6,12,1,0,Clear,60.0,52.7,66,462.0
+2025-12-22,3,13,Truffle Fries,Starter,7.0,7.0,0,12,0,0,Clear,66.0,53.7,58,406.0
+2025-12-23,3,13,Truffle Fries,Starter,7.0,7.0,1,12,0,0,Clear,58.0,54.4,51,357.0
+2025-12-24,3,13,Truffle Fries,Starter,7.0,7.0,2,12,0,0,Clear,51.0,55.3,58,406.0
+2025-12-25,3,13,Truffle Fries,Starter,7.0,7.0,3,12,0,0,Clear,58.0,56.7,67,469.0
+2025-12-26,3,13,Truffle Fries,Starter,7.0,7.0,4,12,0,0,Clear,67.0,59.1,62,434.0
+2025-12-27,3,13,Truffle Fries,Starter,7.0,7.0,5,12,1,0,Rainy,62.0,60.3,68,476.0
+2025-12-28,3,13,Truffle Fries,Starter,7.0,7.0,6,12,1,0,Rainy,68.0,61.4,68,476.0
+2025-12-29,3,13,Truffle Fries,Starter,7.0,7.0,0,12,0,0,Clear,68.0,61.7,54,378.0
+2025-12-30,3,13,Truffle Fries,Starter,7.0,7.0,1,12,0,0,Rainy,54.0,61.1,53,371.0
+2025-09-13,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,9,1,0,Rainy,28.0,27.1,29,348.0
+2025-09-14,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,9,1,0,Clear,29.0,26.4,31,372.0
+2025-09-15,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,9,0,0,Clear,31.0,26.7,25,300.0
+2025-09-16,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,1,9,0,0,Cold,25.0,26.0,23,276.0
+2025-09-17,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,10.2,2,9,0,1,Clear,23.0,25.7,23,234.6
+2025-09-18,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,10.2,3,9,0,1,Cold,23.0,25.7,30,306.0
+2025-09-19,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,9,0,0,Rainy,30.0,27.0,33,396.0
+2025-09-20,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,9,1,0,Rainy,33.0,27.7,32,384.0
+2025-09-21,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,9,1,0,Cold,32.0,28.1,36,432.0
+2025-09-22,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,9,0,0,Clear,36.0,28.9,30,360.0
+2025-09-23,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,1,9,0,0,Clear,30.0,29.6,29,348.0
+2025-09-24,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,2,9,0,0,Clear,29.0,30.4,22,264.0
+2025-09-25,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,3,9,0,0,Clear,22.0,30.3,28,336.0
+2025-09-26,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,9,0,0,Cold,28.0,30.0,34,408.0
+2025-09-27,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,9,1,0,Clear,34.0,30.1,38,456.0
+2025-09-28,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,9,1,0,Clear,38.0,31.0,28,336.0
+2025-09-29,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,9,0,0,Clear,28.0,29.9,25,300.0
+2025-09-30,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,1,9,0,0,Clear,25.0,29.1,26,312.0
+2025-10-01,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,2,10,0,0,Rainy,26.0,28.7,25,300.0
+2025-10-02,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,3,10,0,0,Clear,25.0,29.1,26,312.0
+2025-10-03,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,10,0,0,Clear,26.0,28.9,27,324.0
+2025-10-04,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,10,1,0,Rainy,27.0,27.9,32,384.0
+2025-10-05,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,10,1,0,Clear,32.0,27.0,31,372.0
+2025-10-06,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,10,0,0,Clear,31.0,27.4,24,288.0
+2025-10-07,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,1,10,0,0,Clear,24.0,27.3,23,276.0
+2025-10-08,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,2,10,0,0,Clear,23.0,26.9,27,324.0
+2025-10-09,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,3,10,0,0,Clear,27.0,27.1,32,384.0
+2025-10-10,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,10,0,0,Clear,32.0,28.0,28,336.0
+2025-10-11,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,10,1,0,Clear,28.0,28.1,32,384.0
+2025-10-12,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,10,1,0,Clear,32.0,28.1,32,384.0
+2025-10-13,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,10,0,0,Clear,32.0,28.3,25,300.0
+2025-10-14,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,1,10,0,0,Cold,25.0,28.4,26,312.0
+2025-10-15,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,2,10,0,0,Clear,26.0,28.9,24,288.0
+2025-10-16,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,3,10,0,0,Rainy,24.0,28.4,27,324.0
+2025-10-17,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,10,0,0,Clear,27.0,27.7,30,360.0
+2025-10-18,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,10,1,0,Clear,30.0,28.0,36,432.0
+2025-10-19,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,10,1,0,Rainy,36.0,28.6,31,372.0
+2025-10-20,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,10,0,0,Rainy,31.0,28.4,29,348.0
+2025-10-21,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,10.2,1,10,0,1,Clear,29.0,29.0,33,336.6
+2025-10-22,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,2,10,0,0,Clear,33.0,30.0,28,336.0
+2025-10-23,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,3,10,0,0,Clear,28.0,30.6,24,288.0
+2025-10-24,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,10,0,0,Clear,24.0,30.1,28,336.0
+2025-10-25,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,10,1,0,Clear,28.0,29.9,33,396.0
+2025-10-26,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,10,1,0,Clear,33.0,29.4,32,384.0
+2025-10-27,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,10,0,0,Clear,32.0,29.6,22,264.0
+2025-10-28,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,1,10,0,0,Clear,22.0,28.6,25,300.0
+2025-10-29,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,10.2,2,10,0,1,Clear,25.0,27.4,30,306.0
+2025-10-30,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,3,10,0,0,Rainy,30.0,27.7,27,324.0
+2025-10-31,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,10,0,0,Clear,27.0,28.1,27,324.0
+2025-11-01,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,11,1,0,Clear,27.0,28.0,36,432.0
+2025-11-02,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,11,1,0,Clear,36.0,28.4,39,468.0
+2025-11-03,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,11,0,0,Clear,39.0,29.4,33,396.0
+2025-11-04,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,1,11,0,0,Clear,33.0,31.0,27,324.0
+2025-11-05,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,10.2,2,11,0,1,Clear,27.0,31.3,31,316.2
+2025-11-06,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,10.2,3,11,0,1,Clear,31.0,31.4,32,326.4
+2025-11-07,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,11,0,0,Clear,32.0,32.1,32,384.0
+2025-11-08,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,11,1,0,Clear,32.0,32.9,32,384.0
+2025-11-09,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,11,1,0,Rainy,32.0,32.3,33,396.0
+2025-11-10,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,11,0,0,Clear,33.0,31.4,28,336.0
+2025-11-11,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,1,11,0,0,Clear,28.0,30.7,31,372.0
+2025-11-12,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,2,11,0,0,Clear,31.0,31.3,29,348.0
+2025-11-13,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,3,11,0,0,Clear,29.0,31.0,29,348.0
+2025-11-14,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,11,0,0,Clear,29.0,30.6,29,348.0
+2025-11-15,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,11,1,0,Clear,29.0,30.1,30,360.0
+2025-11-16,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,11,1,0,Clear,30.0,29.9,31,372.0
+2025-11-17,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,11,0,0,Rainy,31.0,29.6,27,324.0
+2025-11-18,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,1,11,0,0,Clear,27.0,29.4,26,312.0
+2025-11-19,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,2,11,0,0,Extreme,26.0,28.7,23,276.0
+2025-11-20,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,3,11,0,0,Clear,23.0,27.9,28,336.0
+2025-11-21,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,11,0,0,Clear,28.0,27.7,32,384.0
+2025-11-22,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,11,1,0,Extreme,32.0,28.1,29,348.0
+2025-11-23,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,11,1,0,Rainy,29.0,28.0,34,408.0
+2025-11-24,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,11,0,0,Clear,34.0,28.4,26,312.0
+2025-11-25,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,1,11,0,0,Clear,26.0,28.3,24,288.0
+2025-11-26,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,2,11,0,0,Clear,24.0,28.0,25,300.0
+2025-11-27,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,3,11,0,0,Rainy,25.0,28.3,28,336.0
+2025-11-28,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,11,0,0,Cold,28.0,28.3,38,456.0
+2025-11-29,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,11,1,0,Clear,38.0,29.1,38,456.0
+2025-11-30,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,11,1,0,Clear,38.0,30.4,36,432.0
+2025-12-01,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,12,0,0,Clear,36.0,30.7,31,372.0
+2025-12-02,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,1,12,0,0,Cold,31.0,31.4,32,384.0
+2025-12-03,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,2,12,0,0,Cold,32.0,32.6,31,372.0
+2025-12-04,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,3,12,0,0,Extreme,31.0,33.4,27,324.0
+2025-12-05,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,10.2,4,12,0,1,Clear,27.0,33.3,37,377.4
+2025-12-06,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,12,1,0,Clear,37.0,33.1,37,444.0
+2025-12-07,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,12,1,0,Cold,37.0,33.0,37,444.0
+2025-12-08,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,10.2,0,12,0,1,Extreme,37.0,33.1,33,336.6
+2025-12-09,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,1,12,0,0,Rainy,33.0,33.4,30,360.0
+2025-12-10,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,10.2,2,12,0,1,Clear,30.0,33.1,29,295.8
+2025-12-11,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,3,12,0,0,Clear,29.0,32.9,34,408.0
+2025-12-12,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,12,0,0,Clear,34.0,33.9,41,492.0
+2025-12-13,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,12,1,0,Clear,41.0,34.4,39,468.0
+2025-12-14,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,12,1,0,Clear,39.0,34.7,41,492.0
+2025-12-15,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,12,0,0,Clear,41.0,35.3,36,432.0
+2025-12-16,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,10.2,1,12,0,1,Clear,36.0,35.7,34,346.8
+2025-12-17,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,2,12,0,0,Clear,34.0,36.3,32,384.0
+2025-12-18,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,3,12,0,0,Clear,32.0,36.7,30,360.0
+2025-12-19,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,12,0,0,Clear,30.0,36.1,39,468.0
+2025-12-20,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,12,1,0,Clear,39.0,35.9,34,408.0
+2025-12-21,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,12,1,0,Clear,34.0,35.1,37,444.0
+2025-12-22,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,12,0,0,Clear,37.0,34.6,32,384.0
+2025-12-23,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,10.2,1,12,0,1,Clear,32.0,34.0,33,336.6
+2025-12-24,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,2,12,0,0,Clear,33.0,33.9,36,432.0
+2025-12-25,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,10.2,3,12,0,1,Clear,36.0,34.4,42,428.4
+2025-12-26,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,4,12,0,0,Clear,42.0,36.1,37,444.0
+2025-12-27,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,5,12,1,0,Clear,37.0,35.9,36,432.0
+2025-12-28,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,6,12,1,0,Clear,36.0,36.1,40,480.0
+2025-12-29,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,0,12,0,0,Cold,40.0,36.6,34,408.0
+2025-12-30,3,14,Caesar Salad with Grilled Chicken,Main Course,12.0,12.0,1,12,0,0,Clear,34.0,36.9,33,396.0
+2025-09-13,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,9,1,0,Clear,50.0,54.1,64,352.0
+2025-09-14,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,9,1,0,Clear,64.0,54.0,67,368.5
+2025-09-15,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,9,0,0,Clear,67.0,54.6,51,280.5
+2025-09-16,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,9,0,0,Clear,51.0,54.7,51,280.5
+2025-09-17,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,2,9,0,0,Clear,51.0,54.7,55,302.5
+2025-09-18,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,9,0,0,Cold,55.0,55.4,46,253.0
+2025-09-19,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,9,0,0,Clear,46.0,54.9,52,286.0
+2025-09-20,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,9,1,0,Extreme,52.0,55.1,55,302.5
+2025-09-21,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,9,1,0,Clear,55.0,53.9,59,324.5
+2025-09-22,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,9,0,0,Cold,59.0,52.7,50,275.0
+2025-09-23,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,9,0,0,Clear,50.0,52.6,49,269.5
+2025-09-24,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,2,9,0,0,Rainy,49.0,52.3,42,231.0
+2025-09-25,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,9,0,0,Clear,42.0,50.4,48,264.0
+2025-09-26,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,9,0,0,Clear,48.0,50.7,62,341.0
+2025-09-27,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,9,1,0,Clear,62.0,52.1,70,385.0
+2025-09-28,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,9,1,0,Clear,70.0,54.3,58,319.0
+2025-09-29,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,9,0,0,Clear,58.0,54.1,47,258.5
+2025-09-30,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,9,0,0,Extreme,47.0,53.7,43,236.5
+2025-10-01,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,2,10,0,0,Clear,43.0,52.9,52,286.0
+2025-10-02,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,10,0,0,Rainy,52.0,54.3,49,269.5
+2025-10-03,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,10,0,0,Clear,49.0,54.4,62,341.0
+2025-10-04,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,10,1,0,Rainy,62.0,54.4,64,352.0
+2025-10-05,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,10,1,0,Clear,64.0,53.6,62,341.0
+2025-10-06,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,10,0,0,Clear,62.0,54.1,59,324.5
+2025-10-07,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,10,0,0,Clear,59.0,55.9,55,302.5
+2025-10-08,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,2,10,0,0,Clear,55.0,57.6,55,302.5
+2025-10-09,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,10,0,0,Clear,55.0,58.0,57,313.5
+2025-10-10,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,10,0,0,Clear,57.0,59.1,53,291.5
+2025-10-11,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,10,1,0,Clear,53.0,57.9,51,280.5
+2025-10-12,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,10,1,0,Clear,51.0,56.0,61,335.5
+2025-10-13,3,15,Cold Brew Iced Coffee,Beverage,5.5,4.67,0,10,0,1,Rainy,61.0,55.9,52,242.84
+2025-10-14,3,15,Cold Brew Iced Coffee,Beverage,5.5,4.67,1,10,0,1,Clear,52.0,54.9,55,256.85
+2025-10-15,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,2,10,0,0,Clear,55.0,54.9,51,280.5
+2025-10-16,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,10,0,0,Clear,51.0,54.3,55,302.5
+2025-10-17,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,10,0,0,Clear,55.0,54.0,58,319.0
+2025-10-18,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,10,1,0,Clear,58.0,54.7,71,390.5
+2025-10-19,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,10,1,0,Rainy,71.0,57.6,67,368.5
+2025-10-20,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,10,0,0,Clear,67.0,58.4,55,302.5
+2025-10-21,3,15,Cold Brew Iced Coffee,Beverage,5.5,4.67,1,10,0,1,Rainy,55.0,58.9,58,270.86
+2025-10-22,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,2,10,0,0,Clear,58.0,59.3,49,269.5
+2025-10-23,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,10,0,0,Clear,49.0,59.0,57,313.5
+2025-10-24,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,10,0,0,Clear,57.0,59.3,63,346.5
+2025-10-25,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,10,1,0,Clear,63.0,60.0,62,341.0
+2025-10-26,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,10,1,0,Extreme,62.0,58.7,56,308.0
+2025-10-27,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,10,0,0,Clear,56.0,57.1,53,291.5
+2025-10-28,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,10,0,0,Clear,53.0,56.9,54,297.0
+2025-10-29,3,15,Cold Brew Iced Coffee,Beverage,5.5,4.67,2,10,0,1,Clear,54.0,56.3,53,247.51
+2025-10-30,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,10,0,0,Clear,53.0,56.9,55,302.5
+2025-10-31,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,10,0,0,Clear,55.0,56.6,58,319.0
+2025-11-01,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,11,1,0,Rainy,58.0,55.9,63,346.5
+2025-11-02,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,11,1,0,Clear,63.0,56.0,60,330.0
+2025-11-03,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,11,0,0,Cold,60.0,56.6,42,231.0
+2025-11-04,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,11,0,0,Clear,42.0,55.0,47,258.5
+2025-11-05,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,2,11,0,0,Clear,47.0,54.0,52,286.0
+2025-11-06,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,11,0,0,Rainy,52.0,53.9,54,297.0
+2025-11-07,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,11,0,0,Rainy,54.0,53.7,56,308.0
+2025-11-08,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,11,1,0,Clear,56.0,53.4,59,324.5
+2025-11-09,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,11,1,0,Clear,59.0,52.9,69,379.5
+2025-11-10,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,11,0,0,Clear,69.0,54.1,52,286.0
+2025-11-11,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,11,0,0,Clear,52.0,55.6,53,291.5
+2025-11-12,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,2,11,0,0,Clear,53.0,56.4,54,297.0
+2025-11-13,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,11,0,0,Clear,54.0,56.7,60,330.0
+2025-11-14,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,11,0,0,Clear,60.0,57.6,61,335.5
+2025-11-15,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,11,1,0,Clear,61.0,58.3,60,330.0
+2025-11-16,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,11,1,0,Cold,60.0,58.4,57,313.5
+2025-11-17,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,11,0,0,Clear,57.0,56.7,52,286.0
+2025-11-18,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,11,0,0,Clear,52.0,56.7,51,280.5
+2025-11-19,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,2,11,0,0,Clear,51.0,56.4,54,297.0
+2025-11-20,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,11,0,0,Clear,54.0,56.4,56,308.0
+2025-11-21,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,11,0,0,Clear,56.0,55.9,63,346.5
+2025-11-22,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,11,1,0,Clear,63.0,56.1,63,346.5
+2025-11-23,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,11,1,0,Clear,63.0,56.6,69,379.5
+2025-11-24,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,11,0,0,Clear,69.0,58.3,60,330.0
+2025-11-25,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,11,0,0,Clear,60.0,59.4,61,335.5
+2025-11-26,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,2,11,0,0,Clear,61.0,60.9,50,275.0
+2025-11-27,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,11,0,0,Clear,50.0,60.3,62,341.0
+2025-11-28,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,11,0,0,Clear,62.0,61.1,73,401.5
+2025-11-29,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,11,1,0,Clear,73.0,62.6,69,379.5
+2025-11-30,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,11,1,0,Clear,69.0,63.4,73,401.5
+2025-12-01,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,12,0,0,Clear,73.0,64.0,58,319.0
+2025-12-02,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,12,0,0,Rainy,58.0,63.7,50,275.0
+2025-12-03,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,2,12,0,0,Clear,50.0,62.1,59,324.5
+2025-12-04,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,12,0,0,Clear,59.0,63.4,64,352.0
+2025-12-05,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,12,0,0,Clear,64.0,63.7,69,379.5
+2025-12-06,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,12,1,0,Clear,69.0,63.1,82,451.0
+2025-12-07,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,12,1,0,Rainy,82.0,65.0,71,390.5
+2025-12-08,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,12,0,0,Clear,71.0,64.7,61,335.5
+2025-12-09,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,12,0,0,Clear,61.0,65.1,64,352.0
+2025-12-10,3,15,Cold Brew Iced Coffee,Beverage,5.5,4.67,2,12,0,1,Clear,64.0,67.1,77,359.59
+2025-12-11,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,12,0,0,Clear,77.0,69.7,66,363.0
+2025-12-12,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,12,0,0,Clear,66.0,70.0,67,368.5
+2025-12-13,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,12,1,0,Clear,67.0,69.7,69,379.5
+2025-12-14,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,12,1,0,Cold,69.0,67.9,65,357.5
+2025-12-15,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,12,0,0,Clear,65.0,67.0,63,346.5
+2025-12-16,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,12,0,0,Clear,63.0,67.3,65,357.5
+2025-12-17,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,2,12,0,0,Rainy,65.0,67.4,62,341.0
+2025-12-18,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,12,0,0,Clear,62.0,65.3,64,352.0
+2025-12-19,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,12,0,0,Clear,64.0,65.0,74,407.0
+2025-12-20,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,12,1,0,Clear,74.0,66.0,72,396.0
+2025-12-21,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,12,1,0,Clear,72.0,66.4,66,363.0
+2025-12-22,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,12,0,0,Clear,66.0,66.6,57,313.5
+2025-12-23,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,12,0,0,Rainy,57.0,65.7,56,308.0
+2025-12-24,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,2,12,0,0,Clear,56.0,64.4,75,412.5
+2025-12-25,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,3,12,0,0,Clear,75.0,66.3,77,423.5
+2025-12-26,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,4,12,0,0,Clear,77.0,68.1,77,423.5
+2025-12-27,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,5,12,1,0,Clear,77.0,68.6,74,407.0
+2025-12-28,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,6,12,1,0,Clear,74.0,68.9,69,379.5
+2025-12-29,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,0,12,0,0,Clear,69.0,69.3,66,363.0
+2025-12-30,3,15,Cold Brew Iced Coffee,Beverage,5.5,5.5,1,12,0,0,Rainy,66.0,70.6,52,286.0
+2025-09-13,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,9,1,0,Clear,35.0,39.6,44,682.0
+2025-09-14,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,9,1,0,Extreme,44.0,39.3,38,589.0
+2025-09-15,4,16,Pad Thai Noodles,Main Course,15.5,15.5,0,9,0,0,Clear,38.0,37.9,40,620.0
+2025-09-16,4,16,Pad Thai Noodles,Main Course,15.5,15.5,1,9,0,0,Rainy,40.0,38.6,38,589.0
+2025-09-17,4,16,Pad Thai Noodles,Main Course,15.5,15.5,2,9,0,0,Rainy,38.0,39.3,40,620.0
+2025-09-18,4,16,Pad Thai Noodles,Main Course,15.5,13.17,3,9,0,1,Clear,40.0,39.4,41,539.97
+2025-09-19,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,9,0,0,Clear,41.0,39.4,39,604.5
+2025-09-20,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,9,1,0,Clear,39.0,40.0,51,790.5
+2025-09-21,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,9,1,0,Clear,51.0,41.0,52,806.0
+2025-09-22,4,16,Pad Thai Noodles,Main Course,15.5,13.17,0,9,0,1,Rainy,52.0,43.0,39,513.63
+2025-09-23,4,16,Pad Thai Noodles,Main Course,15.5,15.5,1,9,0,0,Cold,39.0,42.9,37,573.5
+2025-09-24,4,16,Pad Thai Noodles,Main Course,15.5,15.5,2,9,0,0,Clear,37.0,42.7,39,604.5
+2025-09-25,4,16,Pad Thai Noodles,Main Course,15.5,15.5,3,9,0,0,Clear,39.0,42.6,33,511.5
+2025-09-26,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,9,0,0,Rainy,33.0,41.4,36,558.0
+2025-09-27,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,9,1,0,Clear,36.0,41.0,45,697.5
+2025-09-28,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,9,1,0,Rainy,45.0,40.1,53,821.5
+2025-09-29,4,16,Pad Thai Noodles,Main Course,15.5,15.5,0,9,0,0,Clear,53.0,40.3,43,666.5
+2025-09-30,4,16,Pad Thai Noodles,Main Course,15.5,15.5,1,9,0,0,Clear,43.0,40.9,38,589.0
+2025-10-01,4,16,Pad Thai Noodles,Main Course,15.5,13.17,2,10,0,1,Clear,38.0,41.0,43,566.31
+2025-10-02,4,16,Pad Thai Noodles,Main Course,15.5,15.5,3,10,0,0,Clear,43.0,41.6,34,527.0
+2025-10-03,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,10,0,0,Rainy,34.0,41.7,49,759.5
+2025-10-04,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,10,1,0,Clear,49.0,43.6,47,728.5
+2025-10-05,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,10,1,0,Clear,47.0,43.9,47,728.5
+2025-10-06,4,16,Pad Thai Noodles,Main Course,15.5,15.5,0,10,0,0,Clear,47.0,43.0,35,542.5
+2025-10-07,4,16,Pad Thai Noodles,Main Course,15.5,15.5,1,10,0,0,Clear,35.0,41.9,35,542.5
+2025-10-08,4,16,Pad Thai Noodles,Main Course,15.5,15.5,2,10,0,0,Clear,35.0,41.4,39,604.5
+2025-10-09,4,16,Pad Thai Noodles,Main Course,15.5,15.5,3,10,0,0,Clear,39.0,40.9,37,573.5
+2025-10-10,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,10,0,0,Cold,37.0,41.3,47,728.5
+2025-10-11,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,10,1,0,Clear,47.0,41.0,57,883.5
+2025-10-12,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,10,1,0,Cold,57.0,42.4,46,713.0
+2025-10-13,4,16,Pad Thai Noodles,Main Course,15.5,15.5,0,10,0,0,Clear,46.0,42.3,39,604.5
+2025-10-14,4,16,Pad Thai Noodles,Main Course,15.5,13.17,1,10,0,1,Cold,39.0,42.9,41,539.97
+2025-10-15,4,16,Pad Thai Noodles,Main Course,15.5,15.5,2,10,0,0,Clear,41.0,43.7,40,620.0
+2025-10-16,4,16,Pad Thai Noodles,Main Course,15.5,15.5,3,10,0,0,Clear,40.0,43.9,45,697.5
+2025-10-17,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,10,0,0,Clear,45.0,45.0,43,666.5
+2025-10-18,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,10,1,0,Clear,43.0,44.4,46,713.0
+2025-10-19,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,10,1,0,Cold,46.0,42.9,51,790.5
+2025-10-20,4,16,Pad Thai Noodles,Main Course,15.5,13.17,0,10,0,1,Clear,51.0,43.6,46,605.82
+2025-10-21,4,16,Pad Thai Noodles,Main Course,15.5,15.5,1,10,0,0,Clear,46.0,44.6,42,651.0
+2025-10-22,4,16,Pad Thai Noodles,Main Course,15.5,15.5,2,10,0,0,Cold,42.0,44.7,41,635.5
+2025-10-23,4,16,Pad Thai Noodles,Main Course,15.5,15.5,3,10,0,0,Clear,41.0,44.9,45,697.5
+2025-10-24,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,10,0,0,Clear,45.0,44.9,44,682.0
+2025-10-25,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,10,1,0,Clear,44.0,45.0,50,775.0
+2025-10-26,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,10,1,0,Clear,50.0,45.6,54,837.0
+2025-10-27,4,16,Pad Thai Noodles,Main Course,15.5,13.17,0,10,0,1,Clear,54.0,46.0,39,513.63
+2025-10-28,4,16,Pad Thai Noodles,Main Course,15.5,13.17,1,10,0,1,Clear,39.0,45.0,50,658.5
+2025-10-29,4,16,Pad Thai Noodles,Main Course,15.5,13.17,2,10,0,1,Clear,50.0,46.1,43,566.31
+2025-10-30,4,16,Pad Thai Noodles,Main Course,15.5,15.5,3,10,0,0,Clear,43.0,46.4,39,604.5
+2025-10-31,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,10,0,0,Cold,39.0,45.6,47,728.5
+2025-11-01,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,11,1,0,Clear,47.0,46.0,53,821.5
+2025-11-02,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,11,1,0,Clear,53.0,46.4,51,790.5
+2025-11-03,4,16,Pad Thai Noodles,Main Course,15.5,15.5,0,11,0,0,Clear,51.0,46.0,45,697.5
+2025-11-04,4,16,Pad Thai Noodles,Main Course,15.5,15.5,1,11,0,0,Rainy,45.0,46.9,45,697.5
+2025-11-05,4,16,Pad Thai Noodles,Main Course,15.5,15.5,2,11,0,0,Rainy,45.0,46.1,37,573.5
+2025-11-06,4,16,Pad Thai Noodles,Main Course,15.5,15.5,3,11,0,0,Clear,37.0,45.3,33,511.5
+2025-11-07,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,11,0,0,Clear,33.0,44.4,37,573.5
+2025-11-08,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,11,1,0,Clear,37.0,43.0,45,697.5
+2025-11-09,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,11,1,0,Clear,45.0,41.9,46,713.0
+2025-11-10,4,16,Pad Thai Noodles,Main Course,15.5,15.5,0,11,0,0,Clear,46.0,41.1,41,635.5
+2025-11-11,4,16,Pad Thai Noodles,Main Course,15.5,15.5,1,11,0,0,Rainy,41.0,40.6,43,666.5
+2025-11-12,4,16,Pad Thai Noodles,Main Course,15.5,15.5,2,11,0,0,Clear,43.0,40.3,36,558.0
+2025-11-13,4,16,Pad Thai Noodles,Main Course,15.5,15.5,3,11,0,0,Clear,36.0,40.1,33,511.5
+2025-11-14,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,11,0,0,Rainy,33.0,40.1,42,651.0
+2025-11-15,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,11,1,0,Clear,42.0,40.9,45,697.5
+2025-11-16,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,11,1,0,Clear,45.0,40.9,48,744.0
+2025-11-17,4,16,Pad Thai Noodles,Main Course,15.5,15.5,0,11,0,0,Clear,48.0,41.1,41,635.5
+2025-11-18,4,16,Pad Thai Noodles,Main Course,15.5,15.5,1,11,0,0,Clear,41.0,41.1,38,589.0
+2025-11-19,4,16,Pad Thai Noodles,Main Course,15.5,15.5,2,11,0,0,Clear,38.0,40.4,29,449.5
+2025-11-20,4,16,Pad Thai Noodles,Main Course,15.5,15.5,3,11,0,0,Clear,29.0,39.4,38,589.0
+2025-11-21,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,11,0,0,Clear,38.0,40.1,46,713.0
+2025-11-22,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,11,1,0,Clear,46.0,40.7,52,806.0
+2025-11-23,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,11,1,0,Clear,52.0,41.7,54,837.0
+2025-11-24,4,16,Pad Thai Noodles,Main Course,15.5,15.5,0,11,0,0,Clear,54.0,42.6,35,542.5
+2025-11-25,4,16,Pad Thai Noodles,Main Course,15.5,15.5,1,11,0,0,Cold,35.0,41.7,39,604.5
+2025-11-26,4,16,Pad Thai Noodles,Main Course,15.5,15.5,2,11,0,0,Clear,39.0,41.9,42,651.0
+2025-11-27,4,16,Pad Thai Noodles,Main Course,15.5,13.17,3,11,0,1,Clear,42.0,43.7,41,539.97
+2025-11-28,4,16,Pad Thai Noodles,Main Course,15.5,13.17,4,11,0,1,Clear,41.0,44.1,63,829.71
+2025-11-29,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,11,1,0,Cold,63.0,46.6,62,961.0
+2025-11-30,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,11,1,0,Clear,62.0,48.0,54,837.0
+2025-12-01,4,16,Pad Thai Noodles,Main Course,15.5,13.17,0,12,0,1,Clear,54.0,48.0,53,698.01
+2025-12-02,4,16,Pad Thai Noodles,Main Course,15.5,15.5,1,12,0,0,Clear,53.0,50.6,43,666.5
+2025-12-03,4,16,Pad Thai Noodles,Main Course,15.5,13.17,2,12,0,1,Clear,43.0,51.1,50,658.5
+2025-12-04,4,16,Pad Thai Noodles,Main Course,15.5,15.5,3,12,0,0,Clear,50.0,52.3,40,620.0
+2025-12-05,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,12,0,0,Clear,40.0,52.1,47,728.5
+2025-12-06,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,12,1,0,Rainy,47.0,49.9,64,992.0
+2025-12-07,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,12,1,0,Cold,64.0,50.1,62,961.0
+2025-12-08,4,16,Pad Thai Noodles,Main Course,15.5,15.5,0,12,0,0,Rainy,62.0,51.3,54,837.0
+2025-12-09,4,16,Pad Thai Noodles,Main Course,15.5,15.5,1,12,0,0,Clear,54.0,51.4,57,883.5
+2025-12-10,4,16,Pad Thai Noodles,Main Course,15.5,15.5,2,12,0,0,Clear,57.0,53.4,54,837.0
+2025-12-11,4,16,Pad Thai Noodles,Main Course,15.5,15.5,3,12,0,0,Clear,54.0,54.0,53,821.5
+2025-12-12,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,12,0,0,Clear,53.0,55.9,58,899.0
+2025-12-13,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,12,1,0,Clear,58.0,57.4,57,883.5
+2025-12-14,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,12,1,0,Clear,57.0,56.4,62,961.0
+2025-12-15,4,16,Pad Thai Noodles,Main Course,15.5,15.5,0,12,0,0,Clear,62.0,56.4,48,744.0
+2025-12-16,4,16,Pad Thai Noodles,Main Course,15.5,15.5,1,12,0,0,Cold,48.0,55.6,44,682.0
+2025-12-17,4,16,Pad Thai Noodles,Main Course,15.5,15.5,2,12,0,0,Rainy,44.0,53.7,51,790.5
+2025-12-18,4,16,Pad Thai Noodles,Main Course,15.5,13.17,3,12,0,1,Clear,51.0,53.3,50,658.5
+2025-12-19,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,12,0,0,Clear,50.0,52.9,44,682.0
+2025-12-20,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,12,1,0,Clear,44.0,50.9,48,744.0
+2025-12-21,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,12,1,0,Rainy,48.0,49.6,47,728.5
+2025-12-22,4,16,Pad Thai Noodles,Main Course,15.5,15.5,0,12,0,0,Cold,47.0,47.4,48,744.0
+2025-12-23,4,16,Pad Thai Noodles,Main Course,15.5,13.17,1,12,0,1,Rainy,48.0,47.4,54,711.18
+2025-12-24,4,16,Pad Thai Noodles,Main Course,15.5,15.5,2,12,0,0,Clear,54.0,48.9,55,852.5
+2025-12-25,4,16,Pad Thai Noodles,Main Course,15.5,15.5,3,12,0,0,Clear,55.0,49.4,55,852.5
+2025-12-26,4,16,Pad Thai Noodles,Main Course,15.5,15.5,4,12,0,0,Rainy,55.0,50.1,57,883.5
+2025-12-27,4,16,Pad Thai Noodles,Main Course,15.5,15.5,5,12,1,0,Cold,57.0,52.0,71,1100.5
+2025-12-28,4,16,Pad Thai Noodles,Main Course,15.5,15.5,6,12,1,0,Rainy,71.0,55.3,66,1023.0
+2025-12-29,4,16,Pad Thai Noodles,Main Course,15.5,15.5,0,12,0,0,Clear,66.0,58.0,46,713.0
+2025-12-30,4,16,Pad Thai Noodles,Main Course,15.5,15.5,1,12,0,0,Clear,46.0,57.7,46,713.0
+2025-09-13,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,9,1,0,Clear,45.0,40.6,49,563.5
+2025-09-14,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,9,1,0,Clear,49.0,41.6,51,586.5
+2025-09-15,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,9,0,0,Extreme,51.0,41.9,41,471.5
+2025-09-16,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,9,0,0,Clear,41.0,41.9,36,414.0
+2025-09-17,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,9,0,0,Rainy,36.0,41.9,39,448.5
+2025-09-18,4,17,Egg Fried Rice,Main Course,11.5,11.5,3,9,0,0,Cold,39.0,42.4,39,448.5
+2025-09-19,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,9,0,0,Clear,39.0,42.9,44,506.0
+2025-09-20,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,9,1,0,Extreme,44.0,42.7,45,517.5
+2025-09-21,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,9,1,0,Cold,45.0,42.1,54,621.0
+2025-09-22,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,9,0,0,Clear,54.0,42.6,37,425.5
+2025-09-23,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,9,0,0,Clear,37.0,42.0,39,448.5
+2025-09-24,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,9,0,0,Clear,39.0,42.4,42,483.0
+2025-09-25,4,17,Egg Fried Rice,Main Course,11.5,9.78,3,9,0,1,Clear,42.0,42.9,46,449.88
+2025-09-26,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,9,0,0,Clear,46.0,43.9,45,517.5
+2025-09-27,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,9,1,0,Clear,45.0,44.0,50,575.0
+2025-09-28,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,9,1,0,Clear,50.0,44.7,50,575.0
+2025-09-29,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,9,0,0,Clear,50.0,44.1,42,483.0
+2025-09-30,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,9,0,0,Cold,42.0,44.9,39,448.5
+2025-10-01,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,10,0,0,Clear,39.0,44.9,41,471.5
+2025-10-02,4,17,Egg Fried Rice,Main Course,11.5,11.5,3,10,0,0,Rainy,41.0,44.7,47,540.5
+2025-10-03,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,10,0,0,Rainy,47.0,44.9,44,506.0
+2025-10-04,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,10,1,0,Clear,44.0,44.7,53,609.5
+2025-10-05,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,10,1,0,Rainy,53.0,45.1,49,563.5
+2025-10-06,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,10,0,0,Clear,49.0,45.0,46,529.0
+2025-10-07,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,10,0,0,Clear,46.0,45.6,35,402.5
+2025-10-08,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,10,0,0,Rainy,35.0,45.0,37,425.5
+2025-10-09,4,17,Egg Fried Rice,Main Course,11.5,11.5,3,10,0,0,Rainy,37.0,44.4,42,483.0
+2025-10-10,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,10,0,0,Clear,42.0,43.7,46,529.0
+2025-10-11,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,10,1,0,Clear,46.0,44.0,47,540.5
+2025-10-12,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,10,1,0,Clear,47.0,43.1,47,540.5
+2025-10-13,4,17,Egg Fried Rice,Main Course,11.5,9.78,0,10,0,1,Cold,47.0,42.9,49,479.22
+2025-10-14,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,10,0,0,Clear,49.0,43.3,41,471.5
+2025-10-15,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,10,0,0,Clear,41.0,44.1,41,471.5
+2025-10-16,4,17,Egg Fried Rice,Main Course,11.5,11.5,3,10,0,0,Cold,41.0,44.7,46,529.0
+2025-10-17,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,10,0,0,Rainy,46.0,45.3,49,563.5
+2025-10-18,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,10,1,0,Clear,49.0,45.7,56,644.0
+2025-10-19,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,10,1,0,Clear,56.0,47.0,50,575.0
+2025-10-20,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,10,0,0,Clear,50.0,47.4,49,563.5
+2025-10-21,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,10,0,0,Clear,49.0,47.4,47,540.5
+2025-10-22,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,10,0,0,Clear,47.0,48.3,46,529.0
+2025-10-23,4,17,Egg Fried Rice,Main Course,11.5,11.5,3,10,0,0,Clear,46.0,49.0,45,517.5
+2025-10-24,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,10,0,0,Clear,45.0,48.9,43,494.5
+2025-10-25,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,10,1,0,Cold,43.0,48.0,61,701.5
+2025-10-26,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,10,1,0,Clear,61.0,48.7,60,690.0
+2025-10-27,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,10,0,0,Rainy,60.0,50.1,50,575.0
+2025-10-28,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,10,0,0,Clear,50.0,50.3,44,506.0
+2025-10-29,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,10,0,0,Clear,44.0,49.9,33,379.5
+2025-10-30,4,17,Egg Fried Rice,Main Course,11.5,9.78,3,10,0,1,Clear,33.0,48.0,43,420.54
+2025-10-31,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,10,0,0,Cold,43.0,47.7,50,575.0
+2025-11-01,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,11,1,0,Clear,50.0,48.7,53,609.5
+2025-11-02,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,11,1,0,Clear,53.0,47.6,53,609.5
+2025-11-03,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,11,0,0,Clear,53.0,46.6,44,506.0
+2025-11-04,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,11,0,0,Cold,44.0,45.7,51,586.5
+2025-11-05,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,11,0,0,Cold,51.0,46.7,45,517.5
+2025-11-06,4,17,Egg Fried Rice,Main Course,11.5,11.5,3,11,0,0,Clear,45.0,48.4,43,494.5
+2025-11-07,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,11,0,0,Extreme,43.0,48.4,48,552.0
+2025-11-08,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,11,1,0,Clear,48.0,48.1,53,609.5
+2025-11-09,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,11,1,0,Clear,53.0,48.1,49,563.5
+2025-11-10,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,11,0,0,Clear,49.0,47.6,41,471.5
+2025-11-11,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,11,0,0,Clear,41.0,47.1,35,402.5
+2025-11-12,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,11,0,0,Rainy,35.0,44.9,38,437.0
+2025-11-13,4,17,Egg Fried Rice,Main Course,11.5,11.5,3,11,0,0,Clear,38.0,43.9,44,506.0
+2025-11-14,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,11,0,0,Clear,44.0,44.0,46,529.0
+2025-11-15,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,11,1,0,Clear,46.0,43.7,54,621.0
+2025-11-16,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,11,1,0,Rainy,54.0,43.9,50,575.0
+2025-11-17,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,11,0,0,Clear,50.0,44.0,45,517.5
+2025-11-18,4,17,Egg Fried Rice,Main Course,11.5,9.78,1,11,0,1,Cold,45.0,44.6,42,410.76
+2025-11-19,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,11,0,0,Extreme,42.0,45.6,41,471.5
+2025-11-20,4,17,Egg Fried Rice,Main Course,11.5,11.5,3,11,0,0,Rainy,41.0,46.0,48,552.0
+2025-11-21,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,11,0,0,Rainy,48.0,46.6,44,506.0
+2025-11-22,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,11,1,0,Extreme,44.0,46.3,49,563.5
+2025-11-23,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,11,1,0,Clear,49.0,45.6,50,575.0
+2025-11-24,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,11,0,0,Clear,50.0,45.6,44,506.0
+2025-11-25,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,11,0,0,Rainy,44.0,45.4,41,471.5
+2025-11-26,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,11,0,0,Clear,41.0,45.3,47,540.5
+2025-11-27,4,17,Egg Fried Rice,Main Course,11.5,9.78,3,11,0,1,Clear,47.0,46.1,56,547.68
+2025-11-28,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,11,0,0,Clear,56.0,47.3,62,713.0
+2025-11-29,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,11,1,0,Clear,62.0,49.9,65,747.5
+2025-11-30,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,11,1,0,Clear,65.0,52.1,55,632.5
+2025-12-01,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,12,0,0,Extreme,55.0,52.9,53,609.5
+2025-12-02,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,12,0,0,Rainy,53.0,54.1,48,552.0
+2025-12-03,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,12,0,0,Clear,48.0,55.1,46,529.0
+2025-12-04,4,17,Egg Fried Rice,Main Course,11.5,11.5,3,12,0,0,Cold,46.0,55.0,52,598.0
+2025-12-05,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,12,0,0,Clear,52.0,54.4,51,586.5
+2025-12-06,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,12,1,0,Rainy,51.0,52.9,68,782.0
+2025-12-07,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,12,1,0,Clear,68.0,53.3,58,667.0
+2025-12-08,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,12,0,0,Clear,58.0,53.7,53,609.5
+2025-12-09,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,12,0,0,Cold,53.0,53.7,58,667.0
+2025-12-10,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,12,0,0,Clear,58.0,55.1,45,517.5
+2025-12-11,4,17,Egg Fried Rice,Main Course,11.5,11.5,3,12,0,0,Cold,45.0,55.0,49,563.5
+2025-12-12,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,12,0,0,Rainy,49.0,54.6,57,655.5
+2025-12-13,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,12,1,0,Rainy,57.0,55.4,74,851.0
+2025-12-14,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,12,1,0,Clear,74.0,56.3,66,759.0
+2025-12-15,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,12,0,0,Clear,66.0,57.4,54,621.0
+2025-12-16,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,12,0,0,Clear,54.0,57.6,50,575.0
+2025-12-17,4,17,Egg Fried Rice,Main Course,11.5,9.78,2,12,0,1,Clear,50.0,56.4,55,537.9
+2025-12-18,4,17,Egg Fried Rice,Main Course,11.5,9.78,3,12,0,1,Clear,55.0,57.9,55,537.9
+2025-12-19,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,12,0,0,Clear,55.0,58.7,55,632.5
+2025-12-20,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,12,1,0,Cold,55.0,58.4,72,828.0
+2025-12-21,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,12,1,0,Clear,72.0,58.1,62,713.0
+2025-12-22,4,17,Egg Fried Rice,Main Course,11.5,9.78,0,12,0,1,Cold,62.0,57.6,48,469.44
+2025-12-23,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,12,0,0,Rainy,48.0,56.7,46,529.0
+2025-12-24,4,17,Egg Fried Rice,Main Course,11.5,11.5,2,12,0,0,Clear,46.0,56.1,46,529.0
+2025-12-25,4,17,Egg Fried Rice,Main Course,11.5,11.5,3,12,0,0,Cold,46.0,54.9,62,713.0
+2025-12-26,4,17,Egg Fried Rice,Main Course,11.5,11.5,4,12,0,0,Clear,62.0,55.9,62,713.0
+2025-12-27,4,17,Egg Fried Rice,Main Course,11.5,11.5,5,12,1,0,Clear,62.0,56.9,56,644.0
+2025-12-28,4,17,Egg Fried Rice,Main Course,11.5,11.5,6,12,1,0,Clear,56.0,54.6,64,736.0
+2025-12-29,4,17,Egg Fried Rice,Main Course,11.5,11.5,0,12,0,0,Clear,64.0,54.9,51,586.5
+2025-12-30,4,17,Egg Fried Rice,Main Course,11.5,11.5,1,12,0,0,Clear,51.0,55.3,45,517.5
+2025-09-13,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,9,1,0,Rainy,37.0,35.3,39,370.5
+2025-09-14,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,9,1,0,Cold,39.0,35.3,38,361.0
+2025-09-15,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,9,0,0,Extreme,38.0,34.9,30,285.0
+2025-09-16,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,1,9,0,0,Rainy,30.0,34.1,30,285.0
+2025-09-17,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,9,0,0,Clear,30.0,34.1,33,313.5
+2025-09-18,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,9,0,0,Clear,33.0,34.1,34,323.0
+2025-09-19,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,4,9,0,0,Clear,34.0,34.4,37,351.5
+2025-09-20,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,9,1,0,Extreme,37.0,34.4,39,370.5
+2025-09-21,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,9,1,0,Cold,39.0,34.4,44,418.0
+2025-09-22,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,9,0,0,Extreme,44.0,35.3,32,304.0
+2025-09-23,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,1,9,0,0,Clear,32.0,35.6,31,294.5
+2025-09-24,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,9,0,0,Clear,31.0,35.7,35,332.5
+2025-09-25,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,9,0,0,Rainy,35.0,36.0,35,332.5
+2025-09-26,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,4,9,0,0,Cold,35.0,36.1,37,351.5
+2025-09-27,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,9,1,0,Cold,37.0,36.1,32,304.0
+2025-09-28,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,9,1,0,Clear,32.0,35.1,36,342.0
+2025-09-29,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,9,0,0,Extreme,36.0,34.0,28,266.0
+2025-09-30,4,18,Steamed Chicken Dim Sum,Starter,9.5,8.07,1,9,0,1,Clear,28.0,33.4,34,274.38
+2025-10-01,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,10,0,0,Clear,34.0,33.9,33,313.5
+2025-10-02,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,10,0,0,Clear,33.0,33.6,30,285.0
+2025-10-03,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,4,10,0,0,Clear,30.0,32.9,38,361.0
+2025-10-04,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,10,1,0,Rainy,38.0,33.0,46,437.0
+2025-10-05,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,10,1,0,Clear,46.0,35.0,45,427.5
+2025-10-06,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,10,0,0,Clear,45.0,36.3,40,380.0
+2025-10-07,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,1,10,0,0,Clear,40.0,38.0,37,351.5
+2025-10-08,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,10,0,0,Clear,37.0,38.4,31,294.5
+2025-10-09,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,10,0,0,Clear,31.0,38.1,34,323.0
+2025-10-10,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,4,10,0,0,Clear,34.0,38.7,39,370.5
+2025-10-11,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,10,1,0,Clear,39.0,38.9,40,380.0
+2025-10-12,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,10,1,0,Clear,40.0,38.0,37,351.5
+2025-10-13,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,10,0,0,Clear,37.0,36.9,33,313.5
+2025-10-14,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,1,10,0,0,Clear,33.0,35.9,31,294.5
+2025-10-15,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,10,0,0,Clear,31.0,35.0,28,266.0
+2025-10-16,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,10,0,0,Clear,28.0,34.6,30,285.0
+2025-10-17,4,18,Steamed Chicken Dim Sum,Starter,9.5,8.07,4,10,0,1,Clear,30.0,34.0,39,314.73
+2025-10-18,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,10,1,0,Clear,39.0,34.0,38,361.0
+2025-10-19,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,10,1,0,Clear,38.0,33.7,37,351.5
+2025-10-20,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,10,0,0,Clear,37.0,33.7,30,285.0
+2025-10-21,4,18,Steamed Chicken Dim Sum,Starter,9.5,8.07,1,10,0,1,Clear,30.0,33.3,35,282.45
+2025-10-22,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,10,0,0,Clear,35.0,33.9,33,313.5
+2025-10-23,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,10,0,0,Clear,33.0,34.6,31,294.5
+2025-10-24,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,4,10,0,0,Rainy,31.0,34.7,36,342.0
+2025-10-25,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,10,1,0,Clear,36.0,34.3,38,361.0
+2025-10-26,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,10,1,0,Rainy,38.0,34.3,43,408.5
+2025-10-27,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,10,0,0,Clear,43.0,35.1,33,313.5
+2025-10-28,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,1,10,0,0,Clear,33.0,35.6,38,361.0
+2025-10-29,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,10,0,0,Clear,38.0,36.0,33,313.5
+2025-10-30,4,18,Steamed Chicken Dim Sum,Starter,9.5,8.07,3,10,0,1,Clear,33.0,36.0,35,282.45
+2025-10-31,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,4,10,0,0,Clear,35.0,36.6,39,370.5
+2025-11-01,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,11,1,0,Clear,39.0,37.0,50,475.0
+2025-11-02,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,11,1,0,Clear,50.0,38.7,34,323.0
+2025-11-03,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,11,0,0,Clear,34.0,37.4,29,275.5
+2025-11-04,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,1,11,0,0,Clear,29.0,36.9,34,323.0
+2025-11-05,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,11,0,0,Clear,34.0,36.3,34,323.0
+2025-11-06,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,11,0,0,Clear,34.0,36.4,32,304.0
+2025-11-07,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,4,11,0,0,Extreme,32.0,36.0,33,313.5
+2025-11-08,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,11,1,0,Clear,33.0,35.1,42,399.0
+2025-11-09,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,11,1,0,Cold,42.0,34.0,37,351.5
+2025-11-10,4,18,Steamed Chicken Dim Sum,Starter,9.5,8.07,0,11,0,1,Rainy,37.0,34.4,34,274.38
+2025-11-11,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,1,11,0,0,Clear,34.0,35.1,34,323.0
+2025-11-12,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,11,0,0,Rainy,34.0,35.1,32,304.0
+2025-11-13,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,11,0,0,Clear,32.0,34.9,39,370.5
+2025-11-14,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,4,11,0,0,Clear,39.0,35.9,40,380.0
+2025-11-15,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,11,1,0,Extreme,40.0,36.9,41,389.5
+2025-11-16,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,11,1,0,Clear,41.0,36.7,38,361.0
+2025-11-17,4,18,Steamed Chicken Dim Sum,Starter,9.5,8.07,0,11,0,1,Rainy,38.0,36.9,36,290.52
+2025-11-18,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,1,11,0,0,Clear,36.0,37.1,40,380.0
+2025-11-19,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,11,0,0,Clear,40.0,38.0,38,361.0
+2025-11-20,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,11,0,0,Clear,38.0,38.9,36,342.0
+2025-11-21,4,18,Steamed Chicken Dim Sum,Starter,9.5,8.07,4,11,0,1,Cold,36.0,38.4,44,355.08
+2025-11-22,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,11,1,0,Clear,44.0,39.0,32,304.0
+2025-11-23,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,11,1,0,Clear,32.0,37.7,34,323.0
+2025-11-24,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,11,0,0,Clear,34.0,37.1,25,237.5
+2025-11-25,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,1,11,0,0,Rainy,25.0,35.6,34,323.0
+2025-11-26,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,11,0,0,Clear,34.0,34.7,28,266.0
+2025-11-27,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,11,0,0,Clear,28.0,33.3,32,304.0
+2025-11-28,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,4,11,0,0,Clear,32.0,32.7,45,427.5
+2025-11-29,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,11,1,0,Rainy,45.0,32.9,45,427.5
+2025-11-30,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,11,1,0,Clear,45.0,34.7,44,418.0
+2025-12-01,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,12,0,0,Clear,44.0,36.1,41,389.5
+2025-12-02,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,1,12,0,0,Clear,41.0,38.4,39,370.5
+2025-12-03,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,12,0,0,Clear,39.0,39.1,41,389.5
+2025-12-04,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,12,0,0,Clear,41.0,41.0,43,408.5
+2025-12-05,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,4,12,0,0,Rainy,43.0,42.6,47,446.5
+2025-12-06,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,12,1,0,Clear,47.0,42.9,54,513.0
+2025-12-07,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,12,1,0,Rainy,54.0,44.1,46,437.0
+2025-12-08,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,12,0,0,Clear,46.0,44.4,43,408.5
+2025-12-09,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,1,12,0,0,Clear,43.0,44.7,41,389.5
+2025-12-10,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,12,0,0,Clear,41.0,45.0,38,361.0
+2025-12-11,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,12,0,0,Clear,38.0,44.6,37,351.5
+2025-12-12,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,4,12,0,0,Rainy,37.0,43.7,37,351.5
+2025-12-13,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,12,1,0,Rainy,37.0,42.3,45,427.5
+2025-12-14,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,12,1,0,Extreme,45.0,41.0,43,408.5
+2025-12-15,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,12,0,0,Rainy,43.0,40.6,38,361.0
+2025-12-16,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,1,12,0,0,Clear,38.0,39.9,33,313.5
+2025-12-17,4,18,Steamed Chicken Dim Sum,Starter,9.5,8.07,2,12,0,1,Rainy,33.0,38.7,41,330.87
+2025-12-18,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,12,0,0,Clear,41.0,39.1,42,399.0
+2025-12-19,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,4,12,0,0,Clear,42.0,39.9,40,380.0
+2025-12-20,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,12,1,0,Clear,40.0,40.3,50,475.0
+2025-12-21,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,12,1,0,Clear,50.0,41.0,47,446.5
+2025-12-22,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,12,0,0,Cold,47.0,41.6,44,418.0
+2025-12-23,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,1,12,0,0,Clear,44.0,42.4,39,370.5
+2025-12-24,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,2,12,0,0,Clear,39.0,43.3,42,399.0
+2025-12-25,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,3,12,0,0,Clear,42.0,43.4,43,408.5
+2025-12-26,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,4,12,0,0,Clear,43.0,43.6,43,408.5
+2025-12-27,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,5,12,1,0,Clear,43.0,44.0,46,437.0
+2025-12-28,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,6,12,1,0,Rainy,46.0,43.4,52,494.0
+2025-12-29,4,18,Steamed Chicken Dim Sum,Starter,9.5,9.5,0,12,0,0,Clear,52.0,44.1,40,380.0
+2025-12-30,4,18,Steamed Chicken Dim Sum,Starter,9.5,8.07,1,12,0,1,Clear,40.0,43.6,42,338.94
+2025-09-13,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,9,1,0,Clear,22.0,22.0,24,204.0
+2025-09-14,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,9,1,0,Clear,24.0,22.4,21,178.5
+2025-09-15,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,9,0,0,Rainy,21.0,21.9,22,187.0
+2025-09-16,4,19,Tom Yum Spicy Soup,Starter,8.5,7.22,1,9,0,1,Clear,22.0,21.7,21,151.62
+2025-09-17,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,9,0,0,Clear,21.0,21.4,20,170.0
+2025-09-18,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,9,0,0,Clear,20.0,21.4,20,170.0
+2025-09-19,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,4,9,0,0,Clear,20.0,21.4,23,195.5
+2025-09-20,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,9,1,0,Clear,23.0,21.6,25,212.5
+2025-09-21,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,9,1,0,Clear,25.0,21.7,23,195.5
+2025-09-22,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,9,0,0,Extreme,23.0,22.0,17,144.5
+2025-09-23,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,1,9,0,0,Clear,17.0,21.3,17,144.5
+2025-09-24,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,9,0,0,Clear,17.0,20.7,21,178.5
+2025-09-25,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,9,0,0,Clear,21.0,20.9,19,161.5
+2025-09-26,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,4,9,0,0,Clear,19.0,20.7,23,195.5
+2025-09-27,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,9,1,0,Extreme,23.0,20.7,23,195.5
+2025-09-28,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,9,1,0,Clear,23.0,20.4,22,187.0
+2025-09-29,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,9,0,0,Clear,22.0,20.3,18,153.0
+2025-09-30,4,19,Tom Yum Spicy Soup,Starter,8.5,7.22,1,9,0,1,Cold,18.0,20.4,19,137.18
+2025-10-01,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,10,0,0,Clear,19.0,20.7,19,161.5
+2025-10-02,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,10,0,0,Clear,19.0,20.4,20,170.0
+2025-10-03,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,4,10,0,0,Clear,20.0,20.6,21,178.5
+2025-10-04,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,10,1,0,Clear,21.0,20.3,26,221.0
+2025-10-05,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,10,1,0,Rainy,26.0,20.7,30,255.0
+2025-10-06,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,10,0,0,Clear,30.0,21.9,23,195.5
+2025-10-07,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,1,10,0,0,Clear,23.0,22.6,22,187.0
+2025-10-08,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,10,0,0,Clear,22.0,23.0,22,187.0
+2025-10-09,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,10,0,0,Clear,22.0,23.4,20,170.0
+2025-10-10,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,4,10,0,0,Clear,20.0,23.4,22,187.0
+2025-10-11,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,10,1,0,Clear,22.0,23.6,23,195.5
+2025-10-12,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,10,1,0,Clear,23.0,23.1,24,204.0
+2025-10-13,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,10,0,0,Clear,24.0,22.3,23,195.5
+2025-10-14,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,1,10,0,0,Clear,23.0,22.3,21,178.5
+2025-10-15,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,10,0,0,Clear,21.0,22.1,22,187.0
+2025-10-16,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,10,0,0,Rainy,22.0,22.1,24,204.0
+2025-10-17,4,19,Tom Yum Spicy Soup,Starter,8.5,7.22,4,10,0,1,Rainy,24.0,22.7,27,194.94
+2025-10-18,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,10,1,0,Clear,27.0,23.4,31,263.5
+2025-10-19,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,10,1,0,Clear,31.0,24.6,29,246.5
+2025-10-20,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,10,0,0,Rainy,29.0,25.3,22,187.0
+2025-10-21,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,1,10,0,0,Clear,22.0,25.1,20,170.0
+2025-10-22,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,10,0,0,Clear,20.0,25.0,22,187.0
+2025-10-23,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,10,0,0,Cold,22.0,25.0,20,170.0
+2025-10-24,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,4,10,0,0,Clear,20.0,24.4,21,178.5
+2025-10-25,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,10,1,0,Clear,21.0,23.6,21,178.5
+2025-10-26,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,10,1,0,Clear,21.0,22.1,22,187.0
+2025-10-27,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,10,0,0,Clear,22.0,21.1,20,170.0
+2025-10-28,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,1,10,0,0,Cold,20.0,20.9,21,178.5
+2025-10-29,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,10,0,0,Rainy,21.0,21.0,23,195.5
+2025-10-30,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,10,0,0,Clear,23.0,21.1,23,195.5
+2025-10-31,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,4,10,0,0,Clear,23.0,21.6,23,195.5
+2025-11-01,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,11,1,0,Clear,23.0,21.9,26,221.0
+2025-11-02,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,11,1,0,Clear,26.0,22.6,30,255.0
+2025-11-03,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,11,0,0,Clear,30.0,23.7,20,170.0
+2025-11-04,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,1,11,0,0,Clear,20.0,23.7,20,170.0
+2025-11-05,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,11,0,0,Clear,20.0,23.6,22,187.0
+2025-11-06,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,11,0,0,Clear,22.0,23.4,22,187.0
+2025-11-07,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,4,11,0,0,Clear,22.0,23.3,25,212.5
+2025-11-08,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,11,1,0,Clear,25.0,23.6,27,229.5
+2025-11-09,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,11,1,0,Cold,27.0,23.7,29,246.5
+2025-11-10,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,11,0,0,Clear,29.0,23.6,22,187.0
+2025-11-11,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,1,11,0,0,Clear,22.0,23.9,21,178.5
+2025-11-12,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,11,0,0,Clear,21.0,24.0,21,178.5
+2025-11-13,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,11,0,0,Rainy,21.0,23.9,23,195.5
+2025-11-14,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,4,11,0,0,Clear,23.0,24.0,27,229.5
+2025-11-15,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,11,1,0,Clear,27.0,24.3,30,255.0
+2025-11-16,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,11,1,0,Clear,30.0,24.7,29,246.5
+2025-11-17,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,11,0,0,Clear,29.0,24.7,25,212.5
+2025-11-18,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,1,11,0,0,Clear,25.0,25.1,23,195.5
+2025-11-19,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,11,0,0,Rainy,23.0,25.4,25,212.5
+2025-11-20,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,11,0,0,Clear,25.0,26.0,23,195.5
+2025-11-21,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,4,11,0,0,Clear,23.0,26.0,27,229.5
+2025-11-22,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,11,1,0,Rainy,27.0,26.0,28,238.0
+2025-11-23,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,11,1,0,Clear,28.0,25.7,29,246.5
+2025-11-24,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,11,0,0,Clear,29.0,25.7,27,229.5
+2025-11-25,4,19,Tom Yum Spicy Soup,Starter,8.5,7.22,1,11,0,1,Cold,27.0,26.0,26,187.72
+2025-11-26,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,11,0,0,Extreme,26.0,26.4,23,195.5
+2025-11-27,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,11,0,0,Clear,23.0,26.1,23,195.5
+2025-11-28,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,4,11,0,0,Clear,23.0,26.1,28,238.0
+2025-11-29,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,11,1,0,Clear,28.0,26.3,31,263.5
+2025-11-30,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,11,1,0,Clear,31.0,26.7,26,221.0
+2025-12-01,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,12,0,0,Clear,26.0,26.3,28,238.0
+2025-12-02,4,19,Tom Yum Spicy Soup,Starter,8.5,7.22,1,12,0,1,Rainy,28.0,26.4,31,223.82
+2025-12-03,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,12,0,0,Rainy,31.0,27.1,27,229.5
+2025-12-04,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,12,0,0,Rainy,27.0,27.7,28,238.0
+2025-12-05,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,4,12,0,0,Clear,28.0,28.4,29,246.5
+2025-12-06,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,12,1,0,Clear,29.0,28.6,29,246.5
+2025-12-07,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,12,1,0,Clear,29.0,28.3,28,238.0
+2025-12-08,4,19,Tom Yum Spicy Soup,Starter,8.5,7.22,0,12,0,1,Clear,28.0,28.6,32,231.04
+2025-12-09,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,1,12,0,0,Clear,32.0,29.1,29,246.5
+2025-12-10,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,12,0,0,Rainy,29.0,28.9,28,238.0
+2025-12-11,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,12,0,0,Rainy,28.0,29.0,33,280.5
+2025-12-12,4,19,Tom Yum Spicy Soup,Starter,8.5,7.22,4,12,0,1,Clear,33.0,29.7,31,223.82
+2025-12-13,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,12,1,0,Clear,31.0,30.0,27,229.5
+2025-12-14,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,12,1,0,Cold,27.0,29.7,30,255.0
+2025-12-15,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,12,0,0,Extreme,30.0,30.0,25,212.5
+2025-12-16,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,1,12,0,0,Rainy,25.0,29.0,26,221.0
+2025-12-17,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,12,0,0,Clear,26.0,28.6,23,195.5
+2025-12-18,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,12,0,0,Clear,23.0,27.9,25,212.5
+2025-12-19,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,4,12,0,0,Rainy,25.0,26.7,27,229.5
+2025-12-20,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,12,1,0,Rainy,27.0,26.1,33,280.5
+2025-12-21,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,12,1,0,Clear,33.0,27.0,31,263.5
+2025-12-22,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,12,0,0,Clear,31.0,27.1,28,238.0
+2025-12-23,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,1,12,0,0,Cold,28.0,27.6,21,178.5
+2025-12-24,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,2,12,0,0,Clear,21.0,26.9,26,221.0
+2025-12-25,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,3,12,0,0,Clear,26.0,27.3,28,238.0
+2025-12-26,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,4,12,0,0,Clear,28.0,27.7,31,263.5
+2025-12-27,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,5,12,1,0,Clear,31.0,28.3,29,246.5
+2025-12-28,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,6,12,1,0,Clear,29.0,27.7,31,263.5
+2025-12-29,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,0,12,0,0,Clear,31.0,27.7,28,238.0
+2025-12-30,4,19,Tom Yum Spicy Soup,Starter,8.5,8.5,1,12,0,0,Cold,28.0,27.7,27,229.5
+2025-09-13,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,9,1,0,Clear,20.0,19.4,23,161.0
+2025-09-14,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,9,1,0,Clear,23.0,19.6,20,140.0
+2025-09-15,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,9,0,0,Clear,20.0,19.4,17,119.0
+2025-09-16,4,20,Mango Sticky Rice,Dessert,7.0,7.0,1,9,0,0,Clear,17.0,19.4,17,119.0
+2025-09-17,4,20,Mango Sticky Rice,Dessert,7.0,7.0,2,9,0,0,Clear,17.0,19.3,18,126.0
+2025-09-18,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,9,0,0,Rainy,18.0,19.3,18,126.0
+2025-09-19,4,20,Mango Sticky Rice,Dessert,7.0,7.0,4,9,0,0,Rainy,18.0,19.0,20,140.0
+2025-09-20,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,9,1,0,Rainy,20.0,19.0,19,133.0
+2025-09-21,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,9,1,0,Clear,19.0,18.4,20,140.0
+2025-09-22,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,9,0,0,Clear,20.0,18.4,19,133.0
+2025-09-23,4,20,Mango Sticky Rice,Dessert,7.0,7.0,1,9,0,0,Clear,19.0,18.7,15,105.0
+2025-09-24,4,20,Mango Sticky Rice,Dessert,7.0,7.0,2,9,0,0,Clear,15.0,18.4,16,112.0
+2025-09-25,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,9,0,0,Clear,16.0,18.1,18,126.0
+2025-09-26,4,20,Mango Sticky Rice,Dessert,7.0,5.95,4,9,0,1,Clear,18.0,18.1,22,130.9
+2025-09-27,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,9,1,0,Clear,22.0,18.4,24,168.0
+2025-09-28,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,9,1,0,Rainy,24.0,19.1,20,140.0
+2025-09-29,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,9,0,0,Rainy,20.0,19.1,16,112.0
+2025-09-30,4,20,Mango Sticky Rice,Dessert,7.0,7.0,1,9,0,0,Clear,16.0,18.7,19,133.0
+2025-10-01,4,20,Mango Sticky Rice,Dessert,7.0,7.0,2,10,0,0,Extreme,19.0,19.3,14,98.0
+2025-10-02,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,10,0,0,Extreme,14.0,19.0,16,112.0
+2025-10-03,4,20,Mango Sticky Rice,Dessert,7.0,7.0,4,10,0,0,Clear,16.0,18.7,19,133.0
+2025-10-04,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,10,1,0,Clear,19.0,18.3,23,161.0
+2025-10-05,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,10,1,0,Cold,23.0,18.1,21,147.0
+2025-10-06,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,10,0,0,Cold,21.0,18.3,20,140.0
+2025-10-07,4,20,Mango Sticky Rice,Dessert,7.0,7.0,1,10,0,0,Clear,20.0,18.9,17,119.0
+2025-10-08,4,20,Mango Sticky Rice,Dessert,7.0,5.95,2,10,0,1,Clear,17.0,18.6,19,113.05
+2025-10-09,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,10,0,0,Clear,19.0,19.3,20,140.0
+2025-10-10,4,20,Mango Sticky Rice,Dessert,7.0,5.95,4,10,0,1,Rainy,20.0,19.9,21,124.95
+2025-10-11,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,10,1,0,Clear,21.0,20.1,23,161.0
+2025-10-12,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,10,1,0,Clear,23.0,20.1,23,161.0
+2025-10-13,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,10,0,0,Clear,23.0,20.4,19,133.0
+2025-10-14,4,20,Mango Sticky Rice,Dessert,7.0,7.0,1,10,0,0,Clear,19.0,20.3,20,140.0
+2025-10-15,4,20,Mango Sticky Rice,Dessert,7.0,7.0,2,10,0,0,Clear,20.0,20.7,23,161.0
+2025-10-16,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,10,0,0,Extreme,23.0,21.3,18,126.0
+2025-10-17,4,20,Mango Sticky Rice,Dessert,7.0,5.95,4,10,0,1,Clear,18.0,21.0,23,136.85
+2025-10-18,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,10,1,0,Clear,23.0,21.3,25,175.0
+2025-10-19,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,10,1,0,Clear,25.0,21.6,21,147.0
+2025-10-20,4,20,Mango Sticky Rice,Dessert,7.0,5.95,0,10,0,1,Rainy,21.0,21.3,20,119.0
+2025-10-21,4,20,Mango Sticky Rice,Dessert,7.0,5.95,1,10,0,1,Clear,20.0,21.4,20,119.0
+2025-10-22,4,20,Mango Sticky Rice,Dessert,7.0,5.95,2,10,0,1,Clear,20.0,21.4,22,130.9
+2025-10-23,4,20,Mango Sticky Rice,Dessert,7.0,5.95,3,10,0,1,Clear,22.0,21.3,23,136.85
+2025-10-24,4,20,Mango Sticky Rice,Dessert,7.0,7.0,4,10,0,0,Clear,23.0,22.0,25,175.0
+2025-10-25,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,10,1,0,Clear,25.0,22.3,28,196.0
+2025-10-26,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,10,1,0,Rainy,28.0,22.7,25,175.0
+2025-10-27,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,10,0,0,Clear,25.0,23.3,21,147.0
+2025-10-28,4,20,Mango Sticky Rice,Dessert,7.0,7.0,1,10,0,0,Clear,21.0,23.4,22,154.0
+2025-10-29,4,20,Mango Sticky Rice,Dessert,7.0,7.0,2,10,0,0,Cold,22.0,23.7,20,140.0
+2025-10-30,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,10,0,0,Clear,20.0,23.4,21,147.0
+2025-10-31,4,20,Mango Sticky Rice,Dessert,7.0,7.0,4,10,0,0,Cold,21.0,23.1,22,154.0
+2025-11-01,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,11,1,0,Cold,22.0,22.7,23,161.0
+2025-11-02,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,11,1,0,Clear,23.0,22.0,20,140.0
+2025-11-03,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,11,0,0,Cold,20.0,21.3,18,126.0
+2025-11-04,4,20,Mango Sticky Rice,Dessert,7.0,7.0,1,11,0,0,Clear,18.0,20.9,19,133.0
+2025-11-05,4,20,Mango Sticky Rice,Dessert,7.0,7.0,2,11,0,0,Rainy,19.0,20.4,20,140.0
+2025-11-06,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,11,0,0,Rainy,20.0,20.4,23,161.0
+2025-11-07,4,20,Mango Sticky Rice,Dessert,7.0,7.0,4,11,0,0,Clear,23.0,20.7,23,161.0
+2025-11-08,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,11,1,0,Clear,23.0,20.9,24,168.0
+2025-11-09,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,11,1,0,Clear,24.0,21.0,26,182.0
+2025-11-10,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,11,0,0,Cold,26.0,21.9,19,133.0
+2025-11-11,4,20,Mango Sticky Rice,Dessert,7.0,5.95,1,11,0,1,Rainy,19.0,22.0,23,136.85
+2025-11-12,4,20,Mango Sticky Rice,Dessert,7.0,7.0,2,11,0,0,Clear,23.0,22.6,23,161.0
+2025-11-13,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,11,0,0,Cold,23.0,23.0,20,140.0
+2025-11-14,4,20,Mango Sticky Rice,Dessert,7.0,7.0,4,11,0,0,Clear,20.0,22.6,20,140.0
+2025-11-15,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,11,1,0,Cold,20.0,22.1,21,147.0
+2025-11-16,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,11,1,0,Clear,21.0,21.7,26,182.0
+2025-11-17,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,11,0,0,Clear,26.0,21.7,23,161.0
+2025-11-18,4,20,Mango Sticky Rice,Dessert,7.0,7.0,1,11,0,0,Clear,23.0,22.3,22,154.0
+2025-11-19,4,20,Mango Sticky Rice,Dessert,7.0,7.0,2,11,0,0,Rainy,22.0,22.1,19,133.0
+2025-11-20,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,11,0,0,Clear,19.0,21.6,19,133.0
+2025-11-21,4,20,Mango Sticky Rice,Dessert,7.0,7.0,4,11,0,0,Clear,19.0,21.4,23,161.0
+2025-11-22,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,11,1,0,Cold,23.0,21.9,27,189.0
+2025-11-23,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,11,1,0,Rainy,27.0,22.7,24,168.0
+2025-11-24,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,11,0,0,Clear,24.0,22.4,23,161.0
+2025-11-25,4,20,Mango Sticky Rice,Dessert,7.0,5.95,1,11,0,1,Rainy,23.0,22.4,21,124.95
+2025-11-26,4,20,Mango Sticky Rice,Dessert,7.0,7.0,2,11,0,0,Clear,21.0,22.3,22,154.0
+2025-11-27,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,11,0,0,Clear,22.0,22.7,21,147.0
+2025-11-28,4,20,Mango Sticky Rice,Dessert,7.0,7.0,4,11,0,0,Rainy,21.0,23.0,26,182.0
+2025-11-29,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,11,1,0,Clear,26.0,23.4,26,182.0
+2025-11-30,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,11,1,0,Clear,26.0,23.3,29,203.0
+2025-12-01,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,12,0,0,Clear,29.0,24.0,23,161.0
+2025-12-02,4,20,Mango Sticky Rice,Dessert,7.0,7.0,1,12,0,0,Clear,23.0,24.0,21,147.0
+2025-12-03,4,20,Mango Sticky Rice,Dessert,7.0,7.0,2,12,0,0,Extreme,21.0,24.0,21,147.0
+2025-12-04,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,12,0,0,Clear,21.0,23.9,24,168.0
+2025-12-05,4,20,Mango Sticky Rice,Dessert,7.0,5.95,4,12,0,1,Clear,24.0,24.3,25,148.75
+2025-12-06,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,12,1,0,Rainy,25.0,24.1,28,196.0
+2025-12-07,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,12,1,0,Clear,28.0,24.4,28,196.0
+2025-12-08,4,20,Mango Sticky Rice,Dessert,7.0,5.95,0,12,0,1,Clear,28.0,24.3,23,136.85
+2025-12-09,4,20,Mango Sticky Rice,Dessert,7.0,7.0,1,12,0,0,Clear,23.0,24.3,23,161.0
+2025-12-10,4,20,Mango Sticky Rice,Dessert,7.0,7.0,2,12,0,0,Rainy,23.0,24.6,22,154.0
+2025-12-11,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,12,0,0,Clear,22.0,24.7,22,154.0
+2025-12-12,4,20,Mango Sticky Rice,Dessert,7.0,7.0,4,12,0,0,Clear,22.0,24.4,26,182.0
+2025-12-13,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,12,1,0,Clear,26.0,24.6,26,182.0
+2025-12-14,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,12,1,0,Clear,26.0,24.3,29,203.0
+2025-12-15,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,12,0,0,Clear,29.0,24.4,24,168.0
+2025-12-16,4,20,Mango Sticky Rice,Dessert,7.0,7.0,1,12,0,0,Clear,24.0,24.6,24,168.0
+2025-12-17,4,20,Mango Sticky Rice,Dessert,7.0,7.0,2,12,0,0,Rainy,24.0,24.7,24,168.0
+2025-12-18,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,12,0,0,Clear,24.0,25.0,23,161.0
+2025-12-19,4,20,Mango Sticky Rice,Dessert,7.0,7.0,4,12,0,0,Clear,23.0,25.1,26,182.0
+2025-12-20,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,12,1,0,Extreme,26.0,25.1,23,161.0
+2025-12-21,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,12,1,0,Clear,23.0,24.7,27,189.0
+2025-12-22,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,12,0,0,Clear,27.0,24.4,24,168.0
+2025-12-23,4,20,Mango Sticky Rice,Dessert,7.0,7.0,1,12,0,0,Clear,24.0,24.4,20,140.0
+2025-12-24,4,20,Mango Sticky Rice,Dessert,7.0,7.0,2,12,0,0,Rainy,20.0,23.9,29,203.0
+2025-12-25,4,20,Mango Sticky Rice,Dessert,7.0,7.0,3,12,0,0,Rainy,29.0,24.6,26,182.0
+2025-12-26,4,20,Mango Sticky Rice,Dessert,7.0,7.0,4,12,0,0,Extreme,26.0,25.0,25,175.0
+2025-12-27,4,20,Mango Sticky Rice,Dessert,7.0,7.0,5,12,1,0,Cold,25.0,24.9,25,175.0
+2025-12-28,4,20,Mango Sticky Rice,Dessert,7.0,7.0,6,12,1,0,Clear,25.0,25.1,27,189.0
+2025-12-29,4,20,Mango Sticky Rice,Dessert,7.0,7.0,0,12,0,0,Cold,27.0,25.1,23,161.0
+2025-12-30,4,20,Mango Sticky Rice,Dessert,7.0,7.0,1,12,0,0,Rainy,23.0,25.0,22,154.0

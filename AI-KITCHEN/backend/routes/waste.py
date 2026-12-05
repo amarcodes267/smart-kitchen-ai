@@ -217,16 +217,42 @@ def get_waste(kitchen_id):
             "message": "Kitchen not found."
         }), 404
 
-    waste_records = (
-        Waste.query
-        .filter_by(
-            kitchen_id=kitchen_id
-        )
-        .order_by(
-            Waste.waste_date.desc()
-        )
-        .all()
-    )
+    query = Waste.query.filter_by(kitchen_id=kitchen_id)
+
+    start_date = request.args.get("start_date")
+    end_date = request.args.get("end_date")
+
+    if start_date:
+        try:
+            s_date = datetime.strptime(start_date, "%Y-%m-%d").date()
+            query = query.filter(Waste.waste_date >= s_date)
+        except ValueError:
+            pass
+
+    if end_date:
+        try:
+            e_date = datetime.strptime(end_date, "%Y-%m-%d").date()
+            query = query.filter(Waste.waste_date <= e_date)
+        except ValueError:
+            pass
+
+    query = query.order_by(Waste.waste_date.desc(), Waste.id.desc())
+
+    page = request.args.get("page", type=int)
+    limit = request.args.get("limit", default=50, type=int)
+
+    if page is not None and page > 0:
+        total = query.count()
+        waste_records = query.offset((page - 1) * limit).limit(limit).all()
+        return jsonify({
+            "success": True,
+            "page": page,
+            "limit": limit,
+            "total": total,
+            "waste": [record.to_dict() for record in waste_records]
+        })
+
+    waste_records = query.all()
 
     return jsonify({
 
@@ -438,3 +464,60 @@ def cost_optimization(kitchen_id):
         return jsonify({"success": False, "message": str(error)}), 404
     except Exception as error:
         return jsonify({"success": False, "message": str(error)}), 500
+
+
+# -------------------------
+# Rapid Touch Waste Logger
+# -------------------------
+
+@waste_bp.route("/quick", methods=["POST"])
+def quick_waste():
+    """Rapid floor waste logger for kitchen tablet interface."""
+    from datetime import date
+    data = request.get_json() or {}
+    kitchen_id = data.get("kitchen_id")
+    if not kitchen_id:
+        return jsonify({"success": False, "message": "kitchen_id is required."}), 400
+
+    kitchen = db.session.get(Kitchen, kitchen_id)
+    if not kitchen:
+        return jsonify({"success": False, "message": "Kitchen not found."}), 404
+
+    menu_item_id = data.get("menu_item_id")
+    quantity = data.get("quantity", 1.0)
+    try:
+        quantity = float(quantity)
+        if quantity <= 0:
+            return jsonify({"success": False, "message": "Quantity must be greater than zero."}), 400
+    except (TypeError, ValueError):
+        return jsonify({"success": False, "message": "Invalid quantity value."}), 400
+
+    reason = str(data.get("reason", "Prep Waste")).strip()
+    cost = data.get("estimated_cost")
+
+    menu_item = None
+    if menu_item_id:
+        menu_item = db.session.get(MenuItem, menu_item_id)
+        if cost is None and menu_item and menu_item.cost_per_serving:
+            cost = quantity * float(menu_item.cost_per_serving)
+
+    if cost is None:
+        cost = quantity * 45.0
+
+    waste = Waste(
+        kitchen_id=kitchen_id,
+        menu_item_id=menu_item.id if menu_item else None,
+        waste_date=date.today(),
+        quantity_wasted=quantity,
+        reason=reason,
+        estimated_cost=round(float(cost), 2)
+    )
+    db.session.add(waste)
+    db.session.commit()
+
+    item_name = menu_item.name if menu_item else "Kitchen Batch"
+    return jsonify({
+        "success": True,
+        "message": f"Logged {quantity} portions of {item_name} ({reason}). Estimated loss: ₹{round(float(cost), 2)}",
+        "waste": waste.to_dict()
+    }), 201

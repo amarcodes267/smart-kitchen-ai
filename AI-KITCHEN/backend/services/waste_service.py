@@ -70,34 +70,24 @@ def get_waste_by_item(kitchen_id):
     """
 
     results = (
-        Waste.query
-        .filter_by(kitchen_id=kitchen_id)
-        .with_entities(
+        db.session.query(
             Waste.menu_item_id,
-            func.sum(Waste.quantity_wasted).label(
-                "total_waste"
-            ),
-            func.sum(Waste.estimated_cost).label(
-                "total_cost"
-            )
+            MenuItem.name.label("menu_name"),
+            func.sum(Waste.quantity_wasted).label("total_waste"),
+            func.sum(Waste.estimated_cost).label("total_cost")
         )
-        .group_by(Waste.menu_item_id)
+        .outerjoin(MenuItem, Waste.menu_item_id == MenuItem.id)
+        .filter(Waste.kitchen_id == kitchen_id)
+        .group_by(Waste.menu_item_id, MenuItem.name)
         .all()
     )
 
     waste_items = []
 
-    for item_id, total_waste, total_cost in results:
-
-        menu_item = db.session.get(MenuItem, item_id) if item_id else None
-
+    for item_id, menu_name, total_waste, total_cost in results:
         waste_items.append({
             "menu_item_id": item_id,
-            "menu_item": (
-                menu_item.name
-                if menu_item
-                else "Unknown"
-            ),
+            "menu_item": menu_name if menu_name else "Unknown",
             "total_waste": round(
                 float(total_waste or 0), 2
             ),

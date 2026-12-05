@@ -1,5 +1,4 @@
-from flask import Flask, render_template
-from flask import Flask, render_template, request
+from flask import Flask, render_template, request, jsonify
 
 from backend.utils.config import Config
 from backend.utils.database import db, ensure_schema_compatibility
@@ -34,6 +33,7 @@ from backend.routes.analytics import analytics_bp
 from backend.routes.health_score import health_score_bp
 from backend.routes.whatif import whatif_bp
 from backend.routes.recipe import recipe_bp
+from backend.routes.auth import auth_bp
 
 
 app = Flask(__name__)
@@ -62,6 +62,7 @@ app.register_blueprint(analytics_bp)
 app.register_blueprint(health_score_bp)
 app.register_blueprint(whatif_bp)
 app.register_blueprint(recipe_bp)
+app.register_blueprint(auth_bp)
 
 
 
@@ -72,7 +73,7 @@ with app.app_context():
 
 
 # =====================================================
-# CORS HEADERS
+# CORS & SECURITY HEADERS
 # =====================================================
 
 @app.after_request
@@ -86,10 +87,79 @@ def add_cors_headers(response):
         "Access-Control-Allow-Headers",
         "Content-Type, Authorization"
     )
+    # Production security headers
+    response.headers.setdefault("X-Content-Type-Options", "nosniff")
+    response.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
+    response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+    response.headers.setdefault("Permissions-Policy", "geolocation=(), camera=(), microphone=()")
+
     if response.mimetype == "application/json" or (hasattr(request, "path") and request.path.startswith("/api/")):
         response.headers["Cache-Control"] = "no-store, no-cache, must-revalidate, max-age=0"
         response.headers["Pragma"] = "no-cache"
     return response
+
+
+# =====================================================
+# CENTRALIZED API ERROR HANDLERS
+# =====================================================
+
+@app.errorhandler(400)
+def handle_bad_request(error):
+    if request.path.startswith("/api/"):
+        return jsonify({
+            "success": False,
+            "message": getattr(error, "description", "Bad Request")
+        }), 400
+    return "<h1>400 Bad Request</h1>", 400
+
+
+@app.errorhandler(404)
+def handle_not_found(error):
+    if request.path.startswith("/api/"):
+        return jsonify({
+            "success": False,
+            "message": "API endpoint or resource not found."
+        }), 404
+    return render_template("index.html"), 404
+
+
+@app.errorhandler(405)
+def handle_method_not_allowed(error):
+    if request.path.startswith("/api/"):
+        return jsonify({
+            "success": False,
+            "message": "HTTP method not allowed for this route."
+        }), 405
+    return "<h1>405 Method Not Allowed</h1>", 405
+
+
+@app.errorhandler(500)
+def handle_internal_server_error(error):
+    if request.path.startswith("/api/"):
+        return jsonify({
+            "success": False,
+            "message": "Internal server error occurred."
+        }), 500
+    return "<h1>500 Internal Server Error</h1>", 500
+
+
+@app.errorhandler(Exception)
+def handle_unexpected_exception(error):
+    from werkzeug.exceptions import HTTPException
+    if isinstance(error, HTTPException):
+        if request.path.startswith("/api/"):
+            return jsonify({
+                "success": False,
+                "message": getattr(error, "description", str(error))
+            }), error.code or 500
+        return error
+    app.logger.exception("Unhandled exception: %s", error)
+    if request.path.startswith("/api/"):
+        return jsonify({
+            "success": False,
+            "message": "Internal server error occurred."
+        }), 500
+    return "<h1>500 Internal Server Error</h1>", 500
 
 
 # =====================================================
@@ -168,10 +238,19 @@ def recipes():
 
 @app.route("/health")
 def health():
-    return {
-        "status": "healthy",
-        "application": "AI Kitchen"
+    db_healthy = True
+    try:
+        from sqlalchemy import text
+        db.session.execute(text("SELECT 1"))
+    except Exception:
+        db_healthy = False
+
+    payload = {
+        "status": "healthy" if db_healthy else "degraded",
+        "application": "AI Kitchen",
+        "database": "connected" if db_healthy else "disconnected"
     }
+    return jsonify(payload), (200 if db_healthy else 503)
 
 
 # =====================================================

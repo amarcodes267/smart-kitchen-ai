@@ -7,6 +7,14 @@ from backend.models.menu import MenuItem
 from backend.models.inventory import Inventory
 from backend.models.sales import Sales
 from backend.models.waste import Waste
+from backend.models.prediction import Prediction
+from backend.models.alert import Alert
+from backend.models.recipe import Recipe, RecipeIngredient
+from backend.models.user import User
+from backend.models.stock_transaction import StockTransaction
+from backend.models.purchase_order import PurchaseOrder
+from backend.models.supplier import Supplier
+from backend.models.preparation_plan import PreparationPlan
 
 
 kitchen_bp = Blueprint("kitchen", __name__, url_prefix="/api/kitchen")
@@ -108,12 +116,35 @@ def delete_kitchen(kitchen_id):
         }), 404
 
     try:
-        # Cascade delete all child items
+        # Cascade delete all child items cleanly in dependency order
+        # 1. Recipes and recipe ingredients
+        recipes = Recipe.query.filter_by(kitchen_id=kitchen_id).all()
+        for r in recipes:
+            db.session.delete(r)
+
+        # 2. Predictions and alerts
+        Prediction.query.filter_by(kitchen_id=kitchen_id).delete()
+        Alert.query.filter_by(kitchen_id=kitchen_id).delete()
+
+        # 3. Sales, waste, stock transactions, and preparation plans
+        StockTransaction.query.filter_by(kitchen_id=kitchen_id).delete()
+        for po in PurchaseOrder.query.filter_by(kitchen_id=kitchen_id).all():
+            db.session.delete(po)
+        for plan in PreparationPlan.query.filter_by(kitchen_id=kitchen_id).all():
+            db.session.delete(plan)
         Sales.query.filter_by(kitchen_id=kitchen_id).delete()
         Waste.query.filter_by(kitchen_id=kitchen_id).delete()
+
+        # 4. Inventory, suppliers, and menu items
         Inventory.query.filter_by(kitchen_id=kitchen_id).delete()
+        for sup in Supplier.query.filter_by(kitchen_id=kitchen_id).all():
+            db.session.delete(sup)
         MenuItem.query.filter_by(kitchen_id=kitchen_id).delete()
 
+        # 5. Dissociate assigned users
+        User.query.filter_by(kitchen_id=kitchen_id).update({"kitchen_id": None})
+
+        # 6. Kitchen record
         db.session.delete(kitchen)
         db.session.commit()
 

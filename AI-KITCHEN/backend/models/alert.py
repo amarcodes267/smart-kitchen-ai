@@ -9,7 +9,8 @@ class Alert(db.Model):
     kitchen_id = db.Column(
         db.Integer,
         db.ForeignKey("kitchens.id"),
-        nullable=False
+        nullable=False,
+        index=True
     )
 
     level = db.Column(
@@ -41,7 +42,8 @@ class Alert(db.Model):
     is_read = db.Column(
         db.Boolean,
         nullable=False,
-        default=False
+        default=False,
+        index=True
     )
 
     created_at = db.Column(

@@ -21,9 +21,6 @@ def demand_increase():
     if not data:
         return jsonify({"success": False, "message": "No data provided."}), 400
 
-    kitchen_id = data.get("kitchen_id")
-    menu_item_id = data.get("menu_item_id")
-    increase_pct = data.get("increase_pct", 20)
     try:
         kitchen_id = int(data.get("kitchen_id"))
         menu_item_id = int(data.get("menu_item_id"))
@@ -32,13 +29,13 @@ def demand_increase():
 
     if not kitchen_id or not menu_item_id:
         return jsonify({"success": False, "message": "kitchen_id and menu_item_id are required."}), 400
+
     try:
         increase_pct = float(data.get("increase_pct", 20))
     except (TypeError, ValueError):
         return jsonify({"success": False, "message": "increase_pct must be a number."}), 400
 
     try:
-        result = whatif.demand_increase(kitchen_id, menu_item_id, float(increase_pct))
         result = whatif.demand_increase(kitchen_id, menu_item_id, increase_pct)
         return jsonify({"success": True, "analysis": result})
     except ValueError as error:
@@ -53,9 +50,6 @@ def preparation_reduction():
     if not data:
         return jsonify({"success": False, "message": "No data provided."}), 400
 
-    kitchen_id = data.get("kitchen_id")
-    menu_item_id = data.get("menu_item_id")
-    reduction_pct = data.get("reduction_pct", 10)
     try:
         kitchen_id = int(data.get("kitchen_id"))
         menu_item_id = int(data.get("menu_item_id"))
@@ -64,13 +58,13 @@ def preparation_reduction():
 
     if not kitchen_id or not menu_item_id:
         return jsonify({"success": False, "message": "kitchen_id and menu_item_id are required."}), 400
+
     try:
         reduction_pct = float(data.get("reduction_pct", 10))
     except (TypeError, ValueError):
         return jsonify({"success": False, "message": "reduction_pct must be a number."}), 400
 
     try:
-        result = whatif.preparation_reduction(kitchen_id, menu_item_id, float(reduction_pct))
         result = whatif.preparation_reduction(kitchen_id, menu_item_id, reduction_pct)
         return jsonify({"success": True, "analysis": result})
     except ValueError as error:
