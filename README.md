@@ -6,7 +6,7 @@ Smart Kitchen AI helps restaurant owners, head chefs, and kitchen managers predi
 
 
 
-## Key Capabilities
+Key Capabilities
 
 | Area | Implemented Capabilities |
 | **Executive Dashboard** | Live KPI matrix (Inventory Items, Total Sales, Total Waste, Waste Rate, Food Cost Ratio, Kitchen Health Score), Chart.js demand/sales/waste visualizations, multi-branch kitchen switcher, and quick floor modals. |
