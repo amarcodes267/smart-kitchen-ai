@@ -205,4 +205,3 @@ pip install -r requirements.txt
 gunicorn app:app
 ```
 
-Ensure `FLASK_ENV=production`, a strong `SECRET_KEY`, and a persistent `DATABASE_URL` (e.g., PostgreSQL) are configured in your hosting environment.
