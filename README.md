@@ -20,7 +20,6 @@ Smart Kitchen AI helps restaurant owners, head chefs, and kitchen managers predi
 | **Analytics & CSV Exports** | Exportable CSV reports for sales, waste, and inventory (`/api/analytics/export/...`) plus menu performance and sales trend endpoints. |
 | **Authentication** | User registration, login, and token-authenticated `/api/auth/me` profile support (`backend/routes/auth.py`). |
 
----
 
 ## System Architecture
 
