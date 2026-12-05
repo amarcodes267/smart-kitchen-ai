@@ -87,7 +87,6 @@ smart-kitchen-ai/
     ├── static/                   # CSS design system, JS helpers & uploads
     ├── templates/                # Responsive SaaS Jinja2 HTML pages
     └── tests/                    # Automated pytest suite (45 tests)
-```
 
 ---
 
