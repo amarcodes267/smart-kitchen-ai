@@ -25,7 +25,7 @@ Smart Kitchen AI helps restaurant owners, head chefs, and kitchen managers predi
 
 ## System Architecture
 
-```text
+
 ┌───────────────────────────────────────────────────────────────────┐
 │                 Frontend (Jinja2 HTML5, CSS3, JS, Chart.js)       │
 │   Dashboard · Menu · Recipes · Inventory · Sales · Waste · Prep   │
