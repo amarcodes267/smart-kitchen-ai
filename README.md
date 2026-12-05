@@ -43,7 +43,7 @@ Smart Kitchen AI helps restaurant owners, head chefs, and kitchen managers predi
 │  • PostgreSQL (prod)    │    │    model.json) + NumPy metrics     │
 │  • StockTransactions    │    │  • Google Gemini API (optional)    │
 └─────────────────────────┘    └────────────────────────────────────┘
-```
+
 
 ---
 
