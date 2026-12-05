@@ -204,7 +204,7 @@
             <div class="stat-card">
                 <div class="stat-icon">💵</div>
                 <span>Food Cost Ratio</span>
-                <strong id="foodCostRatio">28.4%</strong>
+                <strong id="foodCostRatio">--</strong>
                 <small>Target: &lt; 32% COGS</small>
             </div>
 
@@ -230,7 +230,6 @@
                         Demand Trends
                     </h2>
                 </div>
-                <div style="height: 300px;">
                 <div style="height: 300px; position: relative;">
                     <canvas id="demandChart"></canvas>
                     <div id="demandChartEmpty" class="empty-state" style="display: none; padding: 50px 0;">
@@ -246,7 +245,6 @@
                         Sales Overview
                     </h2>
                 </div>
-                <div style="height: 250px;">
                 <div style="height: 250px; position: relative;">
                     <canvas id="salesChart"></canvas>
                     <div id="salesChartEmpty" class="empty-state" style="display: none; padding: 40px 0;">
@@ -262,7 +260,6 @@
                         Waste Breakdown
                     </h2>
                 </div>
-                <div style="height: 250px;">
                 <div style="height: 250px; position: relative;">
                     <canvas id="wasteChart"></canvas>
                     <div id="wasteChartEmpty" class="empty-state" style="display: none; padding: 40px 0;">
@@ -540,7 +537,13 @@
 
                 if (result.success && result.kitchen) {
                     const kEl = document.getElementById('kitchenName');
-                    if (kEl) kEl.textContent = result.kitchen.name;
+                    if (kEl) {
+                        kEl.textContent = (typeof formatBrandName === 'function')
+                            ? formatBrandName(result.kitchen.name)
+                            : result.kitchen.name;
+                    }
+                    const branchEl = document.getElementById('kitchenBranchBadge');
+                    if (branchEl) branchEl.textContent = `Branch: Hub #${kitchenId}`;
                 }
 
             } catch (error) {
@@ -926,13 +929,37 @@
 
         async function loadKitchenHealth(kitchenId) {
             try {
-                const res = await fetch(`/api/health-score/kitchen/${kitchenId}`, { cache: 'no-store' });
-                const data = await res.json();
-                if (data.success && data.health_score) {
-                    const score = Math.round(data.health_score.overall_score || 88);
-                    const grade = data.health_score.grade || 'A';
-                    const el = document.getElementById('healthScoreDisplay');
-                    if (el) el.textContent = `${score}/100 (${grade})`;
+                const [healthRes, menuRes] = await Promise.allSettled([
+                    fetch(`/api/health-score/kitchen/${kitchenId}`, { cache: 'no-store' }),
+                    fetch(`/api/menu/${kitchenId}`, { cache: 'no-store' })
+                ]);
+
+                if (healthRes.status === 'fulfilled') {
+                    const data = await healthRes.value.json();
+                    if (data.success && data.health_score) {
+                        const score = Math.round(data.health_score.overall_score || 0);
+                        const grade = data.health_score.grade || '-';
+                        const el = document.getElementById('healthScoreDisplay');
+                        if (el) el.textContent = `${score}/100 (${grade})`;
+                    }
+                }
+
+                if (menuRes.status === 'fulfilled') {
+                    const menuData = await menuRes.value.json();
+                    const ratioEl = document.getElementById('foodCostRatio');
+                    if (ratioEl && menuData.success && Array.isArray(menuData.menu_items)) {
+                        const priced = menuData.menu_items.filter(
+                            m => Number(m.price) > 0 && Number(m.cost_per_serving) > 0
+                        );
+                        if (priced.length > 0) {
+                            const totalPrice = priced.reduce((acc, m) => acc + Number(m.price), 0);
+                            const totalCost = priced.reduce((acc, m) => acc + Number(m.cost_per_serving), 0);
+                            const pct = ((totalCost / totalPrice) * 100).toFixed(1);
+                            ratioEl.textContent = `${pct}%`;
+                        } else {
+                            ratioEl.textContent = '--';
+                        }
+                    }
                 }
             } catch (e) {
                 console.error('Health score fetch error:', e);

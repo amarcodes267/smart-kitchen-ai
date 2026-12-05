@@ -252,6 +252,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 window.ensureKitchenId = ensureKitchenId;
+window.formatBrandName = formatBrandName;
 window.openKitchenSwitcherModal = openKitchenSwitcherModal;
 window.closeKitchenSwitcherModal = closeKitchenSwitcherModal;
 window.selectActiveKitchen = selectActiveKitchen;

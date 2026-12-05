@@ -15,7 +15,6 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js">
     </script>
     <script src="{{ url_for('static', filename='js/kitchen.js') }}"></script>
-</head>
 
     <style>
         .health-score-val {
@@ -43,24 +42,55 @@
 
     <nav class="navbar">
 
-        <div class="logo">
-            🍽️ AI Kitchen <span class="logo-tag">AI OS</span>
+        <div class="nav-brand-section">
+            <a href="/dashboard" class="logo">
+                🍽️ AI Kitchen <span class="logo-tag">Pro OS</span>
+            </a>
+            <div class="kitchen-selector-badge" onclick="openKitchenSwitcherModal()" title="Switch Location / Kitchen Branch">
+                <span class="kitchen-dot">●</span>
+                <span id="navKitchenName">Main Kitchen</span>
+                <span style="font-size: 0.75rem;">▾</span>
+            </div>
         </div>
 
         <div class="nav-links">
-            <a href="/">Home</a>
-            <a href="/dashboard">Dashboard</a>
-            <a href="/kitchen-setup">Setup</a>
-            <a href="/menu">Menu</a>
-            <a href="/recipes">Recipes</a>
-            <a href="/inventory">Inventory</a>
-            <a href="/sales">Sales</a>
-            <a href="/waste">Waste</a>
-            <a href="/predictions">Predictions</a>
-            <a href="/analytics">Analytics</a>
-            <a href="/alerts">Alerts</a>
-            <a href="/health-score" class="active">Health</a>
-            <a href="/shopping">Shopping</a>
+            <a href="/dashboard" class="nav-item">📊 Dashboard</a>
+
+            <div class="nav-dropdown">
+                <button type="button" class="nav-dropdown-btn">Daily Ops ▾</button>
+                <div class="nav-dropdown-content">
+                    <a href="/dashboard">📋 Station Prep Sheet</a>
+                    <a href="/waste">⚡ Fast Waste Logger</a>
+                    <a href="/sales">🧾 POS Sales & Sync</a>
+                </div>
+            </div>
+
+            <div class="nav-dropdown">
+                <button type="button" class="nav-dropdown-btn">Kitchen & Supply ▾</button>
+                <div class="nav-dropdown-content">
+                    <a href="/inventory">📦 Inventory & Batches</a>
+                    <a href="/recipes">📖 Recipe Costing (BOM)</a>
+                    <a href="/menu">🍽️ Menu Engineering</a>
+                    <a href="/shopping">🛒 Smart Orders (PO)</a>
+                </div>
+            </div>
+
+            <div class="nav-dropdown">
+                <button type="button" class="nav-dropdown-btn active" style="color: #047857; font-weight: 700;">Intelligence ▾</button>
+                <div class="nav-dropdown-content">
+                    <a href="/predictions">🤖 AI Demand Forecast</a>
+                    <a href="/analytics">📈 Food Cost & Variance</a>
+                    <a href="/alerts">🔔 Operational Alerts</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-right-actions">
+            <div class="nav-health-pill" id="navHealthPill" onclick="openHealthScoreModal()" title="View Kitchen Health & Food Safety Score">
+                <span class="health-dot"></span>
+                <span id="navHealthValue">--%</span> Health
+            </div>
+            <a href="/kitchen-setup" class="btn-action-secondary" style="padding: 6px 12px; font-size: 0.85rem;" title="Kitchen Settings">⚙️ Setup</a>
         </div>
 
     </nav>
