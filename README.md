@@ -45,7 +45,7 @@ Smart Kitchen AI helps restaurant owners, head chefs, and kitchen managers predi
 └─────────────────────────┘    └────────────────────────────────────┘
 
 
----
+
 
 ## Project Structure
 
