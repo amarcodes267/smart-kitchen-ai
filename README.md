@@ -4,7 +4,7 @@
 
 Smart Kitchen AI helps restaurant owners, head chefs, and kitchen managers predict dish demand, automate recipe-to-inventory depletion, plan daily kitchen prep, track food waste, and control food costs—combining a Flask + SQLAlchemy backend, an **XGBoost** demand forecasting pipeline, and optional **Google Gemini** culinary guidance.
 
----
+
 
 ## Key Capabilities
 
